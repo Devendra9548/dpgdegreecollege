@@ -69,15 +69,28 @@
   background-color: #fff;
 }
 .slider__control.a--rotation .slider__control-line:after {
-  animation: arrowLineRotation 0.49s;
+  -webkit-animation: arrowLineRotation 0.49s;
+          animation: arrowLineRotation 0.49s;
 }
 .slider__control.a--rotation .slider__control-line:nth-child(1):after {
-  animation: arrowLineRotationRev 0.49s;
+  -webkit-animation: arrowLineRotationRev 0.49s;
+          animation: arrowLineRotationRev 0.49s;
+}
+
+@-webkit-keyframes arrowLineRotation {
+  to {
+    transform: rotate(180deg);
+  }
 }
 
 @keyframes arrowLineRotation {
   to {
     transform: rotate(180deg);
+  }
+}
+@-webkit-keyframes arrowLineRotationRev {
+  to {
+    transform: rotate(-180deg);
   }
 }
 @keyframes arrowLineRotationRev {
@@ -94,19 +107,27 @@
   height: 150vmax;
   transform: translate(-50%, -50%);
   border-radius: 50%;
+  transition: -webkit-clip-path 0s 0.91s;
   transition: clip-path 0s 0.91s;
-  clip-path: circle(20px at 120vw 50%);
+  transition: clip-path 0s 0.91s, -webkit-clip-path 0s 0.91s;
+  -webkit-clip-path: circle(20px at 120vw 50%);
+          clip-path: circle(20px at 120vw 50%);
 }
 .slide.s--prev {
-  clip-path: circle(20px at 30vw 50%);
+  -webkit-clip-path: circle(20px at 30vw 50%);
+          clip-path: circle(20px at 30vw 50%);
 }
 .slide.s--active {
   z-index: 1;
+  transition: -webkit-clip-path 1.3s;
   transition: clip-path 1.3s;
-  clip-path: circle(120vmax at 120vw 50%);
+  transition: clip-path 1.3s, -webkit-clip-path 1.3s;
+  -webkit-clip-path: circle(120vmax at 120vw 50%);
+          clip-path: circle(120vmax at 120vw 50%);
 }
 .slide.s--active.s--active-prev {
-  clip-path: circle(120vmax at 30vw 50%);
+  -webkit-clip-path: circle(120vmax at 30vw 50%);
+          clip-path: circle(120vmax at 30vw 50%);
 }
 .slide__inner {
   position: absolute;

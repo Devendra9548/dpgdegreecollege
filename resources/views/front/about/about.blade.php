@@ -17,9 +17,12 @@
     ];
 
     $campus = [
-        ['icon' => 'fa-building-columns', 'title' => 'Campus Infrastructure', 'text' => 'The Wi-Fi enabled campus features state-of-the-art infrastructure with eco-friendly administrative and academic blocks, internet-connected classrooms, modern labs, a Learning Resource Centre, auditoriums, and seminar halls.'],
-        ['icon' => 'fa-people-roof', 'title' => 'Student and Staff Facilities', 'text' => 'The campus includes separate hostels for boys and girls, faculty and staff residences, sports facilities, a medical room, open-air theatres, food courts, bookshops, and other utilities.'],
-        ['icon' => 'fa-basketball', 'title' => 'Sports and Recreation', 'text' => 'Playgrounds and courts for cricket, football, basketball, volleyball and badminton, along with a well-equipped gym and indoor recreational activities. Athletic tracks and a swimming pool are being developed.'],
+        ['icon' => 'fa-building-columns', 'title' => 'Campus, Infrastructure and Student Life', 'text' => 'Spread across an expansive, green, and environmentally conscious campus in Gurugram, D.P.G. Degree College provides a conducive and technology-enabled academic environment. Its Wi-Fi-enabled campus is designed to facilitate effective teaching, meaningful learning, research, innovation, and the holistic development of students.'],
+        ['icon' => 'fa-people-roof', 'title' => 'Smart Classrooms', 'text' => 'Spacious, well-equipped classrooms featuring internet and intranet connectivity, complemented by contemporary audio-visual teaching aids to facilitate interactive and technology-integrated learning experiences.'],
+        ['icon' => 'fa-basketball', 'title' => 'Laboratories and Knowledge Resources', 'text' => 'Well-developed Science, Computer, Arts, and Innovation laboratories, alongside a digital Learning Resource Centre comprising a comprehensive library. The institution also houses dedicated seminar halls and auditoriums to facilitate academic deliberations, intellectual exchange, conferences, and institutional activities.'],
+        ['icon' => 'fa-building-columns', 'title' => 'Sports and Fitness Facilities', 'text' => 'Dedicated sports courts and playgrounds for cricket, football, volleyball, and badminton, complemented by a modern gymnasium and facilities for indoor games. Additional sporting infrastructure, including athletic tracks and a swimming pool, is forthcoming.'],
+        ['icon' => 'fa-people-roof', 'title' => 'Clubs, Societies and Community Engagement', 'text' => 'A vibrant range of cultural clubs and student-led activities, active National Service Scheme (NSS) initiatives, and dedicated career guidance and placement support services that encourage extracurricular participation, social responsibility, leadership, and professional preparedness.'],
+        ['icon' => 'fa-basketball', 'title' => 'Comprehensive Campus Amenities', 'text' => 'Separate residential hostels for boys and girls, staff residential facilities,  food courts, transportation facilities, a medical room, and barrier-free campus accessibility, collectively ensuring a comfortable, inclusive, and supportive institutional environment'],
     ];
 
     $courses = [
@@ -35,14 +38,21 @@
     $recruiters = ['convergys', 'bajaj-capital', 'micromax', 'toyota', 'cognizant', 'icici-bank', 'niit', 'karbon', 'religare', 'deloitte', 'flipkart', 'tata'];
 
     $advantages = [
-        'College is situated in the heart of Cyber Hub',
-        'Just 5-6 km away from Huda City Centre, Gurgaon',
-        'World class infrastructure',
-        '100% placement assurance',
-        '23 acres of sprawling & Wi-Fi campus',
-        'Top awarded college in Arts, Science & Commerce',
-        'Scholarship schemes for meritorious students',
-        'On-campus AC / Non-AC hostel facility',
+        'NAAC Grade ‘A’ Accredited Academic Excellence',
+'NEP 2020 Multidisciplinary Curriculum',
+'Prime Location in Gurugram’s Corporate Corridor',
+'Dedicated Training & Placement Support',
+'Expansive 23-Acre Wi-Fi-Enabled Campus',
+'Industry-Aligned Value-Added & Certification Courses',
+'Experienced & Approachable Faculty',
+'Modern Laboratories & Smart Classrooms',
+'Rich Central Library & 24/7 E-Library Access',
+'Strong Research & Innovation Ecosystem',
+'Merit Scholarships & Financial Aid Facilitation',
+'Comprehensive UG, PG, Integrated & Open Learning Options',
+'Safe On-Campus Hostels & Reliable Transport',
+'Vibrant Campus Life, Sports & Social Leadership',
+'Student-First Governance & Safe Campus Policies'
     ];
 
     $testimonials = [
@@ -52,42 +62,21 @@
     ];
 @endphp
 
-<main class="about-page">
+<main class="banner-page about-page">
+    <x-mainbanner 
+       pagename="About Us" 
+       pagedesc="A premier institution in Gurugram, shaping skilled and confident graduates for over two decades." 
+       pointOneText="Approved by"
+       pointOneHighlightText="UGC"
+       pointTwoText="Affiliated to"
+       pointTwoHighlightText="MDU (Rohtak)"
+       pointThreeText="Accredited with"
+       pointThreeHighlightText="Grade 'A' by NAAC"
+       imgurl="/assets/front/imgs/about-us/about-us.jpg"
+       imgpoints="15000+"
+       imgheading="Alumni building careers across India"
+    />
 
-    {{-- HERO --}}
-    <section class="ab-hero">
-        <div class="container">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-5">
-                    <nav aria-label="breadcrumb">
-                        <ol class="ab-crumb">
-                            <li><a href="/">Home</a></li>
-                            <li aria-current="page">About Us</li>
-                        </ol>
-                    </nav>
-                    <h1>About Us</h1>
-                    <p>A premier institution in Gurugram, shaping skilled and confident graduates for over two decades.</p>
-                    <ul class="ab-badges">
-                        <li><span>Approved by</span><strong>UGC</strong></li>
-                        <li><span>Affiliated to</span><strong>MDU (Rohtak)</strong></li>
-                        <li><span>Accredited with</span><strong>Grade 'A' by NAAC</strong></li>
-                    </ul>
-                </div>
-
-                <div class="col-lg-7">
-                    <div class="ab-hero-img">
-                        <img src="/assets/front/imgs/about-us/about-us.jpg" alt="DPG Degree College students" loading="lazy">
-                        <div class="ab-reg-cap">
-                            <strong>15000+</strong>
-                            <span>Alumni building careers across India</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    {{-- WHO WE ARE --}}
     <section class="ab-who">
         <div class="container">
             <div class="row align-items-center g-5">
@@ -98,11 +87,11 @@
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <span class="ab-eyebrow">Who We Are</span>
-                    <h2>A high achieving multicultural community for learning</h2>
-                    <p>DPG Degree College, a premier higher educational institution, imparts holistic professional and vocational education. The college provides a dynamic learning environment to its students to pursue excellence, gain knowledge and acquire skills to achieve their goals. The campus is located in Gurugram.</p>
-                    <p>The educational programmes of the society are dedicated to the promotion of holistic education and academic excellence in the technical arena. Along with carving a niche for itself, the Society has promoted the general advancement of knowledge by igniting the cerebral dimensions of students and nurturing their innate talents.</p>
-                    <p>The vision of the society is to establish institutions of academic excellence that provide quality education, known for total commitment to professional education and research.</p>
+                    <span class="ab-eyebrow">Empowering Minds. Shaping Futures.</span>
+                    <h2>About D.P.G. Degree College</h2>
+                    <p>Welcome to D.P.G. Degree College, Gurugram—a prestigious NAAC Grade ‘A’ accredited institution affiliated with Maharshi Dayanand University (MDU), Rohtak, recognised under Section 2(f) of the UGC Act, approved by AICTE and NCTE (for teacher education), and aligned with the vision and objectives of the National Education Policy (NEP) 2020.</p>
+                    <p>located in Sector 34, along the Delhi–Jaipur Expressway, and functioning under the aegis of the CPSM Trust, the institution offers a dynamic academic environment supported by experienced faculty, contemporary infrastructure, and a vibrant learning community. We are committed to nurturing responsible, ethical, competent, and industry-ready individuals equipped to meet the evolving demands of society and the professional world.</p>
+                    <p>Whether pursuing undergraduate programmes, postgraduate specialisations, the Integrated Teacher Education Programme (ITEP), or doctoral research (Ph.D.), students become part of an academic ecosystem that transcends conventional classroom instruction. Our educational approach integrates academic excellence with intellectual exploration, experiential learning, practical skill development, and comprehensive career guidance, enabling students to acquire competencies and perspectives that extend far beyond their formal education.</p>
                     <a href="/admission" class="ab-btn">Apply Now</a>
                 </div>
             </div>
@@ -135,6 +124,9 @@
             </div>
             <div class="row g-5 align-items-center">
                 <div class="col-lg-6 order-lg-2">
+                    <div class="ab-campus-img mb-3">
+                        <img src="/assets/front/imgs/about-us/19.jpg" alt="DPG Degree College campus building" loading="lazy">
+                    </div>
                     <div class="ab-campus-img">
                         <img src="/assets/front/imgs/about-us/19.jpg" alt="DPG Degree College campus building" loading="lazy">
                     </div>
@@ -219,9 +211,9 @@
         <div class="container">
             <div class="row align-items-center g-5">
                 <div class="col-lg-7">
-                    <span class="ab-eyebrow on-dark">Why DPG</span>
-                    <h2>Advantage @ DPG Degree College</h2>
-                    <p class="ab-adv-intro">Everything a student needs to learn, grow and get placed, in one campus.</p>
+                    <span class="ab-eyebrow on-dark">Why DPG Degree College?</span>
+                    <h2>Why are we the Best Choice for Higher Education?</h2>
+                    <!-- <p class="ab-adv-intro">Everything a student needs to learn, grow and get placed, in one campus.</p> -->
                     <ul class="ab-adv-list">
                         @foreach ($advantages as $a)
                             <li><i class="fa-solid fa-circle-check"></i>{{ $a }}</li>

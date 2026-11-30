@@ -70,20 +70,11 @@
         ];
     @endphp
 
-    <main class="vm-page admission-page">
-
-        {{-- Hero: same as the other pages, form on the right --}}
-        <section class="vm-hero">
+    <main class="banner-page vm-page admission-page">
+         <section class="vm-hero">
             <div class="container">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-6">
-                        <nav aria-label="breadcrumb">
-                            <ol class="vm-crumb">
-                                <li><a href="/">Home</a></li>
-                                <li><a href="/admission">Admission</a></li>
-                                <li aria-current="page">Online Admission Form</li>
-                            </ol>
-                        </nav>
                         <h1>Registration Open 2026-27</h1>
                         <p>Fill out the form and we will get back to you shortly.</p>
                         <ul class="vm-badges">

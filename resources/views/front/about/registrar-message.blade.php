@@ -51,44 +51,21 @@
         ];
     @endphp
 
-    <main class="vm-page chairman-page">
+    <main class="banner-page vm-page chairman-page">
+    <x-mainbanner 
+       pagename="Registrar’s Message" 
+       pagedesc="A word from the Registrar on learning, discipline and the student experience at DPG Degree College."
+       pointOneText="Approved by"
+       pointOneHighlightText="UGC"
+       pointTwoText="Affiliated to"
+       pointTwoHighlightText="MDU (Rohtak)"
+       pointThreeText="Accredited with"
+       pointThreeHighlightText="Grade 'A' by NAAC"
+       imgurl="/assets/front/imgs/about-us/about-us.jpg"
+       imgpoints="20+ Years"
+       imgheading="Of quality education in Gurugram"
+    />
 
-        {{-- Hero: same as the other About Us pages --}}
-        <section class="vm-hero">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-5">
-                        <nav aria-label="breadcrumb">
-                            <ol class="vm-crumb">
-                                <li><a href="/">Home</a></li>
-                                <li><a href="/about-us">About Us</a></li>
-                                <li aria-current="page">Registrar’s Message</li>
-                            </ol>
-                        </nav>
-                        <h1>Registrar’s Message</h1>
-                        <p>A word from the Registrar on learning, discipline and the student experience at DPG Degree
-                            College.</p>
-                        <ul class="vm-badges">
-                            <li><span>Approved by</span><strong>UGC</strong></li>
-                            <li><span>Affiliated to</span><strong>MDU (Rohtak)</strong></li>
-                            <li><span>Accredited with</span><strong>Grade 'A' by NAAC</strong></li>
-                        </ul>
-                    </div>
-                    <div class="col-lg-7">
-                        <div class="vm-hero-img">
-                            <img src="/assets/front/imgs/about-us/about-us.jpg" alt="DPG Degree College students"
-                                loading="lazy">
-                            <div class="vm-cap">
-                                <strong>20+ Years</strong>
-                                <span>Of quality education in Gurugram</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        {{-- The message --}}
         <section class="cm-letter">
             <div class="container">
                 <div class="cm-letter__grid">

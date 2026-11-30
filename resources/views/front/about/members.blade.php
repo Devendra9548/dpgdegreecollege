@@ -249,42 +249,22 @@
         }
     @endphp
 
-    <main class="vm-page members-page">
+    <main class="banner-page vm-page members-page">
+    <x-mainbanner 
+       pagename="Governing Body" 
+       pagedesc="The people who guide DPG Degree College and keep it committed to quality education." 
+       pointOneText="Approved by"
+       pointOneHighlightText="UGC"
+       pointTwoText="Affiliated to"
+       pointTwoHighlightText="MDU (Rohtak)"
+       pointThreeText="Accredited with"
+       pointThreeHighlightText="Grade 'A' by NAAC"
+       imgurl="/assets/front/imgs/about-us/about-us.jpg"
+       imgpoints="20+ Years"
+       imgheading="Of quality education in Gurugram"
+    />
 
-        <section class="vm-hero">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-5">
-                        <nav aria-label="breadcrumb">
-                            <ol class="vm-crumb">
-                                <li><a href="/">Home</a></li>
-                                <li><a href="/about-us">About Us</a></li>
-                                <li aria-current="page">Governing Body</li>
-                            </ol>
-                        </nav>
-                        <h1>Governing Body</h1>
-                        <p>The people who guide DPG Degree College and keep it committed to quality education.</p>
-                        <ul class="vm-badges">
-                            <li><span>Approved by</span><strong>UGC</strong></li>
-                            <li><span>Affiliated to</span><strong>MDU (Rohtak)</strong></li>
-                            <li><span>Accredited with</span><strong>Grade 'A' by NAAC</strong></li>
-                        </ul>
-                    </div>
-                    <div class="col-lg-7">
-                        <div class="vm-hero-img">
-                            <img src="/assets/front/imgs/about-us/about-us.jpg" alt="DPG Degree College students"
-                                loading="lazy">
-                            <div class="vm-cap">
-                                <strong>20+ Years</strong>
-                                <span>Of quality education in Gurugram</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="mb-intro">
+    <section class="mb-intro">
             <div class="container">
                 <div class="row justify-content-center">
                     <div class="col-lg-9 text-center">
@@ -296,7 +276,7 @@
                 </div>
                 <img src="/assets/front/imgs/about-us/about-us.jpg" alt="DPG Degree College students" loading="lazy">
             </div>
-        </section>
+    </section>
 
         @foreach ($groups as $title => $group)
             <section class="mb-group {{ $loop->even ? 'alt' : '' }}">

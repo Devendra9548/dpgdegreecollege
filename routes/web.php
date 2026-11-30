@@ -46,12 +46,10 @@ Route::prefix('academics')->controller(frontendController::class)->group(functio
 
     Route::get('value-added-courses', 'ValueAddedCourses')->name('ValueAddedCourses');
 
-    // Departments
     Route::get('departments', 'Departments')->name('Departments');
 
     Route::get('departments/physical-science', 'PhysicalScienceDepartment')->name('PhysicalScienceDepartment');
-    Route::get('departments/physical-science/activities', 'PhysicalScienceActivities')->name('PhysicalScienceActivities');
-
+    
     Route::get('departments/life-science', 'LifeScienceDepartment')->name('LifeScienceDepartment');
     Route::get('departments/life-science/profile', 'LifeScienceProfile')->name('LifeScienceProfile');
     Route::get('departments/life-science/activities', 'LifeScienceActivities')->name('LifeScienceActivities');
@@ -59,10 +57,7 @@ Route::prefix('academics')->controller(frontendController::class)->group(functio
     Route::get('departments/life-science/courses-offered', 'LifeScienceCoursesOffered')->name('LifeScienceCoursesOffered');
 
     Route::get('departments/computer-science', 'ComputerScienceDepartment')->name('ComputerScienceDepartment');
-    Route::get('departments/computer-science/profile', 'ComputerProfile')->name('ComputerProfile');
-    Route::get('departments/computer-science/faculty', 'ComputerFaculty')->name('ComputerFaculty');
-    Route::get('departments/computer-science/activities', 'ComputerActivities')->name('ComputerActivities');
-
+    
     Route::get('departments/management', 'ManagementDepartment')->name('ManagementDepartment');
     Route::get('departments/management/profile', 'ManagementProfile')->name('ManagementProfile');
     Route::get('departments/management/faculty', 'ManagementFaculty')->name('ManagementFaculty');

@@ -11,12 +11,30 @@ class mainbanner extends Component
     /**
      * Create a new component instance.
      */
-    public $img;
     public $pagename;
-    public function __construct($img,$pagename)
+    public $pagedesc;
+    public $pointOneText;
+    public $pointOneHighlightText;
+    public $pointTwoText;
+    public $pointTwoHighlightText;
+    public $pointThreeText;
+    public $pointThreeHighlightText;
+    public $imgurl;
+    public $imgpoints;
+    public $imgheading;
+    public function __construct($pagename, $pagedesc, $pointOneText, $pointOneHighlightText, $pointTwoText, $pointTwoHighlightText, $pointThreeText, $pointThreeHighlightText, $imgurl, $imgpoints, $imgheading)
     {
-        $this->img=$img;
         $this->pagename=$pagename;
+        $this->pagedesc=$pagedesc;
+        $this->pointOneText=$pointOneText;
+        $this->pointOneHighlightText=$pointOneHighlightText;
+        $this->pointTwoText=$pointTwoText;
+        $this->pointTwoHighlightText=$pointTwoHighlightText;
+        $this->pointThreeText=$pointThreeText;
+        $this->pointThreeHighlightText=$pointThreeHighlightText;
+        $this->imgurl=$imgurl;
+        $this->imgpoints=$imgpoints;
+        $this->imgheading=$imgheading;
     }
 
     /**

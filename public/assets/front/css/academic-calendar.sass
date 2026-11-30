@@ -1,0 +1,24 @@
+@import 'style.sass'
+
+.vm-page.cal-page
+    .vac-years.cal-list
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+        a
+            height: 100%
+            padding: 1.1rem 1.25rem
+            border-left: 5px solid $dpg-blue
+
+        small
+            display: block
+            font-size: .8rem
+            opacity: .75
+
+        .is-latest
+            a
+                border-left-color: $dpg-yellow
+                background: #eaf1fa
+                &:hover
+                    background: $dpg-blue

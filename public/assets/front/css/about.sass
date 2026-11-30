@@ -308,20 +308,17 @@ $ab-line: #d5e1f0
         padding: 1.75rem
         background: $dpg-white
         border-radius: 10px
-        li a
-        display: block
-        padding: .8rem 1.1rem
-        font-family: $fontHeading
-        font-weight: 500
-        color: $dpg-blue
-        background: $ab-blue-soft
-        border-left: 4px solid $dpg-blue
-        border-radius: 4px
-        transition: background .2s, color .2s, border-color .2s
-        &:hover
-            background: $dpg-blue
-            color: $dpg-white
-            border-color: $dpg-yellow
+        li
+            a
+                display: block
+                padding: .8rem 1.1rem
+                font-family: $fontHeading
+                font-weight: 500
+                color: $dpg-blue
+                background: $ab-blue-soft
+                border-left: 4px solid $dpg-blue
+                border-radius: 4px
+                transition: background .2s, color .2s, border-color .2s
         .ab-soon
             padding: 2rem 0
             text-align: center
@@ -432,7 +429,23 @@ $ab-line: #d5e1f0
         bottom: 0px
         width: 32%
         max-height: max-content !important
-        right: 150px
+        left: auto
+        right: auto
+
+@media only screen and (max-width:1600px)
+    .ab-advantage
+        img
+            width: 28%
+
+@media only screen and (max-width:1500px)
+    .ab-advantage
+        img
+            width: 28%
+
+@media only screen and (max-width:1300px)
+    .ab-advantage
+        img
+            width: 32%
 
 @media only screen and (max-width:768px)
     .ab-advantage

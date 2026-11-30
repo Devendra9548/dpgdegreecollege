@@ -1,0 +1,227 @@
+@import 'style.sass'
+
+$dept-blue-soft: #eaf1fa
+
+.vm-page.dept-page
+    .dept-photo
+        position: relative
+        display: grid
+        place-items: center
+        width: 96px
+        height: 96px
+        overflow: hidden
+        border: 3px solid $dpg-yellow
+        border-radius: 50%
+        background: $dept-blue-soft
+        font-family: $fontHeading
+        font-size: 2rem
+        color: $dpg-blue
+        img
+            position: absolute
+            top: 0
+            left: 0
+            width: 100%
+            height: 100%
+            object-fit: cover
+            object-position: top center
+
+    .dept-role
+        margin: -.55rem 0 .5rem
+        font-weight: 600
+        color: $dpg-teal
+
+    .dept-qual
+        margin-bottom: 1rem
+        font-size: .95rem
+
+    .vac-years.dept-activities
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+
+$dept-blue-soft: #eaf1fa
+
+.vm-page.dept-page
+    .dept-photo
+        position: relative
+        display: grid
+        place-items: center
+        width: 96px
+        height: 96px
+        overflow: hidden
+        border: 3px solid $dpg-yellow
+        border-radius: 50%
+        background: $dept-blue-soft
+        font-family: $fontHeading
+        font-size: 2rem
+        color: $dpg-blue
+        img
+            position: absolute
+            top: 0
+            left: 0
+            width: 100%
+            height: 100%
+            object-fit: cover
+            object-position: top center
+
+    .dept-role
+        margin: -.55rem 0 .5rem
+        font-weight: 600
+        color: $dpg-teal
+
+    .dept-qual
+        margin-bottom: 1rem
+        font-size: .95rem
+
+    .vac-years.dept-activities
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+    .dept-subtabs
+        display: flex
+        flex-wrap: wrap
+        gap: .25rem 1.5rem
+        margin-bottom: 2rem
+        border-bottom: 2px solid #d5e1f0
+
+    .dept-subtab
+        margin-bottom: -2px
+        padding: .6rem 0
+        font-family: $fontHeading
+        font-weight: 500
+        color: $dpg-blue
+        background: transparent
+        border: 0
+        border-bottom: 4px solid transparent
+        cursor: pointer
+        &:hover
+            border-bottom-color: #d5e1f0
+        &.is-active
+            border-bottom-color: $dpg-yellow
+        &:focus-visible
+            outline: 3px solid $dpg-teal
+            outline-offset: 2px
+
+    .dept-cover
+        display: block
+        width: 100%
+        height: auto
+        margin-bottom: 1.5rem
+        border-radius: 12px
+
+    .dept-text
+        margin-bottom: 2.5rem
+
+
+$life-blue-soft: #eaf1fa
+$life-line: #d5e1f0
+
+.vm-page.life-page
+    .life-subtabs
+        display: flex
+        flex-wrap: wrap
+        gap: .25rem 1.5rem
+        margin-bottom: 2rem
+        border-bottom: 2px solid $life-line
+
+    .life-subtab
+        margin-bottom: -2px
+        padding: .6rem 0
+        font-family: $fontHeading
+        font-weight: 500
+        color: $dpg-blue
+        background: transparent
+        border: 0
+        border-bottom: 4px solid transparent
+        cursor: pointer
+        &:hover
+            border-bottom-color: $life-line
+        &.is-active
+            border-bottom-color: $dpg-yellow
+        &:focus-visible
+            outline: 3px solid $dpg-teal
+            outline-offset: 2px
+
+    .life-cover
+        display: block
+        width: 100%
+        height: auto
+        margin-bottom: 1.5rem
+        border-radius: 12px
+
+    .life-text
+        margin-bottom: 2.5rem
+
+    .life-photo
+        position: relative
+        display: grid
+        place-items: center
+        width: 96px
+        height: 96px
+        overflow: hidden
+        border: 3px solid $dpg-yellow
+        border-radius: 50%
+        background: $life-blue-soft
+        font-family: $fontHeading
+        font-size: 2rem
+        color: $dpg-blue
+        img
+            position: absolute
+            top: 0
+            left: 0
+            width: 100%
+            height: 100%
+            object-fit: cover
+            object-position: top center
+
+    .life-qual
+        margin-bottom: .5rem
+        font-weight: 600
+        color: $dpg-teal
+
+    .life-spec
+        margin-bottom: 1rem
+        font-size: .95rem
+
+    .vac-years.life-activities
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+
+$mgmt-blue-soft: #eaf1fa
+
+.vm-page.mgmt-page
+    .mgmt-cover
+        display: block
+        width: 100%
+        height: auto
+        margin-bottom: 1.5rem
+        border-radius: 12px
+
+    .mgmt-text
+        margin-bottom: 2.5rem
+
+    .mgmt-photo
+        position: relative
+        display: grid
+        place-items: center
+        width: 96px
+        height: 96px
+        overflow: hidden
+        border: 3px solid $dpg-yellow
+        border-radius: 50%
+        background: $mgmt-blue-soft
+        font-family: $fontHeading
+        font-size: 2rem
+        color: $dpg-blue
+        img
+            position: absolute
+            top: 0
+            left: 0
+            width: 100%
+            height: 100%
+            object-fit: cover
+            object-position: top center

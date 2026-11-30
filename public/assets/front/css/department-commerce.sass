@@ -1,0 +1,75 @@
+@import 'style.sass'
+
+$com-blue-soft: #eaf1fa
+
+.vm-page.com-page
+    .com-cover
+        display: block
+        width: 100%
+        height: auto
+        margin-bottom: 1.5rem
+        border-radius: 12px
+
+    .com-text
+        margin-bottom: 2.5rem
+
+    .com-photo
+        position: relative
+        display: grid
+        place-items: center
+        width: 96px
+        height: 96px
+        overflow: hidden
+        border: 3px solid $dpg-yellow
+        border-radius: 50%
+        background: $com-blue-soft
+        font-family: $fontHeading
+        font-size: 2rem
+        color: $dpg-blue
+        img
+            position: absolute
+            top: 0
+            left: 0
+            width: 100%
+            height: 100%
+            object-fit: cover
+            object-position: top center
+
+    .com-note
+        margin-bottom: 1rem
+        font-weight: 600
+        color: $dpg-teal
+
+    .com-group
+        margin: 1.75rem 0 1rem
+        font-size: 1.25rem
+        color: $dpg-blue
+
+    .com-toppers
+        display: grid
+        gap: 1.25rem
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+    .com-topper
+        margin: 0
+        overflow: hidden
+        text-align: center
+        background: $dpg-white
+        border: 1px solid #d5e1f0
+        border-radius: 12px
+        img
+            display: block
+            width: 100%
+            height: auto
+        figcaption
+            padding: .85rem 1rem
+            font-family: $fontHeading
+            font-weight: 500
+            color: $dpg-blue
+
+    .vac-years.com-activities
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)

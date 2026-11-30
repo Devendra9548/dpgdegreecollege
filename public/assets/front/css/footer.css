@@ -306,6 +306,10 @@ a:hover {
   color: rgba(255, 255, 255, 0.6);
   font-family: "Libre Baskerville", serif;
 }
+.dpg-footer__form input:-ms-input-placeholder {
+  color: rgba(255, 255, 255, 0.6);
+  font-family: "Libre Baskerville", serif;
+}
 .dpg-footer__form input::placeholder {
   color: rgba(255, 255, 255, 0.6);
   font-family: "Libre Baskerville", serif;

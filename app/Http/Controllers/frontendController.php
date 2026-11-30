@@ -483,53 +483,24 @@ function FeeRefundPolicy(){
 
     }
 
-    // Jab tak real page nahi bana, sab isi dummy view par jayenge.
-// Page banne par us function me apna view naam daal dena.
 private function comingSoon(string $title)
 {
     return view('front.academics.placeholder', ['title' => $title]);
 }
 
-// ---------- Value Added Courses ----------
 function ValueAddedCourses(){ return view('front.academics.value-added-courses'); }
 
-// ---------- Departments ----------
-function Departments(){ return $this->comingSoon('Departments'); }
+function Departments(){ return view('front.academics.computer-science-departments'); }
 
-function PhysicalScienceDepartment(){ return $this->comingSoon('Physical Science Department'); }
-function PhysicalScienceActivities(){ return $this->comingSoon('Physical Science Activities'); }
+function PhysicalScienceDepartment(){ return view('front.academics.physical-science-departments'); }
+function LifeScienceDepartment(){ return view('front.academics.life-science-departments'); }
+function ComputerScienceDepartment(){ return view('front.academics.computer-science-departments'); }
+function ManagementDepartment(){ return view('front.academics.management-science-departments'); }
+function ArtsDepartment(){ return view('front.academics.arts-science-departments'); }
+function CommerceDepartment(){ return view('front.academics.commerce-science-departments'); }
+function JournalismDepartment(){ return view('front.academics.journalism-science-departments'); }
 
-function LifeScienceDepartment(){ return $this->comingSoon('Life Science Department'); }
-function LifeScienceProfile(){ return $this->comingSoon('Life Science Department Profile'); }
-function LifeScienceActivities(){ return $this->comingSoon('Life Science Activities'); }
-function LifeScienceFaculty(){ return $this->comingSoon('Life Science Faculty'); }
-function LifeScienceCoursesOffered(){ return $this->comingSoon('Life Science Courses Offered'); }
-
-function ComputerScienceDepartment(){ return $this->comingSoon('Computer Science Department'); }
-function ComputerProfile(){ return $this->comingSoon('Computer Science Department Profile'); }
-function ComputerFaculty(){ return $this->comingSoon('Computer Science Faculty'); }
-function ComputerActivities(){ return $this->comingSoon('Computer Science Activities'); }
-
-function ManagementDepartment(){ return $this->comingSoon('Management Department'); }
-function ManagementProfile(){ return $this->comingSoon('Management Department Profile'); }
-function ManagementFaculty(){ return $this->comingSoon('Management Faculty'); }
-
-function ArtsDepartment(){ return $this->comingSoon('Arts & Humanities Department'); }
-function ArtsProfile(){ return $this->comingSoon('Arts & Humanities Department Profile'); }
-function ArtsFaculty(){ return $this->comingSoon('Arts & Humanities Faculty'); }
-function ArtsActivities(){ return $this->comingSoon('Arts & Humanities Activities'); }
-
-function CommerceDepartment(){ return $this->comingSoon('Commerce Department'); }
-function CommerceProfile(){ return $this->comingSoon('Commerce Department Profile'); }
-function CommerceFaculty(){ return $this->comingSoon('Commerce Faculty'); }
-function CommerceActivities(){ return $this->comingSoon('Commerce Activities'); }
-
-function JournalismDepartment(){ return $this->comingSoon('Journalism and Mass Communication'); }
-function JournalismProfile(){ return $this->comingSoon('Journalism Department Profile'); }
-function JournalismFaculty(){ return $this->comingSoon('Journalism Faculty'); }
-
-// ---------- Academic Calendar ----------
-function AcademicCalendar(){ return $this->comingSoon('Academic Calendar'); }
+function AcademicCalendar(){ return view('front.academics.academic-calendar'); }
 
 // ---------- Programme and Course Outcomes ----------
 function ProgrammeCourseOutcomes(){ return $this->comingSoon('Programme and Course Outcomes'); }
