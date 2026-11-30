@@ -164,3 +164,75 @@
     .dpg-header .btn-dpg
         padding: .45rem .9rem
         font-size: 13px
+
+
+=rise($bp)
+    @media (min-width: $bp)
+        @content
+
+=fall($bp)
+    @media (max-width: $bp - 1px)
+        @content
+
+// Hamburger <-> Cross
+.dpg-toggler
+    display: grid
+    place-items: center
+    width: 44px
+    height: 44px
+    padding: 0
+    font-size: 1.6rem
+    color: $dpg-teal-dark
+
+    .icon-close
+        display: none
+
+    &[aria-expanded="true"]
+        .icon-open
+            display: none
+        .icon-close
+            display: block
+
+    &:focus-visible
+        outline: 3px solid $dpg-teal
+        outline-offset: 2px
+
+// Submenus
+.dpg-nav
+    .dropdown-submenu
+        position: relative
+
+        > .submenu-toggle
+            display: flex
+            align-items: center
+            justify-content: space-between
+            gap: .75rem
+
+            &::after
+                content: "\f054"
+                font-family: "Font Awesome 6 Free"
+                font-weight: 900
+                font-size: .7rem
+                color: $dpg-yellow
+
+    // Mobile / tablet: submenu neeche indent hokar khulega
+    +fall($bp-xl)
+        .dropdown-submenu > .dropdown-menu
+            position: static
+            margin: 0 0 0 1rem
+            border: 0
+            box-shadow: none
+
+    // Desktop: submenu side me, hover par khulega
+    +rise($bp-xl)
+        .dropdown-submenu > .dropdown-menu
+            top: 0
+            left: 100%
+            margin-top: -1px
+
+        .dropdown-submenu:hover > .dropdown-menu
+            display: block
+
+@media (prefers-reduced-motion: reduce)
+    .dpg-nav *
+        transition: none !important

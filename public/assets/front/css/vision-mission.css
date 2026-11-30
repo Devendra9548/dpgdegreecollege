@@ -1,0 +1,561 @@
+:root {
+  --bs-body-font-family: Libre Baskerville, serif;
+  --bs-body-color: #073C44;
+  --bs-link-color: #073C44;
+  --bs-link-hover-color: #117569;
+}
+
+body {
+  font-family: "Libre Baskerville", serif;
+  color: #073C44;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Oswald", sans-serif;
+  color: #073C44;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.3px;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+p {
+  margin-bottom: 0;
+  font-size: 1rem;
+  color: #073C44;
+}
+
+ul {
+  padding-left: 0px !important;
+  margin-bottom: 0;
+  list-style: none;
+}
+
+strong, b {
+  font-weight: 700;
+}
+
+a {
+  color: #073C44;
+  text-decoration: none;
+  transition: color 0.2s;
+  text-decoration: none !important;
+}
+a:hover {
+  color: #117569;
+}
+
+.font-heading {
+  font-family: "Oswald", sans-serif;
+}
+
+.font-body {
+  font-family: "Libre Baskerville", serif;
+}
+
+.bg-teal-dark {
+  background: #073C44;
+  color: #FFFFFF;
+}
+
+.bg-blue {
+  background: #117569;
+  color: #FFFFFF;
+}
+
+.bg-teal {
+  background: #117569;
+  color: #FFFFFF;
+}
+
+.bg-yellow {
+  background: #FAC90D;
+  color: #073C44;
+}
+
+.bg-orange {
+  background: #DC5828;
+  color: #FFFFFF;
+}
+
+.bg-green {
+  background: #6EB12D;
+  color: #FFFFFF;
+}
+
+.bg-banner-red {
+  background: #AB1E23;
+  color: #FFFFFF;
+}
+
+.bg-cream {
+  background: #f9f2eb;
+}
+
+.text-teal-dark {
+  color: #073C44;
+}
+
+.text-teal {
+  color: #117569;
+}
+
+.text-yellow {
+  color: #FAC90D;
+}
+
+.text-orange {
+  color: #DC5828;
+}
+
+.text-green {
+  color: #6EB12D;
+}
+
+.btn-dpg {
+  background: #FAC90D;
+  color: #073C44;
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  border: 0;
+  border-radius: 50rem;
+  padding: 0.6rem 1.6rem;
+  transition: 0.2s;
+  text-decoration: none !important;
+}
+.btn-dpg:hover {
+  background: #00346d;
+  color: #FAC90D;
+}
+
+.btn-dpg-outline {
+  background: transparent;
+  color: #073C44;
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  border: 2px solid #073C44;
+  border-radius: 50rem;
+  padding: 0.55rem 1.5rem;
+  transition: 0.2s;
+}
+.btn-dpg-outline:hover {
+  background: #073C44;
+  color: #FFFFFF;
+}
+
+.prev-arrow, .next-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 999;
+  font-size: 21px;
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  left: -1px;
+  padding: 10px 20px;
+}
+
+.next-arrow {
+  right: 0px;
+  left: auto;
+}
+
+.prev-arrow:hover, .next-arrow:hover {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.globalbtn {
+  background: #117569;
+  font-family: "Libre Baskerville", serif;
+  font-weight: 500;
+  color: #fff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  display: inline-block;
+  font-size: 1rem;
+  z-index: 2;
+}
+.globalbtn:hover {
+  background: #000;
+}
+
+.slick-arrow {
+  z-index: 9;
+  position: absolute;
+  top: -50px;
+  width: 37px;
+  left: 0px;
+  text-align: left;
+}
+
+.slick-next {
+  left: 40px;
+}
+
+.slick-next:before, .slick-prev:before {
+  font-size: 30px;
+  opacity: 1;
+  color: #24748c;
+}
+
+.slick-list {
+  padding: 0px;
+}
+
+.slick-dots li button:before {
+  font-size: 12px;
+  color: #24748c;
+  margin-top: 15px;
+}
+
+.dpg-sec-blue {
+  background: #00346d !important;
+}
+.dpg-sec-blue a:hover {
+  background: #DC5828 !important;
+  color: #fff !important;
+}
+
+@media only screen and (max-width: 768px) {
+  .slider__control-line {
+    left: 15px;
+    top: 50%;
+    width: 3px;
+  }
+  .slider__control {
+    top: 50%;
+    left: 10%;
+    width: 44px;
+    height: 44px;
+  }
+  .slider__control--right {
+    left: auto;
+    right: 10px;
+  }
+  .slider__control--right .slider__control-line {
+    left: 28px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .globalbtn {
+    font-size: 16px;
+  }
+  .prev-arrow, .next-arrow {
+    top: 46%;
+    z-index: 999;
+    font-size: 9px;
+    background: transparent;
+    color: #fff;
+    border: 2px solid #b8b6b6;
+    padding: 5px 5px;
+  }
+}
+.vm-page {
+  color: #00346d;
+}
+.vm-page p {
+  color: #00346d;
+}
+.vm-page h1, .vm-page h2, .vm-page h3 {
+  color: #00346d;
+}
+.vm-page img {
+  max-width: 100%;
+  display: block;
+}
+.vm-page .vm-eyebrow {
+  display: inline-block;
+  font-family: "Oswald", sans-serif;
+  font-weight: 500;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 0.3rem 0.9rem;
+  margin-bottom: 0.9rem;
+  color: #00346d;
+  background: #FAC90D;
+  border-radius: 4px;
+}
+.vm-page .vm-head {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 3rem;
+}
+.vm-page .vm-head h2 {
+  font-size: 2.4rem;
+}
+.vm-page .vm-head p {
+  margin-top: 0.9rem;
+  opacity: 0.85;
+}
+.vm-page .vm-head.light h2, .vm-page .vm-head.light p {
+  color: #FFFFFF;
+}
+@media (max-width: 767px) {
+  .vm-page .vm-head h2 {
+    font-size: 1.8rem;
+  }
+}
+.vm-page .vm-btn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  font-family: "Oswald", sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  background: #FAC90D;
+  color: #00346d;
+  border: 2px solid #FAC90D;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.vm-page .vm-btn:hover {
+  background: #00346d;
+  border-color: #00346d;
+  color: #FFFFFF;
+}
+.vm-page .vm-btn.ghost {
+  background: transparent;
+  border-color: #FFFFFF;
+  color: #FFFFFF;
+}
+.vm-page .vm-btn.ghost:hover {
+  background: #FFFFFF;
+  color: #00346d;
+}
+.vm-page .vm-btn:focus-visible {
+  outline: 3px solid #117569;
+  outline-offset: 3px;
+}
+.vm-page .vm-photo {
+  position: relative;
+}
+.vm-page .vm-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  max-height: 460px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 14px 14px 0 #eaf1fa;
+}
+.vm-page .vm-hero {
+  padding: 5rem 0 5.5rem;
+  background: linear-gradient(115deg, rgba(0, 52, 109, 0.96) 35%, rgba(0, 52, 109, 0.82)), url("/assets/front/images/about/hero.jpg") center/cover no-repeat;
+  color: #FFFFFF;
+  border-bottom: 6px solid #FAC90D;
+}
+.vm-page .vm-hero h1 {
+  color: #FFFFFF;
+  font-size: clamp(2.4rem, 5.5vw, 4rem);
+  text-transform: uppercase;
+  margin: 0.5rem 0 1rem;
+}
+.vm-page .vm-hero p {
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 520px;
+  font-size: 1.1rem;
+}
+.vm-page .vm-crumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.95rem;
+}
+.vm-page .vm-crumb li {
+  color: rgba(255, 255, 255, 0.8);
+  margin-right: 10px;
+}
+.vm-page .vm-crumb li:not(:last-child)::after {
+  content: "";
+  margin-left: 0.6rem;
+}
+.vm-page .vm-crumb li a {
+  color: #FAC90D;
+}
+.vm-page .vm-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+.vm-page .vm-badges li {
+  padding: 0.75rem 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+}
+.vm-page .vm-badges li span {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+.vm-page .vm-badges li strong {
+  font-family: "Oswald", sans-serif;
+  font-weight: 500;
+  color: #FAC90D;
+}
+.vm-page .vm-hero-img {
+  position: relative;
+  min-height: 340px;
+  overflow: hidden;
+  border-top: 6px solid #FAC90D;
+  border-radius: 10px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+}
+@media (min-width: 992px) {
+  .vm-page .vm-hero-img {
+    min-height: 420px;
+  }
+}
+.vm-page .vm-hero-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.vm-page .vm-hero-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 52, 109, 0.92) 5%, transparent 55%);
+}
+.vm-page .vm-hero-img .vm-cap {
+  position: absolute;
+  left: 1.75rem;
+  right: 1.75rem;
+  bottom: 1.5rem;
+  z-index: 1;
+}
+.vm-page .vm-hero-img .vm-cap strong {
+  display: block;
+  font-family: "Oswald", sans-serif;
+  font-size: 2.6rem;
+  line-height: 1.1;
+  color: #FAC90D;
+}
+.vm-page .vm-hero-img .vm-cap span {
+  color: #FFFFFF;
+}
+.vm-page .vm-vision {
+  padding: 5rem 0;
+}
+.vm-page .vm-vision h2 {
+  font-size: 2.3rem;
+  margin-bottom: 1.5rem;
+}
+@media (max-width: 767px) {
+  .vm-page .vm-vision h2 {
+    font-size: 1.8rem;
+  }
+}
+.vm-page .vm-quote {
+  position: relative;
+  margin: 0;
+  padding: 2rem 2rem 2rem 2.25rem;
+  background: #eaf1fa;
+  border-left: 6px solid #00346d;
+  border-radius: 0 12px 12px 0;
+}
+.vm-page .vm-quote i {
+  position: absolute;
+  top: -16px;
+  right: 24px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #FAC90D;
+  color: #00346d;
+}
+.vm-page .vm-quote p {
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.9;
+}
+.vm-page .vm-mission {
+  padding: 5rem 0;
+  background: #eaf1fa;
+}
+.vm-page .vm-mission-list {
+  display: grid;
+  gap: 1rem;
+}
+.vm-page .vm-mission-list li {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.25rem 1.5rem;
+  background: #FFFFFF;
+  border-left: 5px solid #00346d;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 52, 109, 0.07);
+}
+.vm-page .vm-mission-list li .ico {
+  flex: 0 0 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #00346d;
+  color: #FAC90D;
+  font-size: 1.3rem;
+}
+.vm-page .vm-mission-list li h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+  color: #117569;
+}
+.vm-page .vm-mission-list li p {
+  font-size: 0.95rem;
+}
+.vm-page .vm-values {
+  padding: 5rem 0;
+  background: #00346d;
+}
+.vm-page .vm-value {
+  height: 100%;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  transition: background 0.2s, border-color 0.2s;
+}
+.vm-page .vm-value i {
+  font-size: 2rem;
+  color: #FAC90D;
+  margin-bottom: 1rem;
+}
+.vm-page .vm-value h3 {
+  color: #FFFFFF;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.vm-page .vm-value p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+}
+.vm-page .vm-value:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #FAC90D;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vm-page * {
+    transition: none !important;
+  }
+}/*# sourceMappingURL=vision-mission.css.map */

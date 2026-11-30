@@ -1,0 +1,159 @@
+@import 'style.sass'
+
+$vm-blue-dark: #00346d
+$vm-blue-soft: #eaf1fa
+$vm-line: #d5e1f0
+
+=rise($bp)
+    @media (min-width: $bp)
+        @content
+
+=fall($bp)
+    @media (max-width: $bp - 1px)
+        @content
+
+.courses-page
+    // Intro row
+    .co-section
+        padding: 5rem 0
+        background: $dpg-white
+        +fall($bp-md)
+            padding: 3rem 0
+
+    .co-intro
+        display: flex
+        align-items: flex-end
+        justify-content: space-between
+        flex-wrap: wrap
+        gap: 1.25rem
+        margin-bottom: 2.5rem
+        padding-bottom: 1.5rem
+        border-bottom: 2px solid $vm-line
+        h2
+            font-size: 2.2rem
+            margin: 0
+        +fall($bp-md)
+            h2
+                font-size: 1.7rem
+
+    // Course groups
+    .co-group
+        margin-bottom: 2.5rem
+        &:last-child
+            margin-bottom: 0
+
+    .co-group__head
+        display: flex
+        align-items: center
+        gap: 1rem
+        margin-bottom: 1.25rem
+        .ico
+            flex: 0 0 48px
+            height: 48px
+            display: grid
+            place-items: center
+            border-radius: 12px
+            background: $dpg-blue
+            color: $dpg-yellow
+            font-size: 1.25rem
+        h3
+            margin: 0
+            font-size: 1.4rem
+            color: $dpg-blue
+        em
+            margin-left: auto
+            font-style: normal
+            font-family: $fontHeading
+            font-weight: 500
+            font-size: .85rem
+            padding: .25rem .8rem
+            border-radius: 20px
+            background: $vm-blue-soft
+            color: $dpg-blue
+
+    .co-grid
+        display: grid
+        grid-template-columns: 1fr
+        gap: .85rem
+        +rise($bp-md)
+            grid-template-columns: repeat(2, 1fr)
+        +rise($bp-xl)
+            grid-template-columns: repeat(3, 1fr)
+
+    .co-card
+        display: flex
+        align-items: center
+        gap: .85rem
+        padding: 1rem 1.15rem
+        background: $dpg-white
+        border: 1px solid $vm-line
+        border-left: 5px solid $dpg-blue
+        border-radius: 8px
+        box-shadow: 0 8px 24px rgba($dpg-blue, .06)
+        transition: transform .2s, box-shadow .2s, border-color .2s
+        i
+            color: $dpg-teal
+            font-size: 1rem
+        span
+            font-family: $fontHeading
+            font-weight: 500
+            font-size: .98rem
+            line-height: 1.35
+            color: $dpg-blue
+        &:hover
+            transform: translateY(-3px)
+            border-left-color: $dpg-yellow
+            box-shadow: 0 14px 30px rgba($dpg-blue, .14)
+
+    // Sidebar
+    .co-side
+        position: sticky
+        top: 1.5rem
+        background: $vm-blue-dark
+        border-radius: 12px
+        overflow: hidden
+        box-shadow: 14px 14px 0 $vm-blue-soft
+        +fall($bp-lg)
+            position: static
+            box-shadow: none
+
+    .co-side__title
+        margin: 0
+        padding: 1.1rem 1.5rem
+        font-size: 1.2rem
+        color: $dpg-blue
+        background: $dpg-yellow
+        text-transform: uppercase
+        letter-spacing: 1px
+
+    .co-side__list
+        padding: .5rem 0
+        li
+            border-bottom: 1px dashed rgba($dpg-white, .25)
+            &:last-child
+                border-bottom: 0
+        a
+            display: flex
+            align-items: flex-start
+            gap: .7rem
+            padding: .9rem 1.5rem
+            font-family: $fontHeading
+            font-size: .95rem
+            color: $dpg-white
+            transition: background .2s, color .2s, padding-left .2s
+            i
+                font-size: .7rem
+                margin-top: .4rem
+                color: $dpg-yellow
+            &:hover,
+            &.active
+                background: $dpg-white
+                color: $dpg-blue
+                padding-left: 1.9rem
+            &:focus-visible
+                outline: 3px solid $dpg-teal
+                outline-offset: -3px
+
+    @media (prefers-reduced-motion: reduce)
+        *
+            transition: none !important

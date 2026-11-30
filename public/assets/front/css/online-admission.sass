@@ -1,0 +1,350 @@
+@import 'style.sass'
+
+$vm-blue-dark: #00346d
+$vm-blue-soft: #eaf1fa
+$vm-line: #d5e1f0
+
+=rise($bp)
+    @media (min-width: $bp)
+        @content
+
+=fall($bp)
+    @media (max-width: $bp - 1px)
+        @content
+
+.admission-page
+    // Hero call link
+    .ad-call
+        display: inline-flex
+        align-items: center
+        gap: .6rem
+        margin-top: 1.5rem
+        font-family: $fontHeading
+        font-size: 1.3rem
+        color: $dpg-yellow
+        &:hover
+            color: $dpg-white
+
+    // Registration form
+    .ad-form
+        padding: 2rem
+        background: $dpg-white
+        border-top: 6px solid $dpg-yellow
+        border-radius: 10px
+        box-shadow: 0 25px 60px rgba(0, 0, 0, .35)
+        h2
+            margin-bottom: 1.25rem
+            font-size: 1.8rem
+            color: $dpg-blue
+        +fall($bp-md)
+            padding: 1.5rem
+
+    .ad-field
+        margin-bottom: 1rem
+        label
+            display: block
+            margin-bottom: .3rem
+            font-family: $fontHeading
+            font-weight: 500
+            font-size: .9rem
+            color: $dpg-blue
+        input,
+        select
+            width: 100%
+            padding: .7rem .9rem
+            font-size: 1rem
+            color: $dpg-blue
+            background: $vm-blue-soft
+            border: 1px solid $vm-line
+            border-radius: 6px
+            transition: border-color .2s, box-shadow .2s
+            &:focus-visible
+                outline: 3px solid $dpg-teal
+                outline-offset: 1px
+                border-color: $dpg-blue
+        small
+            display: block
+            margin-top: .3rem
+            font-size: .8rem
+            color: #c0182b
+
+    .ad-error
+        display: block
+        margin-top: .6rem
+        font-size: .85rem
+        color: #c0182b
+
+    .ad-alert
+        margin-bottom: 1rem
+        padding: .8rem 1rem
+        background: $vm-blue-soft
+        border-left: 5px solid $dpg-teal
+        border-radius: 6px
+        color: $dpg-blue
+
+    .ad-form__foot
+        display: flex
+        align-items: center
+        flex-wrap: wrap
+        gap: 1rem
+        margin-top: 1.25rem
+        .vm-btn
+            cursor: pointer
+
+    // Who we are
+    .ad-about
+        padding: 5rem 0
+        .vm-head
+            max-width: 900px
+            p
+                text-align: justify
+                line-height: 1.9
+        +fall($bp-md)
+            padding: 3rem 0
+
+    .ad-awards
+        display: grid
+        gap: 1.5rem
+        grid-template-columns: 1fr
+        +rise($bp-md)
+            grid-template-columns: repeat(3, 1fr)
+
+    .ad-award
+        padding: 2rem 1.5rem
+        text-align: center
+        background: $vm-blue-soft
+        border-bottom: 5px solid $dpg-yellow
+        border-radius: 12px
+        .ico
+            display: grid
+            place-items: center
+            width: 72px
+            height: 72px
+            margin: 0 auto 1rem
+            border-radius: 50%
+            background: $dpg-blue
+            color: $dpg-yellow
+            font-size: 1.8rem
+        h3
+            font-size: 1.25rem
+            margin-bottom: .3rem
+        p
+            margin: 0
+            opacity: .85
+
+    // Courses grid
+    .ad-courses
+        padding: 5rem 0
+        background: $vm-blue-soft
+        +fall($bp-md)
+            padding: 3rem 0
+
+    .ad-courses__grid
+        display: grid
+        gap: 1.25rem
+        grid-template-columns: 1fr
+        +rise(480px)
+            grid-template-columns: repeat(2, 1fr)
+        +rise($bp-lg)
+            grid-template-columns: repeat(3, 1fr)
+        +rise($bp-xl)
+            grid-template-columns: repeat(4, 1fr)
+
+    .ad-course
+        display: flex
+        flex-direction: column
+        height: 100%
+        background: $dpg-white
+        border-radius: 10px
+        overflow: hidden
+        box-shadow: 0 8px 24px rgba($dpg-blue, .08)
+        transition: transform .2s, box-shadow .2s
+        &:hover
+            transform: translateY(-4px)
+            box-shadow: 0 16px 34px rgba($dpg-blue, .18)
+            .ad-course__img img
+                transform: scale(1.06)
+        &:focus-visible
+            outline: 3px solid $dpg-teal
+            outline-offset: 3px
+
+    .ad-course__img
+        height: 160px
+        overflow: hidden
+        img
+            width: 100%
+            height: 100%
+            object-fit: cover
+            transition: transform .4s
+
+    .ad-course__body
+        flex: 1
+        padding: 1rem 1.15rem 1.25rem
+        text-align: center
+        border-bottom: 4px solid $dpg-yellow
+        h3
+            margin-bottom: .5rem
+            font-size: 1.1rem
+            color: $dpg-blue
+        span
+            font-family: $fontHeading
+            font-size: .9rem
+            color: $dpg-teal
+            i
+                margin-left: .3rem
+                font-size: .75rem
+
+    // Advantage
+    .ad-advantage
+        padding: 5rem 0
+        +fall($bp-md)
+            padding: 3rem 0
+
+    .ad-advantage__title
+        margin-bottom: 1.75rem
+        font-size: 2.4rem
+        em
+            display: block
+            font-style: normal
+            color: $dpg-teal
+        +fall($bp-md)
+            font-size: 1.8rem
+
+    .ad-advantage__list
+        display: grid
+        gap: .85rem
+        li
+            display: flex
+            align-items: center
+            gap: 1rem
+            padding: .9rem 1.15rem
+            background: $dpg-white
+            border: 1px solid $vm-line
+            border-left: 5px solid $dpg-blue
+            border-radius: 8px
+            box-shadow: 0 8px 24px rgba($dpg-blue, .06)
+            .ico
+                flex: 0 0 42px
+                height: 42px
+                display: grid
+                place-items: center
+                border-radius: 10px
+                background: $dpg-blue
+                color: $dpg-yellow
+            span:last-child
+                font-family: $fontHeading
+                font-weight: 500
+                color: $dpg-blue
+
+    // Sidebar (same look as Courses Offered page)
+    .co-side
+        position: static
+        background: $vm-blue-dark
+        border-radius: 12px
+        overflow: hidden
+        box-shadow: 14px 14px 0 $vm-blue-soft
+        +fall($bp-lg)
+            box-shadow: none
+
+    .co-side__title
+        margin: 0
+        padding: 1.1rem 1.5rem
+        font-size: 1.2rem
+        color: $dpg-blue
+        background: $dpg-yellow
+        text-transform: uppercase
+        letter-spacing: 1px
+
+    .co-side__list
+        padding: .5rem 0
+        li
+            border-bottom: 1px dashed rgba($dpg-white, .25)
+            &:last-child
+                border-bottom: 0
+        a
+            display: flex
+            align-items: flex-start
+            gap: .7rem
+            padding: .9rem 1.5rem
+            font-family: $fontHeading
+            font-size: .95rem
+            color: $dpg-white
+            transition: background .2s, color .2s, padding-left .2s
+            i
+                font-size: .7rem
+                margin-top: .4rem
+                color: $dpg-yellow
+            &:hover,
+            &.active
+                background: $dpg-white
+                color: $dpg-blue
+                padding-left: 1.9rem
+            &:focus-visible
+                outline: 3px solid $dpg-teal
+                outline-offset: -3px
+
+    // Contact + glimpse
+    .ad-contact
+        padding: 4rem 0 5rem
+        background: $vm-blue-dark
+
+    .ad-contact__card
+        padding: 2.5rem
+        background: $dpg-white
+        border-top: 6px solid $dpg-yellow
+        border-radius: 10px
+        h2
+            margin-bottom: 1.5rem
+            font-size: 1.4rem
+        +fall($bp-md)
+            padding: 1.5rem
+
+    .ad-contact__list
+        display: grid
+        gap: 1.25rem
+        li
+            display: flex
+            align-items: center
+            gap: 1rem
+            .ico
+                flex: 0 0 48px
+                height: 48px
+                display: grid
+                place-items: center
+                border-radius: 8px
+                background: $dpg-blue
+                color: $dpg-yellow
+            address,
+            a
+                margin: 0
+                font-style: normal
+                font-size: .95rem
+                color: $dpg-blue
+            a:hover
+                color: $dpg-teal
+
+    .ad-glimpse
+        border-radius: 10px
+        overflow: hidden
+        img
+            width: 100%
+            height: 280px
+            object-fit: cover
+        .carousel-control-prev,
+        .carousel-control-next
+            top: 50%
+            bottom: auto
+            width: 44px
+            height: 44px
+            margin: 0 .75rem
+            transform: translateY(-50%)
+            opacity: 1
+            border-radius: 6px
+            background: $dpg-yellow
+            color: $dpg-blue
+            &:focus-visible
+                outline: 3px solid $dpg-teal
+
+    @media (prefers-reduced-motion: reduce)
+        *
+            transition: none !important

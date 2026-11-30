@@ -1,0 +1,280 @@
+@import 'style.sass'
+
+$vm-blue-dark: #00346d
+$vm-blue-soft: #eaf1fa
+$vm-line: #d5e1f0
+
+=rise($bp)
+    @media (min-width: $bp)
+        @content
+
+=fall($bp)
+    @media (max-width: $bp - 1px)
+        @content
+
+.vac-page
+    // Intro
+    .vac-intro
+        margin-bottom: 2rem
+        h2
+            margin-bottom: 1.25rem
+            font-size: 2.2rem
+        +fall($bp-md)
+            h2
+                font-size: 1.7rem
+
+    .vac-lead
+        margin: 0
+        padding: 1.5rem 1.75rem
+        font-size: 1.12rem
+        line-height: 1.85
+        background: $vm-blue-soft
+        border-left: 6px solid $dpg-yellow
+        border-radius: 0 12px 12px 0
+
+    // Stats
+    .vac-stats
+        display: grid
+        gap: 1rem
+        margin-bottom: 2rem
+        grid-template-columns: repeat(2, 1fr)
+        +rise($bp-md)
+            grid-template-columns: repeat(4, 1fr)
+
+    .vac-stat
+        display: flex
+        flex-direction: column
+        align-items: center
+        padding: 1.4rem 1rem
+        text-align: center
+        background: $dpg-blue
+        border-bottom: 5px solid $dpg-yellow
+        border-radius: 12px
+        i
+            margin-bottom: .6rem
+            font-size: 1.4rem
+            color: $dpg-yellow
+        strong
+            font-family: $fontHeading
+            font-size: 2rem
+            line-height: 1.1
+            color: $dpg-white
+        span
+            margin-top: .25rem
+            font-size: .85rem
+            color: rgba($dpg-white, .8)
+
+    .vac-text
+        p
+            margin-bottom: 1.1rem
+            line-height: 1.9
+            text-align: justify
+            &:last-child
+                margin-bottom: 0
+
+    // Highlights
+    .vac-highlights
+        display: grid
+        gap: 1.1rem
+        margin: 2rem 0 3.5rem
+        grid-template-columns: 1fr
+        +rise(576px)
+            grid-template-columns: repeat(2, 1fr)
+
+    .vac-highlight
+        padding: 1.5rem
+        background: $dpg-white
+        border: 1px solid $vm-line
+        border-top: 5px solid $dpg-blue
+        border-radius: 10px
+        box-shadow: 0 8px 24px rgba($dpg-blue, .06)
+        transition: transform .2s, box-shadow .2s, border-color .2s
+        .ico
+            display: grid
+            place-items: center
+            width: 52px
+            height: 52px
+            margin-bottom: 1rem
+            border-radius: 12px
+            background: $dpg-blue
+            color: $dpg-yellow
+            font-size: 1.3rem
+        h3
+            margin: 0 0 .35rem
+            font-size: 1.2rem
+            color: $dpg-teal
+        p
+            margin: 0
+            font-size: .95rem
+        &:hover
+            transform: translateY(-4px)
+            border-top-color: $dpg-yellow
+            box-shadow: 0 14px 30px rgba($dpg-blue, .14)
+
+    // Block heading
+    .vac-block
+        margin-bottom: 3rem
+        &:last-child
+            margin-bottom: 0
+
+    .vac-block__head
+        display: flex
+        align-items: center
+        gap: 1rem
+        margin-bottom: 1.25rem
+        padding-bottom: 1rem
+        border-bottom: 2px solid $vm-line
+        .ico
+            flex: 0 0 48px
+            height: 48px
+            display: grid
+            place-items: center
+            border-radius: 12px
+            background: $dpg-blue
+            color: $dpg-yellow
+            font-size: 1.25rem
+        h3
+            margin: 0
+            font-size: 1.5rem
+        em
+            margin-left: auto
+            padding: .25rem .85rem
+            font-style: normal
+            font-family: $fontHeading
+            font-weight: 500
+            font-size: .85rem
+            border-radius: 20px
+            background: $vm-blue-soft
+            color: $dpg-blue
+
+    // Filter chips
+    .vac-filters
+        display: flex
+        flex-wrap: wrap
+        gap: .6rem
+        margin-bottom: 1.5rem
+
+    .vac-chip
+        padding: .45rem 1.1rem
+        font-family: $fontHeading
+        font-weight: 500
+        font-size: .9rem
+        color: $dpg-blue
+        background: $dpg-white
+        border: 1px solid $vm-line
+        border-radius: 30px
+        cursor: pointer
+        transition: background .2s, color .2s, border-color .2s
+        &:hover
+            border-color: $dpg-blue
+        &.is-active
+            background: $dpg-blue
+            border-color: $dpg-blue
+            color: $dpg-yellow
+        &:focus-visible
+            outline: 3px solid $dpg-teal
+            outline-offset: 2px
+
+    // Course cards
+    .vac-grid
+        display: grid
+        gap: 1rem
+        grid-template-columns: 1fr
+        +rise($bp-md)
+            grid-template-columns: repeat(2, 1fr)
+
+    .vac-card
+        display: flex
+        flex-direction: column
+        align-items: flex-start
+        padding: 1.25rem 1.35rem
+        background: $dpg-white
+        border: 1px solid $vm-line
+        border-radius: 12px
+        box-shadow: 0 8px 24px rgba($dpg-blue, .06)
+        transition: transform .2s, box-shadow .2s, border-color .2s
+        &[hidden]
+            display: none
+        h4
+            margin: 1rem 0 .85rem
+            font-size: 1.1rem
+            line-height: 1.4
+            color: $dpg-blue
+        &:hover
+            transform: translateY(-4px)
+            border-color: $dpg-yellow
+            box-shadow: 0 14px 30px rgba($dpg-blue, .14)
+
+    .vac-card__top
+        display: flex
+        align-items: center
+        justify-content: space-between
+        width: 100%
+
+    .vac-card__no
+        font-family: $fontHeading
+        font-size: 2rem
+        font-weight: 500
+        line-height: 1
+        color: $vm-line
+
+    .vac-card__ico
+        display: grid
+        place-items: center
+        width: 44px
+        height: 44px
+        border-radius: 50%
+        background: $vm-blue-soft
+        color: $dpg-blue
+
+    .vac-card__dept
+        margin-top: auto
+        padding: .25rem .9rem
+        font-family: $fontHeading
+        font-size: .82rem
+        border-radius: 20px
+        background: $dpg-yellow
+        color: $dpg-blue
+
+    // Previous years
+    .vac-years
+        display: grid
+        gap: .75rem
+        grid-template-columns: repeat(2, 1fr)
+        +rise($bp-md)
+            grid-template-columns: repeat(3, 1fr)
+        +rise($bp-xl)
+            grid-template-columns: repeat(4, 1fr)
+        a
+            display: flex
+            align-items: center
+            gap: .7rem
+            padding: .85rem 1rem
+            font-family: $fontHeading
+            font-weight: 500
+            color: $dpg-blue
+            background: $dpg-white
+            border: 1px solid $vm-line
+            border-radius: 8px
+            transition: background .2s, color .2s, border-color .2s
+            i:first-child
+                color: $dpg-teal
+            span
+                flex: 1
+            i:last-child
+                font-size: .75rem
+                opacity: .6
+            &:hover
+                background: $dpg-blue
+                border-color: $dpg-blue
+                color: $dpg-white
+                i
+                    color: $dpg-yellow
+                    opacity: 1
+            &:focus-visible
+                outline: 3px solid $dpg-teal
+                outline-offset: 2px
+
+    @media (prefers-reduced-motion: reduce)
+        *
+            transition: none !important

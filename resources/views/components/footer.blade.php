@@ -6,6 +6,19 @@ $f_con   = ['Contact Us', 'ERP Login', 'Information Corner', 'Examination', 'IQA
 $f_grow  = ['Placements', 'Alumni', 'Achievements', 'Photo Gallery', 'Feedback'];
 $f_learn = ['Research', 'Infrastructure', 'E-Learning', 'IGNOU Study Center', 'ITEP', 'NIRF Data'];
 @endphp
+<section class="dpg-cta">
+    <div class="container dpg-cta__in">
+        <div>
+            <h2>Admissions Open · Session 2026-27</h2>
+            <p>Begin your journey with DPG Degree College today.</p>
+        </div>
+        <div class="d-flex flex-wrap gap-3">
+            <a href="#" class="dpg-cta__btn">Apply Now</a>
+            <a href="tel:+919250008494" class="dpg-cta__btn dpg-cta__btn--line"><svg class="dpg-i"><use href="#i-phone"/></svg> +91-92500-08494</a>
+        </div>
+    </div>
+</section>
+
 <footer class="dpg-footer">
     <div class="container">
         <div class="dpg-footer__news">

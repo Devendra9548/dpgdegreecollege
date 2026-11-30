@@ -15,7 +15,107 @@ use App\Models\Blog;
 use Carbon\Carbon;
 
 Route::get('/', [frontendController::class, 'home'])->name('home');
-Route::get('about', [frontendController::class, 'about'])->name('about');
+Route::get('about-us', [frontendController::class, 'about'])->name('about');
+Route::get('about-us/vision-and-mission', [frontendController::class, 'aboutvision'])->name('aboutvision');
+Route::get('about-us/our-members', [frontendController::class, 'ourMembers'])->name('ourMembers');
+Route::get('about-us/chairmans-message', [frontendController::class, 'ChairmanMessage'])->name('ChairmanMessage');
+Route::get('about-us/principals-message/', [frontendController::class, 'PrincipalMessage'])->name('PrincipalMessage');
+Route::get('about-us/registrars-message', [frontendController::class, 'RegistrarMessage'])->name('RegistrarMessage');
+Route::get('about-us/naac', [frontendController::class, 'naac'])->name('naac');
+Route::get('about-us/dean-message', [frontendController::class, 'DeanMessage'])->name('DeanMessage');
+Route::get('about-us/annual-report', [frontendController::class, 'AnnualReport'])->name('AnnualReport');
+Route::get('about-us/annual-accounts', [frontendController::class, 'AnnualAccounts'])->name('AnnualAccounts');
+Route::get('about-us/institutional-development-plan', [frontendController::class, 'InstitutionaldevelopmentPlan'])->name('InstitutionaldevelopmentPlan');
+Route::get('about-us/affiliated-university', [frontendController::class, 'AffiliatedUniversity'])->name('AffiliatedUniversity');
+Route::get('about-us/prospective-plan', [frontendController::class, 'ProspectivePlan'])->name('ProspectivePlan');
+Route::get('about-us/sponsoring-body-cpsm-trust', [frontendController::class, 'SponsoringbodyCPSMTrust'])->name('SponsoringbodyCPSMTrust');
+Route::get('about-us/undertaking-ugc-guidelines', [frontendController::class, 'UndertakingUGCGuidelines'])->name('UndertakingUGCGuidelines');
+Route::get('about-us/organogram', [frontendController::class, 'Organogram'])->name('Organogram');
+Route::get('admission/courses-offered', [frontendController::class, 'CoursesOffered'])->name('CoursesOffered');
+Route::get('admission/fee-structure-2026-updated-with-eligibilty-and-intake-1-1', [frontendController::class, 'FeeStructureEligibilityCriteria'])->name('FeeStructureEligibilityCriteria');
+Route::get('admission/subject-combinations', [frontendController::class, 'SubjectCombinations'])->name('SubjectCombinations');
+Route::get('admission', [frontendController::class, 'OnlineAdmissionForm'])->name('OnlineAdmissionForm');
+Route::post('admission/enquiry-submit', [frontendController::class, 'AdmissionEnquirySubmit'])
+    ->middleware('throttle:5,1')
+    ->name('AdmissionEnquirySubmit');
+Route::get('admission/DPG-Degree-Prospectus-2024-25', [frontendController::class, 'Prospectus'])->name('Prospectus');
+Route::get('admission/2.1.2-POLICY-OF-RESEVATION-BY-GOV', [frontendController::class, 'PolicyOfReservationByGovt'])->name('PolicyOfReservationByGovt');
+Route::get('admission/Fee-Refund-Policy', [frontendController::class, 'FeeRefundPolicy'])->name('FeeRefundPolicy');
+
+Route::prefix('academics')->controller(frontendController::class)->group(function () {
+
+    Route::get('value-added-courses', 'ValueAddedCourses')->name('ValueAddedCourses');
+
+    // Departments
+    Route::get('departments', 'Departments')->name('Departments');
+
+    Route::get('departments/physical-science', 'PhysicalScienceDepartment')->name('PhysicalScienceDepartment');
+    Route::get('departments/physical-science/activities', 'PhysicalScienceActivities')->name('PhysicalScienceActivities');
+
+    Route::get('departments/life-science', 'LifeScienceDepartment')->name('LifeScienceDepartment');
+    Route::get('departments/life-science/profile', 'LifeScienceProfile')->name('LifeScienceProfile');
+    Route::get('departments/life-science/activities', 'LifeScienceActivities')->name('LifeScienceActivities');
+    Route::get('departments/life-science/faculty', 'LifeScienceFaculty')->name('LifeScienceFaculty');
+    Route::get('departments/life-science/courses-offered', 'LifeScienceCoursesOffered')->name('LifeScienceCoursesOffered');
+
+    Route::get('departments/computer-science', 'ComputerScienceDepartment')->name('ComputerScienceDepartment');
+    Route::get('departments/computer-science/profile', 'ComputerProfile')->name('ComputerProfile');
+    Route::get('departments/computer-science/faculty', 'ComputerFaculty')->name('ComputerFaculty');
+    Route::get('departments/computer-science/activities', 'ComputerActivities')->name('ComputerActivities');
+
+    Route::get('departments/management', 'ManagementDepartment')->name('ManagementDepartment');
+    Route::get('departments/management/profile', 'ManagementProfile')->name('ManagementProfile');
+    Route::get('departments/management/faculty', 'ManagementFaculty')->name('ManagementFaculty');
+
+    Route::get('departments/arts-humanities', 'ArtsDepartment')->name('ArtsDepartment');
+    Route::get('departments/arts-humanities/profile', 'ArtsProfile')->name('ArtsProfile');
+    Route::get('departments/arts-humanities/faculty', 'ArtsFaculty')->name('ArtsFaculty');
+    Route::get('departments/arts-humanities/activities', 'ArtsActivities')->name('ArtsActivities');
+
+    Route::get('departments/commerce', 'CommerceDepartment')->name('CommerceDepartment');
+    Route::get('departments/commerce/profile', 'CommerceProfile')->name('CommerceProfile');
+    Route::get('departments/commerce/faculty', 'CommerceFaculty')->name('CommerceFaculty');
+    Route::get('departments/commerce/activities', 'CommerceActivities')->name('CommerceActivities');
+
+    Route::get('departments/journalism-mass-communication', 'JournalismDepartment')->name('JournalismDepartment');
+    Route::get('departments/journalism-mass-communication/profile', 'JournalismProfile')->name('JournalismProfile');
+    Route::get('departments/journalism-mass-communication/faculty', 'JournalismFaculty')->name('JournalismFaculty');
+
+    // Academic Calendar
+    Route::get('academic-calendar', 'AcademicCalendar')->name('AcademicCalendar');
+
+    // Programme and Course Outcomes
+    Route::get('programme-and-course-outcomes', 'ProgrammeCourseOutcomes')->name('ProgrammeCourseOutcomes');
+    Route::get('programme-and-course-outcomes/arts-humanities', 'OutcomesArtsDepartment')->name('OutcomesArtsDepartment');
+    Route::get('programme-and-course-outcomes/arts-humanities/pg', 'OutcomesArtsPG')->name('OutcomesArtsPG');
+    Route::get('programme-and-course-outcomes/arts-humanities/ug', 'OutcomesArtsUG')->name('OutcomesArtsUG');
+    Route::get('programme-and-course-outcomes/commerce', 'OutcomesCommerceDepartment')->name('OutcomesCommerceDepartment');
+    Route::get('programme-and-course-outcomes/commerce/ug', 'OutcomesCommerceUG')->name('OutcomesCommerceUG');
+    Route::get('programme-and-course-outcomes/computer-science', 'OutcomesComputerScience')->name('OutcomesComputerScience');
+    Route::get('programme-and-course-outcomes/management', 'OutcomesManagement')->name('OutcomesManagement');
+    Route::get('programme-and-course-outcomes/science', 'OutcomesScienceDepartment')->name('OutcomesScienceDepartment');
+    Route::get('programme-and-course-outcomes/science/pg', 'OutcomesSciencePG')->name('OutcomesSciencePG');
+    Route::get('programme-and-course-outcomes/science/ug', 'OutcomesScienceUG')->name('OutcomesScienceUG');
+    Route::get('programme-and-course-outcomes/science/ug-hons', 'OutcomesScienceUGHons')->name('OutcomesScienceUGHons');
+
+    // Faculty
+    Route::get('faculty', 'Faculty')->name('Faculty');
+    Route::get('faculty/administrative', 'FacultyAdministrative')->name('FacultyAdministrative');
+    Route::get('faculty/teaching-staff', 'FacultyTeaching')->name('FacultyTeaching');
+    Route::get('faculty/non-teaching-staff', 'FacultyNonTeaching')->name('FacultyNonTeaching');
+
+    // Others
+    Route::get('lesson-plan', 'LessonPlan')->name('LessonPlan');
+    Route::get('time-table', 'TimeTable')->name('TimeTable');
+
+    // Committees
+    Route::get('committees', 'Committees')->name('Committees');
+    Route::get('committees/2025-26', 'Committee202526')->name('Committee202526');
+    Route::get('committees/2025-26/statutory-committees', 'StatutoryCommittees')->name('StatutoryCommittees');
+
+    Route::get('scholarship-schemes', 'ScholarshipSchemes')->name('ScholarshipSchemes');
+});
+
 Route::get('contact-us', [frontendController::class, 'contact'])->name('contact');
 Route::get('career', [frontendController::class, 'career'])->name('career');
 Route::post('career', [frontendController::class, 'submitcareer']);

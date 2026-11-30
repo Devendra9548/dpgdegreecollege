@@ -1,0 +1,209 @@
+@import 'style.sass'
+
+$vm-blue-dark: #00346d
+$vm-blue-soft: #eaf1fa
+$vm-line: #d5e1f0
+
+=rise($bp)
+    @media (min-width: $bp)
+        @content
+
+=fall($bp)
+    @media (max-width: $bp - 1px)
+        @content
+
+.subject-page
+    ul
+        margin: 0px
+        li
+            margin-left: 15px
+    .sc-block
+        margin-bottom: 3.5rem
+        &:last-child
+            margin-bottom: 0
+
+    .sc-sub
+        margin: 2rem 0 1rem
+        font-size: 1.3rem
+        color: $dpg-blue
+        padding-left: .9rem
+        border-left: 5px solid $dpg-yellow
+
+    // Compulsory subjects
+    .sc-compulsory
+        display: flex
+        align-items: center
+        flex-wrap: wrap
+        gap: 1.25rem 2rem
+        padding: 1.5rem 1.75rem
+        background: $vm-blue-soft
+        border-left: 6px solid $dpg-blue
+        border-radius: 0 12px 12px 0
+
+    .sc-compulsory__label
+        display: flex
+        align-items: center
+        gap: .85rem
+        i
+            display: grid
+            place-items: center
+            width: 44px
+            height: 44px
+            border-radius: 12px
+            background: $dpg-blue
+            color: $dpg-yellow
+        h3
+            margin: 0
+            font-size: 1.2rem
+
+    .sc-tags
+        display: flex
+        flex-wrap: wrap
+        gap: .7rem
+        li
+            padding: .5rem 1.25rem
+            font-family: $fontHeading
+            font-weight: 500
+            color: $dpg-blue
+            background: $dpg-white
+            border: 1px solid $vm-line
+            border-radius: 30px
+
+    .sc-compulsory--stack
+        align-items: flex-start
+        flex-direction: column
+
+    .sc-lines
+        width: 100%
+        display: grid
+        gap: .6rem
+        li
+            display: flex
+            flex-wrap: wrap
+            align-items: baseline
+            gap: .4rem 1rem
+            padding: .75rem 1rem
+            background: $dpg-white
+            border: 1px solid $vm-line
+            border-radius: 8px
+            span
+                flex: 0 0 190px
+                font-size: 1rem
+                text-transform: uppercase
+                letter-spacing: .5px
+                opacity: 1
+            strong
+                font-family: $fontHeading
+                font-weight: 500
+                color: $dpg-blue
+
+    // Elective group cards
+    .sc-groups
+        display: grid
+        gap: 1rem
+        grid-template-columns: 1fr
+        +rise($bp-md)
+            grid-template-columns: repeat(2, 1fr)
+        &.sc-groups--five
+            +rise($bp-xl)
+                grid-template-columns: repeat(3, 1fr)
+        &.sc-groups--three
+            +rise($bp-xl)
+                grid-template-columns: repeat(3, 1fr)
+
+    .sc-group
+        display: flex
+        flex-direction: column
+        background: $dpg-white
+        border: 1px solid $vm-line
+        border-radius: 10px
+        overflow: hidden
+        box-shadow: 0 8px 24px rgba($dpg-blue, .06)
+        transition: transform .2s, box-shadow .2s
+        &:hover
+            transform: translateY(-3px)
+            box-shadow: 0 14px 30px rgba($dpg-blue, .14)
+
+    .sc-group__head
+        padding: .8rem 1.25rem
+        font-family: $fontHeading
+        font-weight: 500
+        letter-spacing: .5px
+        text-transform: uppercase
+        color: $dpg-white
+        background: $dpg-blue
+        border-bottom: 4px solid $dpg-yellow
+
+    .sc-group__list
+        display: grid
+        gap: .6rem
+        padding: 1.15rem 1.25rem
+        li
+            display: flex
+            align-items: flex-start
+            gap: .7rem
+            i
+                margin-top: .3rem
+                color: $dpg-teal
+                font-size: .95rem
+            span
+                font-family: $fontHeading
+                font-weight: 500
+                line-height: 1.35
+                color: $dpg-blue
+        .sc-or
+            padding-left: 1.65rem
+            font-size: .8rem
+            font-style: italic
+            text-transform: uppercase
+            letter-spacing: 1px
+            opacity: .6
+
+    .sc-group__note
+        margin: auto 0 0
+        padding: .65rem 1.25rem
+        font-size: .85rem
+        font-style: italic
+        background: $vm-blue-soft
+        color: $dpg-blue
+
+    // B.Sc. streams
+    .sc-streams
+        display: grid
+        gap: 1rem
+        grid-template-columns: 1fr
+        +rise($bp-md)
+            grid-template-columns: repeat(2, 1fr)
+
+    .sc-stream
+        display: flex
+        gap: 1.25rem
+        padding: 1.25rem 1.5rem
+        background: $dpg-white
+        border-left: 5px solid $dpg-blue
+        border-radius: 8px
+        box-shadow: 0 8px 24px rgba($dpg-blue, .07)
+        .ico
+            flex: 0 0 52px
+            height: 52px
+            display: grid
+            place-items: center
+            border-radius: 12px
+            background: $dpg-blue
+            color: $dpg-yellow
+            font-size: 1.3rem
+        h4
+            margin: 0 0 .3rem
+            font-size: 1.15rem
+            color: $dpg-teal
+        p
+            margin: 0
+            font-size: .95rem
+
+    @media (prefers-reduced-motion: reduce)
+        *
+            transition: none !important
+
+.co-side__list
+    li
+        margin-left: 0px !important

@@ -23,6 +23,12 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+<style>
+.dpg-tour__cta:hover{
+    background: #DC5828 !important;
+    color: #FFFFFF !important;
+}
+</style>
 @endsection
 @section('body')
 <div id="dp" aria-hidden="true">
@@ -755,28 +761,6 @@ $newsltters=[
     </div>
 </section>
 
-
-
-<!-- 
-<section class="dpg-sec dpg-sec--soft dpg-research">
-    <div class="container">
-        <div class="dpg-head dpg-head--left">
-            <span class="dpg-head__eyebrow dpg-head__eyebrow--left">Research</span>
-            <h2 class="dpg-head__title">Research Excellence</h2>
-            <p class="dpg-head__sub">Turning knowledge and ideas into discoveries, innovation and real-world impact.</p>
-        </div>
-        <div class="dpg-research__grid">
-            @foreach($research as $r)
-            <div class="dpg-research__card">
-                <span class="dpg-research__icon"><svg class="dpg-i"><use href="#{{ $r[0] }}"/></svg></span>
-                <div class="dpg-research__num"><span class="dpg-count" data-count="{{ $r[1] }}">{{ $r[1] }}</span>{{ $r[2] }}</div>
-                <p>{{ $r[3] }}</p>
-            </div>
-            @endforeach
-        </div>
-    </div>
-</section> -->
-
 <section class="dpg-sec dpg-star">
     <div class="container">
         <div class="dpg-star__grid">
@@ -988,18 +972,6 @@ $ourteam=[
     </div>
 </section>
 
-<section class="dpg-cta">
-    <div class="container dpg-cta__in">
-        <div>
-            <h2>Admissions Open · Session 2026-27</h2>
-            <p>Begin your journey with DPG Degree College today.</p>
-        </div>
-        <div class="d-flex flex-wrap gap-3">
-            <a href="#" class="dpg-cta__btn">Apply Now</a>
-            <a href="tel:+919250008494" class="dpg-cta__btn dpg-cta__btn--line"><svg class="dpg-i"><use href="#i-phone"/></svg> +91-92500-08494</a>
-        </div>
-    </div>
-</section>
 
 <script>
 (function () {

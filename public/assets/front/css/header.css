@@ -429,4 +429,67 @@ a:hover {
     padding: 0.45rem 0.9rem;
     font-size: 13px;
   }
+}
+.dpg-toggler {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 1.6rem;
+  color: #073C44;
+}
+.dpg-toggler .icon-close {
+  display: none;
+}
+.dpg-toggler[aria-expanded=true] .icon-open {
+  display: none;
+}
+.dpg-toggler[aria-expanded=true] .icon-close {
+  display: block;
+}
+.dpg-toggler:focus-visible {
+  outline: 3px solid #117569;
+  outline-offset: 2px;
+}
+
+.dpg-nav .dropdown-submenu {
+  position: relative;
+}
+.dpg-nav .dropdown-submenu > .submenu-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.dpg-nav .dropdown-submenu > .submenu-toggle::after {
+  content: "\f054";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 0.7rem;
+  color: #FAC90D;
+}
+@media (max-width: 1199px) {
+  .dpg-nav .dropdown-submenu > .dropdown-menu {
+    position: static;
+    margin: 0 0 0 1rem;
+    border: 0;
+    box-shadow: none;
+  }
+}
+@media (min-width: 1200px) {
+  .dpg-nav .dropdown-submenu > .dropdown-menu {
+    top: 0;
+    left: 100%;
+    margin-top: -1px;
+  }
+  .dpg-nav .dropdown-submenu:hover > .dropdown-menu {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dpg-nav * {
+    transition: none !important;
+  }
 }/*# sourceMappingURL=header.css.map */

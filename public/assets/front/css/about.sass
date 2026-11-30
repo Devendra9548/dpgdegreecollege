@@ -1,0 +1,445 @@
+@import 'style.sass'
+
+// about.sass  →  compile to /assets/front/css/about.css
+// Variables ($dpg-blue, $dpg-yellow, $fontHeading, $bp-*, etc.) come from your main sass.
+// If compiling alone, add:  @import 'variables'
+
+$ab-blue-dark: #00346d
+$ab-blue-soft: #eaf1fa
+$ab-line: #d5e1f0
+
+=sec($py: 5rem)
+    padding: $py 0
+
+=rise($bp)
+    @media (min-width: $bp)
+        @content
+
+=fall($bp)
+    @media (max-width: $bp - 1px)
+        @content
+
+.about-page
+    color: $dpg-blue
+    p
+        color: $dpg-blue
+    h1, h2, h3
+        color: $dpg-blue
+
+    // ---------- shared ----------
+    .ab-eyebrow
+        display: inline-block
+        font-family: $fontHeading
+        font-weight: 500
+        font-size: .8rem
+        letter-spacing: 1.5px
+        text-transform: uppercase
+        padding: .3rem .9rem
+        margin-bottom: .9rem
+        color: $dpg-blue
+        background: $dpg-yellow
+        border-radius: 4px
+        &.on-dark
+            background: $dpg-yellow
+            color: $dpg-blue
+
+    .ab-head
+        text-align: center
+        max-width: 640px
+        margin: 0 auto 3rem
+        h2
+            font-size: 2.4rem
+        p
+            margin-top: .9rem
+            opacity: .85
+        &.light
+            h2, p
+                color: $dpg-white
+        +fall($bp-md)
+            h2
+                font-size: 1.8rem
+
+    .ab-btn
+        display: inline-block
+        margin-top: 1.5rem
+        padding: .75rem 2rem
+        font-family: $fontHeading
+        font-weight: 500
+        letter-spacing: .5px
+        background: $dpg-yellow
+        color: $dpg-blue
+        border: 2px solid $dpg-yellow
+        border-radius: 6px
+        transition: background .2s, color .2s, border-color .2s
+        &:hover
+            background: $dpg-blue
+            border-color: $dpg-blue
+            color: $dpg-white
+        &.ghost
+            background: transparent
+            border-color: $dpg-white
+            color: $dpg-white
+            &:hover
+                background: $dpg-white
+                color: $dpg-blue
+        &:focus-visible
+            outline: 3px solid $dpg-teal
+            outline-offset: 3px
+
+    img
+        max-width: 100%
+        display: block
+
+    // ---------- hero ----------
+    .ab-hero
+        position: relative
+        padding: 5rem 0 5.5rem
+        background: linear-gradient(115deg, rgba($ab-blue-dark, .96) 35%, rgba($dpg-blue, .82)), url('/assets/front/images/about/hero.jpg') center / cover no-repeat
+        color: $dpg-white
+        border-bottom: 6px solid $dpg-yellow
+        h1
+            color: $dpg-white
+            font-size: clamp(2.6rem, 6vw, 4.5rem)
+            text-transform: uppercase
+            margin: .5rem 0 1rem
+        p
+            color: rgba($dpg-white, .9)
+            max-width: 560px
+            font-size: 1.1rem
+
+    .ab-crumb
+        display: flex
+        gap: .6rem
+        font-family: $fontHeading
+        font-size: .95rem
+        li
+            color: rgba($dpg-white, .8)
+            margin-right: 10px
+            &:not(:last-child)::after
+                content: ""
+                margin-left: .6rem
+            a
+                color: $dpg-yellow
+
+    .ab-badges
+        display: flex
+        flex-wrap: wrap
+        gap: 1rem
+        margin-top: 2.5rem
+        li
+            padding: .75rem 1.25rem
+            border: 1px solid rgba($dpg-white, .3)
+            border-radius: 8px
+            background: rgba($dpg-white, .08)
+            backdrop-filter: blur(4px)
+            span
+                display: block
+                font-size: .8rem
+                opacity: .8
+            strong
+                font-family: $fontHeading
+                font-weight: 500
+                color: $dpg-yellow
+
+    // hero image
+    .ab-hero-img
+        position: relative
+        min-height: 340px
+        overflow: hidden
+        border-top: 6px solid $dpg-yellow
+        border-radius: 10px
+        box-shadow: 0 25px 60px rgba(0, 0, 0, .35)
+        +rise($bp-lg)
+            min-height: 420px
+        img
+            position: absolute
+            inset: 0
+            width: 100%
+            height: 100%
+            object-fit: cover
+        &::after
+            content: ""
+            position: absolute
+            inset: 0
+            background: linear-gradient(to top, rgba($ab-blue-dark, .92) 5%, transparent 55%)
+        .ab-reg-cap
+            position: absolute
+            left: 1.75rem
+            right: 1.75rem
+            bottom: 1.5rem
+            z-index: 1
+            strong
+                display: block
+                font-family: $fontHeading
+                font-size: 2.8rem
+                line-height: 1.1
+                color: $dpg-yellow
+            span
+                color: $dpg-white
+                font-size: 1rem
+
+    // ---------- who we are ----------
+    .ab-who
+        +sec
+        h2
+            font-size: 2.3rem
+            margin-bottom: 1.25rem
+        p
+            text-align: justify
+            margin-bottom: 1rem
+        +fall($bp-md)
+            h2
+                font-size: 1.8rem
+
+    .ab-who-img
+        position: relative
+        img
+            width: 100%
+            border-radius: 0 0 90px 0
+            box-shadow: 14px 14px 0 $ab-blue-soft
+        .ab-who-tag
+            position: absolute
+            right: -10px
+            bottom: 28px
+            background: $dpg-blue
+            color: $dpg-white
+            padding: .9rem 1.4rem
+            border-radius: 8px 0 0 8px
+            font-family: $fontHeading
+            line-height: 1.3
+            strong
+                color: $dpg-yellow
+                font-size: 1.4rem
+        +fall($bp-md)
+            .ab-who-tag
+                right: 0
+
+    // ---------- stats ----------
+    .ab-stats
+        padding: 3.5rem 0
+        background: $dpg-blue
+    .ab-stat
+        strong
+            display: block
+            font-family: $fontHeading
+            font-size: clamp(2.2rem, 5vw, 3.2rem)
+            color: $dpg-yellow
+            line-height: 1.1
+        span
+            font-family: $fontHeading
+            color: $dpg-white
+            font-size: 1.1rem
+
+    // ---------- campus ----------
+    .ab-campus
+        +sec
+        background: $ab-blue-soft
+
+    .ab-campus-img
+        padding: 12px
+        border: 4px solid $dpg-blue
+        border-radius: 6px
+        background: $dpg-white
+        position: relative
+        &::before
+            content: ""
+            position: absolute
+            top: -4px
+            left: -4px
+            right: -4px
+            height: 8px
+            background: linear-gradient(90deg, $dpg-orange 0 25%, $dpg-yellow 25% 50%, $dpg-green 50% 75%, $dpg-red 75% 100%)
+        img
+            width: 100%
+
+    .ab-campus-list
+        display: grid
+        gap: 1.75rem
+        li
+            display: flex
+            gap: 1.25rem
+            .ico
+                flex: 0 0 56px
+                height: 56px
+                display: grid
+                place-items: center
+                border-radius: 14px
+                background: $dpg-blue
+                color: $dpg-yellow
+                font-size: 1.4rem
+            h3
+                font-size: 1.35rem
+                margin-bottom: .4rem
+                color: $dpg-teal
+            p
+                text-align: justify
+
+    // ---------- courses ----------
+    .ab-courses
+        +sec
+        background: $ab-blue-dark
+
+    .ab-dept
+        gap: .6rem
+        .nav-link
+            text-align: left
+            font-family: $fontHeading
+            font-weight: 500
+            font-size: .95rem
+            text-transform: uppercase
+            padding: 1rem 1.25rem
+            color: $dpg-white
+            background: rgba($dpg-white, .08)
+            border: 1px solid rgba($dpg-white, .15)
+            border-radius: 6px
+            transition: background .2s, color .2s
+            &:hover
+                background: rgba($dpg-white, .16)
+            &.active
+                background: $dpg-yellow
+                color: $dpg-blue
+                border-color: $dpg-yellow
+            &:focus-visible
+                outline: 3px solid $dpg-yellow
+                outline-offset: 2px
+
+    .ab-programs
+        height: 100%
+        padding: 1.75rem
+        background: $dpg-white
+        border-radius: 10px
+        li a
+        display: block
+        padding: .8rem 1.1rem
+        font-family: $fontHeading
+        font-weight: 500
+        color: $dpg-blue
+        background: $ab-blue-soft
+        border-left: 4px solid $dpg-blue
+        border-radius: 4px
+        transition: background .2s, color .2s, border-color .2s
+        &:hover
+            background: $dpg-blue
+            color: $dpg-white
+            border-color: $dpg-yellow
+        .ab-soon
+            padding: 2rem 0
+            text-align: center
+            opacity: .8
+
+    // ---------- recruiters ----------
+    .ab-recruiters
+        +sec
+    .ab-logo
+        height: 100px
+        display: grid
+        place-items: center
+        padding: 1rem
+        background: $dpg-white
+        border: 1px solid $ab-line
+        border-radius: 8px
+        transition: border-color .2s, transform .2s
+        img
+            max-height: 52px
+            width: auto
+            object-fit: contain
+        &:hover
+            border-color: $dpg-blue
+            transform: translateY(-3px)
+
+    // ---------- advantage ----------
+    .ab-advantage
+        padding: 5rem 0 0
+        background: linear-gradient(120deg, $dpg-blue 60%, $dpg-teal)
+        overflow: hidden
+        h2
+            color: $dpg-white
+            font-size: 2.4rem
+            margin-bottom: .75rem
+        +fall($bp-md)
+            h2
+                font-size: 1.8rem
+
+    .ab-adv-intro
+        color: rgba($dpg-white, .85)
+        margin-bottom: 1.75rem
+
+    .ab-adv-list
+        display: grid
+        gap: .9rem
+        padding-bottom: 5rem
+        li
+            display: flex
+            gap: .8rem
+            align-items: flex-start
+            color: $dpg-white
+            font-size: 1.05rem
+            i
+                color: $dpg-yellow
+                margin-top: .3rem
+        +fall($bp-lg)
+            padding-bottom: 1rem
+    .ab-adv-img
+        margin: 0 auto
+        max-height: 460px
+
+    // ---------- testimonials ----------
+    .ab-testi
+        +sec
+        background: $ab-blue-soft
+
+    .ab-card
+        height: 100%
+        margin: 0
+        padding: 2rem 1.75rem
+        display: flex
+        flex-direction: column
+        justify-content: space-between
+        background: $dpg-white
+        border-top: 5px solid $dpg-blue
+        border-radius: 8px
+        box-shadow: 0 10px 30px rgba($dpg-blue, .08)
+        blockquote
+            margin: 0 0 1.5rem
+            font-style: italic
+            line-height: 1.8
+        figcaption
+            display: flex
+            align-items: center
+            gap: .9rem
+            img
+                width: 56px
+                height: 56px
+                object-fit: cover
+                border-radius: 50%
+                border: 3px solid $dpg-yellow
+            strong
+                display: block
+                font-family: $fontHeading
+                font-weight: 600
+            span
+                font-size: .85rem
+                color: $dpg-teal
+
+    @media (prefers-reduced-motion: reduce)
+        *
+            transition: none !important
+
+.ab-advantage
+    position: relative
+    img
+        position: absolute
+        bottom: 0px
+        width: 32%
+        max-height: max-content !important
+        right: 150px
+
+@media only screen and (max-width:768px)
+    .ab-advantage
+        img
+            position: relative
+            bottom: 0px
+            width: 66%
+            max-height: -moz-max-content !important
+            max-height: max-content !important
+            right: 0px

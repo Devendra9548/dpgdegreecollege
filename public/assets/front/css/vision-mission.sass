@@ -1,0 +1,272 @@
+@import 'style.sass'
+
+$vm-blue-dark: #00346d
+$vm-blue-soft: #eaf1fa
+$vm-line: #d5e1f0
+
+=rise($bp)
+    @media (min-width: $bp)
+        @content
+
+=fall($bp)
+    @media (max-width: $bp - 1px)
+        @content
+
+.vm-page
+    color: $dpg-blue
+    p
+        color: $dpg-blue
+    h1, h2, h3
+        color: $dpg-blue
+    img
+        max-width: 100%
+        display: block
+
+    
+    .vm-eyebrow
+        display: inline-block
+        font-family: $fontHeading
+        font-weight: 500
+        font-size: .8rem
+        letter-spacing: 1.5px
+        text-transform: uppercase
+        padding: .3rem .9rem
+        margin-bottom: .9rem
+        color: $dpg-blue
+        background: $dpg-yellow
+        border-radius: 4px
+
+    .vm-head
+        text-align: center
+        max-width: 640px
+        margin: 0 auto 3rem
+        h2
+            font-size: 2.4rem
+        p
+            margin-top: .9rem
+            opacity: .85
+        &.light
+            h2, p
+                color: $dpg-white
+        +fall($bp-md)
+            h2
+                font-size: 1.8rem
+
+    .vm-btn
+        display: inline-block
+        padding: .75rem 2rem
+        font-family: $fontHeading
+        font-weight: 500
+        letter-spacing: .5px
+        background: $dpg-yellow
+        color: $dpg-blue
+        border: 2px solid $dpg-yellow
+        border-radius: 6px
+        transition: background .2s, color .2s, border-color .2s
+        &:hover
+            background: $dpg-blue
+            border-color: $dpg-blue
+            color: $dpg-white
+        &.ghost
+            background: transparent
+            border-color: $dpg-white
+            color: $dpg-white
+            &:hover
+                background: $dpg-white
+                color: $dpg-blue
+        &:focus-visible
+            outline: 3px solid $dpg-teal
+            outline-offset: 3px
+
+    .vm-photo
+        position: relative
+        img
+            width: 100%
+            height: 100%
+            min-height: 320px
+            max-height: 460px
+            object-fit: cover
+            border-radius: 12px
+            box-shadow: 14px 14px 0 $vm-blue-soft
+
+    
+    .vm-hero
+        padding: 5rem 0 5.5rem
+        background: linear-gradient(115deg, rgba($vm-blue-dark, .96) 35%, rgba($dpg-blue, .82)), url('/assets/front/images/about/hero.jpg') center / cover no-repeat
+        color: $dpg-white
+        border-bottom: 6px solid $dpg-yellow
+        h1
+            color: $dpg-white
+            font-size: clamp(2.4rem, 5.5vw, 4rem)
+            text-transform: uppercase
+            margin: .5rem 0 1rem
+        p
+            color: rgba($dpg-white, .9)
+            max-width: 520px
+            font-size: 1.1rem
+
+    .vm-crumb
+        display: flex
+        flex-wrap: wrap
+        gap: .6rem
+        font-family: $fontHeading
+        font-size: .95rem
+        li
+            color: rgba($dpg-white, .8)
+            margin-right: 10px
+            &:not(:last-child)::after
+                content: ""
+                margin-left: .6rem
+            a
+                color: $dpg-yellow
+
+    .vm-badges
+        display: flex
+        flex-wrap: wrap
+        gap: 1rem
+        margin-top: 2.5rem
+        li
+            padding: .75rem 1.25rem
+            border: 1px solid rgba($dpg-white, .3)
+            border-radius: 8px
+            background: rgba($dpg-white, .08)
+            span
+                display: block
+                font-size: .8rem
+                opacity: .8
+            strong
+                font-family: $fontHeading
+                font-weight: 500
+                color: $dpg-yellow
+
+    .vm-hero-img
+        position: relative
+        min-height: 340px
+        overflow: hidden
+        border-top: 6px solid $dpg-yellow
+        border-radius: 10px
+        box-shadow: 0 25px 60px rgba(0, 0, 0, .35)
+        +rise($bp-lg)
+            min-height: 420px
+        img
+            position: absolute
+            inset: 0
+            width: 100%
+            height: 100%
+            object-fit: cover
+        &::after
+            content: ""
+            position: absolute
+            inset: 0
+            background: linear-gradient(to top, rgba($vm-blue-dark, .92) 5%, transparent 55%)
+        .vm-cap
+            position: absolute
+            left: 1.75rem
+            right: 1.75rem
+            bottom: 1.5rem
+            z-index: 1
+            strong
+                display: block
+                font-family: $fontHeading
+                font-size: 2.6rem
+                line-height: 1.1
+                color: $dpg-yellow
+            span
+                color: $dpg-white
+
+    
+    .vm-vision
+        padding: 5rem 0
+        h2
+            font-size: 2.3rem
+            margin-bottom: 1.5rem
+        +fall($bp-md)
+            h2
+                font-size: 1.8rem
+
+    .vm-quote
+        position: relative
+        margin: 0
+        padding: 2rem 2rem 2rem 2.25rem
+        background: $vm-blue-soft
+        border-left: 6px solid $dpg-blue
+        border-radius: 0 12px 12px 0
+        i
+            position: absolute
+            top: -16px
+            right: 24px
+            display: grid
+            place-items: center
+            width: 44px
+            height: 44px
+            border-radius: 50%
+            background: $dpg-yellow
+            color: $dpg-blue
+        p
+            font-size: 1.15rem
+            font-style: italic
+            line-height: 1.9
+
+    
+    .vm-mission
+        padding: 5rem 0
+        background: $vm-blue-soft
+
+    .vm-mission-list
+        display: grid
+        gap: 1rem
+        li
+            display: flex
+            gap: 1.25rem
+            padding: 1.25rem 1.5rem
+            background: $dpg-white
+            border-left: 5px solid $dpg-blue
+            border-radius: 8px
+            box-shadow: 0 8px 24px rgba($dpg-blue, .07)
+            .ico
+                flex: 0 0 52px
+                height: 52px
+                display: grid
+                place-items: center
+                border-radius: 12px
+                background: $dpg-blue
+                color: $dpg-yellow
+                font-size: 1.3rem
+            h3
+                font-size: 1.2rem
+                margin-bottom: .3rem
+                color: $dpg-teal
+            p
+                font-size: .95rem
+
+    
+    .vm-values
+        padding: 5rem 0
+        background: $vm-blue-dark
+
+    .vm-value
+        height: 100%
+        padding: 2rem 1.5rem
+        text-align: center
+        background: rgba($dpg-white, .06)
+        border: 1px solid rgba($dpg-white, .15)
+        border-radius: 10px
+        transition: background .2s, border-color .2s
+        i
+            font-size: 2rem
+            color: $dpg-yellow
+            margin-bottom: 1rem
+        h3
+            color: $dpg-white
+            font-size: 1.25rem
+            margin-bottom: .5rem
+        p
+            color: rgba($dpg-white, .8)
+            font-size: .95rem
+        &:hover
+            background: rgba($dpg-white, .12)
+            border-color: $dpg-yellow
+  
+    @media (prefers-reduced-motion: reduce)
+        *
+            transition: none !important

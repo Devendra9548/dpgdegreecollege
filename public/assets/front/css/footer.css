@@ -131,7 +131,7 @@ a:hover {
   text-decoration: none !important;
 }
 .btn-dpg:hover {
-  background: #073C44;
+  background: #00346d;
   color: #FAC90D;
 }
 
@@ -219,6 +219,14 @@ a:hover {
   margin-top: 15px;
 }
 
+.dpg-sec-blue {
+  background: #00346d !important;
+}
+.dpg-sec-blue a:hover {
+  background: #DC5828 !important;
+  color: #fff !important;
+}
+
 @media only screen and (max-width: 768px) {
   .slider__control-line {
     left: 15px;
@@ -295,10 +303,6 @@ a:hover {
   outline: 0;
 }
 .dpg-footer__form input::-moz-placeholder {
-  color: rgba(255, 255, 255, 0.6);
-  font-family: "Libre Baskerville", serif;
-}
-.dpg-footer__form input:-ms-input-placeholder {
   color: rgba(255, 255, 255, 0.6);
   font-family: "Libre Baskerville", serif;
 }
@@ -461,6 +465,59 @@ a:hover {
   vertical-align: -0.125em;
 }
 
+.dpg-cta {
+  padding: 2.5rem 0;
+  font-family: "Oswald", sans-serif;
+  background: #FAC90D;
+}
+.dpg-cta__in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.dpg-cta__in h2 {
+  margin: 0 0 0.2rem;
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  color: #073C44;
+}
+.dpg-cta__in p {
+  color: #073C44;
+}
+.dpg-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.8rem;
+  border: 2px solid #073C44;
+  border-radius: 50rem;
+  background: #073C44;
+  color: #FAC90D;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  transition: 0.2s;
+}
+.dpg-cta__btn:hover {
+  background: transparent;
+  color: #073C44;
+}
+.dpg-cta__btn--line {
+  background: transparent;
+  color: #073C44;
+}
+.dpg-cta__btn--line:hover {
+  background: #073C44;
+  color: #FAC90D;
+}
+
+@media (max-width: 575.98px) {
+  .dpg-cta__in {
+    justify-content: center;
+    text-align: center;
+  }
+}
 @media (max-width: 1199.98px) {
   .dpg-footer__grid {
     grid-template-columns: repeat(3, 1fr);

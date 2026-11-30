@@ -1,0 +1,107 @@
+@import 'style.sass'
+
+$vm-blue-dark: #00346d
+$vm-blue-soft: #eaf1fa
+$vm-line: #d5e1f0
+
+.ar-page
+    .ar-list
+        padding: 5rem 0
+        background: $vm-blue-soft
+
+    .ar-list__head
+        text-align: center
+        max-width: 640px
+        margin: 0 auto 3rem
+        h2
+            font-size: 2.3rem
+            color: $dpg-blue
+        p
+            margin-top: .9rem
+            opacity: .85
+        @media (max-width: 767px)
+            h2
+                font-size: 1.8rem
+
+    .ar-list__grid
+        display: grid
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr))
+        gap: 1.5rem
+        max-width: 1000px
+        margin: 0 auto
+
+    .ar-card
+        position: relative
+        padding: 2rem 1.5rem 1.5rem
+        text-align: center
+        background: $dpg-white
+        border: 1px solid $vm-line
+        border-top: 5px solid $dpg-blue
+        border-radius: 10px
+        box-shadow: 0 8px 24px rgba($dpg-blue, .07)
+        transition: transform .2s, box-shadow .2s
+        &:hover
+            transform: translateY(-4px)
+            box-shadow: 0 14px 32px rgba($dpg-blue, .14)
+        &.is-latest
+            border-top-color: $dpg-yellow
+        h3
+            font-size: 1.3rem
+            margin: 1rem 0 .3rem
+            color: $dpg-blue
+        .ar-card__year
+            display: block
+            font-size: .95rem
+            color: $dpg-teal
+            margin-bottom: 1.25rem
+        .ar-card__meta
+            display: block
+            margin-top: .9rem
+            opacity: .7
+
+    .ar-card__tag
+        position: absolute
+        top: -14px
+        right: 18px
+        padding: .2rem .8rem
+        font-family: $fontHeading
+        font-size: .75rem
+        letter-spacing: 1px
+        text-transform: uppercase
+        background: $dpg-yellow
+        color: $dpg-blue
+        border-radius: 4px
+
+    .ar-card__icon
+        width: 64px
+        height: 64px
+        margin: 0 auto
+        display: grid
+        place-items: center
+        border-radius: 14px
+        background: $dpg-blue
+        color: $dpg-yellow
+        font-size: 1.8rem
+
+    .ar-card__actions
+        display: flex
+        justify-content: center
+        flex-wrap: wrap
+        gap: .6rem
+        .vm-btn
+            padding: .5rem 1.1rem
+            font-size: .9rem
+
+    .ar-btn-outline
+        background: transparent
+        border-color: $dpg-blue
+        color: $dpg-blue
+        &:hover
+            background: $dpg-blue
+            color: $dpg-white
+
+    @media (prefers-reduced-motion: reduce)
+        .ar-card
+            transition: none
+            &:hover
+                transform: none
