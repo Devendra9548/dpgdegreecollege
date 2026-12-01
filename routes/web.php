@@ -47,52 +47,26 @@ Route::prefix('academics')->controller(frontendController::class)->group(functio
     Route::get('value-added-courses', 'ValueAddedCourses')->name('ValueAddedCourses');
 
     Route::get('departments', 'Departments')->name('Departments');
-
     Route::get('departments/physical-science', 'PhysicalScienceDepartment')->name('PhysicalScienceDepartment');
-    
     Route::get('departments/life-science', 'LifeScienceDepartment')->name('LifeScienceDepartment');
-    Route::get('departments/life-science/profile', 'LifeScienceProfile')->name('LifeScienceProfile');
-    Route::get('departments/life-science/activities', 'LifeScienceActivities')->name('LifeScienceActivities');
-    Route::get('departments/life-science/faculty', 'LifeScienceFaculty')->name('LifeScienceFaculty');
-    Route::get('departments/life-science/courses-offered', 'LifeScienceCoursesOffered')->name('LifeScienceCoursesOffered');
-
     Route::get('departments/computer-science', 'ComputerScienceDepartment')->name('ComputerScienceDepartment');
-    
     Route::get('departments/management', 'ManagementDepartment')->name('ManagementDepartment');
-    Route::get('departments/management/profile', 'ManagementProfile')->name('ManagementProfile');
-    Route::get('departments/management/faculty', 'ManagementFaculty')->name('ManagementFaculty');
-
     Route::get('departments/arts-humanities', 'ArtsDepartment')->name('ArtsDepartment');
-    Route::get('departments/arts-humanities/profile', 'ArtsProfile')->name('ArtsProfile');
-    Route::get('departments/arts-humanities/faculty', 'ArtsFaculty')->name('ArtsFaculty');
-    Route::get('departments/arts-humanities/activities', 'ArtsActivities')->name('ArtsActivities');
-
     Route::get('departments/commerce', 'CommerceDepartment')->name('CommerceDepartment');
-    Route::get('departments/commerce/profile', 'CommerceProfile')->name('CommerceProfile');
-    Route::get('departments/commerce/faculty', 'CommerceFaculty')->name('CommerceFaculty');
-    Route::get('departments/commerce/activities', 'CommerceActivities')->name('CommerceActivities');
-
     Route::get('departments/journalism-mass-communication', 'JournalismDepartment')->name('JournalismDepartment');
-    Route::get('departments/journalism-mass-communication/profile', 'JournalismProfile')->name('JournalismProfile');
-    Route::get('departments/journalism-mass-communication/faculty', 'JournalismFaculty')->name('JournalismFaculty');
-
+    
     // Academic Calendar
     Route::get('academic-calendar', 'AcademicCalendar')->name('AcademicCalendar');
 
     // Programme and Course Outcomes
     Route::get('programme-and-course-outcomes', 'ProgrammeCourseOutcomes')->name('ProgrammeCourseOutcomes');
+    
     Route::get('programme-and-course-outcomes/arts-humanities', 'OutcomesArtsDepartment')->name('OutcomesArtsDepartment');
-    Route::get('programme-and-course-outcomes/arts-humanities/pg', 'OutcomesArtsPG')->name('OutcomesArtsPG');
-    Route::get('programme-and-course-outcomes/arts-humanities/ug', 'OutcomesArtsUG')->name('OutcomesArtsUG');
     Route::get('programme-and-course-outcomes/commerce', 'OutcomesCommerceDepartment')->name('OutcomesCommerceDepartment');
-    Route::get('programme-and-course-outcomes/commerce/ug', 'OutcomesCommerceUG')->name('OutcomesCommerceUG');
     Route::get('programme-and-course-outcomes/computer-science', 'OutcomesComputerScience')->name('OutcomesComputerScience');
     Route::get('programme-and-course-outcomes/management', 'OutcomesManagement')->name('OutcomesManagement');
     Route::get('programme-and-course-outcomes/science', 'OutcomesScienceDepartment')->name('OutcomesScienceDepartment');
-    Route::get('programme-and-course-outcomes/science/pg', 'OutcomesSciencePG')->name('OutcomesSciencePG');
-    Route::get('programme-and-course-outcomes/science/ug', 'OutcomesScienceUG')->name('OutcomesScienceUG');
-    Route::get('programme-and-course-outcomes/science/ug-hons', 'OutcomesScienceUGHons')->name('OutcomesScienceUGHons');
-
+    
     // Faculty
     Route::get('faculty', 'Faculty')->name('Faculty');
     Route::get('faculty/administrative', 'FacultyAdministrative')->name('FacultyAdministrative');

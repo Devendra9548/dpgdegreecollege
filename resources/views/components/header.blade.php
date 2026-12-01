@@ -138,21 +138,11 @@
                                 <ul class="dropdown-menu">
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item submenu-toggle" href="{{ route('OutcomesArtsDepartment') }}">Department of Arts and Humanities</a>
-                                        <ul class="dropdown-menu">
-                                            <li><a class="dropdown-item" href="{{ route('OutcomesArtsPG') }}">PG Department of Arts and Humanities</a></li>
-                                            <li><a class="dropdown-item" href="{{ route('OutcomesArtsUG') }}">UG Department of Arts and Humanities</a></li>
-                                            <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ asset('uploads/pdf/Bachelor-of-Arts-Journalism-Mass-Communication.pdf') }}">Bachelor of Arts Journalism &amp; Mass Communication</a></li>
-                                            <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ asset('uploads/pdf/Bachelor-of-Tourism-and-Travel-Management.pdf') }}">Bachelor of Tourism and Travel Management</a></li>
-                                        </ul>
+                                        <a class="dropdown-item" href="{{ route('OutcomesArtsDepartment') }}">Department of Arts and Humanities</a>
                                     </li>
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item submenu-toggle" href="{{ route('OutcomesCommerceDepartment') }}">Department of Commerce</a>
-                                        <ul class="dropdown-menu">
-                                            <li><a class="dropdown-item" href="{{ route('OutcomesCommerceUG') }}">UG Department of Commerce</a></li>
-                                            <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ asset('uploads/pdf/Master-of-Commerce.pdf') }}">Master of Commerce</a></li>
-                                        </ul>
+                                        <a class="dropdown-item" href="{{ route('OutcomesCommerceDepartment') }}">Department of Commerce</a>
                                     </li>
 
                                     <li><a class="dropdown-item" href="{{ route('OutcomesComputerScience') }}">Department of Computer Science</a></li>
@@ -160,11 +150,6 @@
 
                                     <li class="dropdown-submenu">
                                         <a class="dropdown-item submenu-toggle" href="{{ route('OutcomesScienceDepartment') }}">Department of Science</a>
-                                        <ul class="dropdown-menu">
-                                            <li><a class="dropdown-item" href="{{ route('OutcomesSciencePG') }}">PG Science</a></li>
-                                            <li><a class="dropdown-item" href="{{ route('OutcomesScienceUG') }}">UG Science</a></li>
-                                            <li><a class="dropdown-item" href="{{ route('OutcomesScienceUGHons') }}">UG Science (Hons)</a></li>
-                                        </ul>
                                     </li>
 
                                     <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ asset('uploads/pdf/Masters-of-Library-and-Information-Science.pdf') }}">Master of Library and Information Science</a></li>

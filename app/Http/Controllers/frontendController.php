@@ -490,31 +490,26 @@ private function comingSoon(string $title)
 
 function ValueAddedCourses(){ return view('front.academics.value-added-courses'); }
 
-function Departments(){ return view('front.academics.computer-science-departments'); }
+function Departments(){ return view('front.academics.departments.department'); }
 
-function PhysicalScienceDepartment(){ return view('front.academics.physical-science-departments'); }
-function LifeScienceDepartment(){ return view('front.academics.life-science-departments'); }
-function ComputerScienceDepartment(){ return view('front.academics.computer-science-departments'); }
-function ManagementDepartment(){ return view('front.academics.management-science-departments'); }
-function ArtsDepartment(){ return view('front.academics.arts-science-departments'); }
-function CommerceDepartment(){ return view('front.academics.commerce-science-departments'); }
-function JournalismDepartment(){ return view('front.academics.journalism-science-departments'); }
+function PhysicalScienceDepartment(){ return view('front.academics.departments.physical-science-departments'); }
+function LifeScienceDepartment(){ return view('front.academics.departments.life-science-departments'); }
+function ComputerScienceDepartment(){ return view('front.academics.departments.computer-science-departments'); }
+function ManagementDepartment(){ return view('front.academics.departments.management-science-departments'); }
+function ArtsDepartment(){ return view('front.academics.departments.arts-science-departments'); }
+function CommerceDepartment(){ return view('front.academics.departments.commerce-science-departments'); }
+function JournalismDepartment(){ return view('front.academics.departments.journalism-science-departments'); }
 
 function AcademicCalendar(){ return view('front.academics.academic-calendar'); }
 
 // ---------- Programme and Course Outcomes ----------
-function ProgrammeCourseOutcomes(){ return $this->comingSoon('Programme and Course Outcomes'); }
-function OutcomesArtsDepartment(){ return $this->comingSoon('Outcomes: Arts and Humanities'); }
-function OutcomesArtsPG(){ return $this->comingSoon('PG Arts and Humanities Outcomes'); }
-function OutcomesArtsUG(){ return $this->comingSoon('UG Arts and Humanities Outcomes'); }
-function OutcomesCommerceDepartment(){ return $this->comingSoon('Outcomes: Commerce'); }
-function OutcomesCommerceUG(){ return $this->comingSoon('UG Commerce Outcomes'); }
-function OutcomesComputerScience(){ return $this->comingSoon('Computer Science Outcomes'); }
-function OutcomesManagement(){ return $this->comingSoon('Management Outcomes'); }
-function OutcomesScienceDepartment(){ return $this->comingSoon('Outcomes: Science'); }
-function OutcomesSciencePG(){ return $this->comingSoon('PG Science Outcomes'); }
-function OutcomesScienceUG(){ return $this->comingSoon('UG Science Outcomes'); }
-function OutcomesScienceUGHons(){ return $this->comingSoon('UG Science (Hons) Outcomes'); }
+function ProgrammeCourseOutcomes(){ return view('front.academics.programme-and-course-outcomes.programme-and-course-outcomes'); }
+
+function OutcomesArtsDepartment(){ return view('front.academics.programme-and-course-outcomes.department-of-arts-and-humanities'); }
+function OutcomesCommerceDepartment(){ return view('front.academics.programme-and-course-outcomes.department-of-commerce'); }
+function OutcomesComputerScience(){ return view('front.academics.programme-and-course-outcomes.department-of-computer-science'); }
+function OutcomesManagement(){ return view('front.academics.programme-and-course-outcomes.department-of-arts-and-humanities'); }
+function OutcomesScienceDepartment(){ return view('front.academics.programme-and-course-outcomes.department-of-arts-and-humanities'); }
 
 // ---------- Faculty ----------
 function Faculty(){ return $this->comingSoon('Faculty'); }
