@@ -1,0 +1,157 @@
+@import 'style.sass'
+
+.vm-page.pco-page
+    .vac-block
+        scroll-margin-top: 120px
+
+        & + .vac-block
+            margin-top: 2.5rem
+
+    .vac-years.pco-list
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+        a
+            height: 100%
+            padding: 1.1rem 1.25rem
+            border-left: 5px solid $dpg-blue
+
+            &:hover
+                border-left-color: $dpg-yellow
+
+.vm-page.fac-page
+    .fac-tabs
+        position: relative
+
+    .fac-radio
+        position: absolute
+        opacity: 0
+        pointer-events: none
+
+    .fac-nav
+        display: grid
+        grid-template-columns: 1fr
+        gap: .75rem
+        margin-bottom: 2rem
+        @media (min-width: 768px)
+            grid-template-columns: repeat(3, 1fr)
+
+        label
+            display: flex
+            align-items: center
+            gap: .75rem
+            margin: 0
+            padding: 1rem 1.25rem
+            border: 2px solid $dpg-blue
+            border-radius: 8px
+            background: #fff
+            color: $dpg-blue
+            font-weight: 600
+            cursor: pointer
+
+            &:hover
+                background: #eaf1fa
+
+            em
+                margin-left: auto
+                padding: .1rem .6rem
+                border-radius: 20px
+                background: $dpg-yellow
+                color: #111
+                font-size: .8rem
+                font-style: normal
+
+    .fac-panel
+        display: none
+
+    @each $tab in admin, teaching, staff
+        #fac-#{$tab}:checked
+            & ~ .fac-nav .fac-nav__#{$tab}
+                background: $dpg-blue
+                color: #fff
+
+            & ~ .fac-panel--#{$tab}
+                display: block
+
+        #fac-#{$tab}:focus-visible ~ .fac-nav .fac-nav__#{$tab}
+            outline: 3px solid $dpg-yellow
+            outline-offset: 2px
+
+    .fac-jump
+        display: flex
+        flex-wrap: wrap
+        gap: .5rem
+        margin: 0 0 2rem
+        padding: 0
+        list-style: none
+
+        a
+            display: block
+            padding: .35rem .85rem
+            border-radius: 20px
+            background: #eaf1fa
+            color: $dpg-blue
+            font-size: .85rem
+            text-decoration: none
+
+            &:hover
+                background: $dpg-blue
+                color: #fff
+
+    .fac-grid
+        display: grid
+        grid-template-columns: 1fr
+        gap: 1rem
+        margin: 0
+        padding: 0
+        list-style: none
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+        @media (min-width: 1200px)
+            grid-template-columns: repeat(3, 1fr)
+
+        li
+            display: flex
+            align-items: flex-start
+            gap: .9rem
+            padding: 1rem
+            border: 1px solid #e3e8ef
+            border-left: 5px solid $dpg-blue
+            border-radius: 8px
+            background: #fff
+
+            &:hover
+                border-left-color: $dpg-yellow
+
+        h4
+            margin: 0 0 .25rem
+            font-size: 1rem
+
+        p
+            margin: 0
+            color: $dpg-blue
+            font-size: .85rem
+
+        small
+            display: block
+            margin-top: .35rem
+            font-size: .78rem
+            opacity: .75
+
+    .fac-photo
+        display: flex
+        flex: 0 0 56px
+        align-items: center
+        justify-content: center
+        width: 56px
+        height: 56px
+        overflow: hidden
+        border-radius: 50%
+        background: #eaf1fa
+        color: $dpg-blue
+
+        img
+            width: 100%
+            height: 100%
+            object-fit: cover

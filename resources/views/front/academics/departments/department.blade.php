@@ -14,13 +14,13 @@
 @section('body')
     @php
         $departments = [
-            ['name' => 'Computer Science Department', 'file' => 'Arts-and-Humanities', 'icon' => 'fa-palette'],
-            ['name' => 'Physical Science Department', 'file' => 'Commerce', 'icon' => 'fa-chart-line'],
-            ['name' => 'Life Science Department', 'file' => 'Computer-Science', 'icon' => 'fa-laptop-code'],
-            ['name' => 'Management Department', 'file' => 'Management', 'icon' => 'fa-briefcase'],
-            ['name' => 'Arts & Humanities Department', 'file' => 'Science', 'icon' => 'fa-flask'],
-            ['name' => 'Commerce Department', 'file' => 'Library-and-Information-Science', 'icon' => 'fa-book'],
-            ['name' => 'Journalism and Mass Communication', 'file' => 'Computer-Science', 'icon' => 'fa-laptop-code'],
+            ['name' => 'Computer Science Department', 'file' => '/academics/departments/computer-science', 'icon' => 'fa-palette'],
+            ['name' => 'Physical Science Department', 'file' => '/academics/departments/physical-science', 'icon' => 'fa-chart-line'],
+            ['name' => 'Life Science Department', 'file' => '/academics/departments/life-science', 'icon' => 'fa-laptop-code'],
+            ['name' => 'Management Department', 'file' => '/academics/departments/management', 'icon' => 'fa-briefcase'],
+            ['name' => 'Arts & Humanities Department', 'file' => '/academics/departments/arts-humanities', 'icon' => 'fa-flask'],
+            ['name' => 'Commerce Department', 'file' => '/academics/departments/commerce', 'icon' => 'fa-book'],
+            ['name' => 'Journalism and Mass Communication', 'file' => '/academics/departments/journalism-mass-communication', 'icon' => 'fa-laptop-code'],
         ];
 
         $sidebar = [
@@ -67,8 +67,7 @@
                             <ul class="vac-years pco-list">
                                 @foreach ($departments as $d)
                                     <li>
-                                        <a href="{{ asset('assets/front/files/Programme-Course-Outcomes/' . $d['file'] . '.pdf') }}"
-                                            target="_blank" rel="noopener">
+                                        <a href="{{$d['file']}}">
                                             <i class="fa-solid {{ $d['icon'] }}" aria-hidden="true"></i>
                                             <span>{{ $d['name'] }}</span>
                                             <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>

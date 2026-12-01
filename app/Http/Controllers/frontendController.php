@@ -508,25 +508,25 @@ function ProgrammeCourseOutcomes(){ return view('front.academics.programme-and-c
 function OutcomesArtsDepartment(){ return view('front.academics.programme-and-course-outcomes.department-of-arts-and-humanities'); }
 function OutcomesCommerceDepartment(){ return view('front.academics.programme-and-course-outcomes.department-of-commerce'); }
 function OutcomesComputerScience(){ return view('front.academics.programme-and-course-outcomes.department-of-computer-science'); }
-function OutcomesManagement(){ return view('front.academics.programme-and-course-outcomes.department-of-arts-and-humanities'); }
-function OutcomesScienceDepartment(){ return view('front.academics.programme-and-course-outcomes.department-of-arts-and-humanities'); }
+function OutcomesManagement(){ return view('front.academics.programme-and-course-outcomes.department-of-management'); }
+function OutcomesScienceDepartment(){ return view('front.academics.programme-and-course-outcomes.department-of-science'); }
 
-// ---------- Faculty ----------
-function Faculty(){ return $this->comingSoon('Faculty'); }
-function FacultyAdministrative(){ return $this->comingSoon('Administrative Staff'); }
-function FacultyTeaching(){ return $this->comingSoon('Teaching Staff'); }
-function FacultyNonTeaching(){ return $this->comingSoon('Non-Teaching Staff'); }
+function Faculty(){ return view('front.academics.faculty'); }
 
-// ---------- Others ----------
-function LessonPlan(){ return $this->comingSoon('Lesson Plan'); }
-function TimeTable(){ return $this->comingSoon('Time Table'); }
+function LessonPlan(){ return view('front.academics.lesson-plan'); }
+function TimeTable(){ return view('front.academics.time-table'); }
 
-// ---------- Committees ----------
-function Committees(){ return $this->comingSoon('Committees'); }
-function Committee202526(){ return $this->comingSoon('Committee 2025-26'); }
-function StatutoryCommittees(){ return $this->comingSoon('Statutory Committees'); }
+function Committees(){ return view('front.academics.committees'); }
+function ScholarshipSchemes(){ return view('front.academics.scholarship-schemes'); }
 
-function ScholarshipSchemes(){ return $this->comingSoon('Scholarship Schemes'); }
-
+function ClassRooms(){ return view('front.infrastructure.class-rooms'); }
+function ComputerLab(){ return view('front.infrastructure.computer-lab'); }
+function Library(){ return view('front.infrastructure.library'); }
+function ELibrary(){ return view('front.infrastructure.e-library'); }
+function ScienceArtsLab(){ return view('front.infrastructure.science-arts-lab'); }
+function Sports(){ return view('front.infrastructure.sports'); }
+function InnovativeLaboratories(){ return view('front.infrastructure.innovative-laboratories'); }
+function TransportFacilities(){ return view('front.infrastructure.transport-facilities'); }
+function MedicalFacilities(){ return view('front.infrastructure.medical-facilities'); }
 
 }

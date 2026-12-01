@@ -42,6 +42,20 @@ Route::get('admission/DPG-Degree-Prospectus-2024-25', [frontendController::class
 Route::get('admission/2.1.2-POLICY-OF-RESEVATION-BY-GOV', [frontendController::class, 'PolicyOfReservationByGovt'])->name('PolicyOfReservationByGovt');
 Route::get('admission/Fee-Refund-Policy', [frontendController::class, 'FeeRefundPolicy'])->name('FeeRefundPolicy');
 
+Route::prefix('infrastructure')->controller(frontendController::class)->group(function () {
+
+    Route::get('class-rooms', 'ClassRooms')->name('ClassRooms');
+    Route::get('computer-lab', 'ComputerLab')->name('ComputerLab');
+    Route::get('library', 'Library')->name('Library');
+    Route::get('e-library', 'ELibrary')->name('ELibrary');
+    Route::get('science-arts-lab', 'ScienceArtsLab')->name('ScienceArtsLab');
+    Route::get('sports', 'Sports')->name('Sports');
+    Route::get('innovative-laboratories', 'InnovativeLaboratories')->name('InnovativeLaboratories');
+    Route::get('transport-facilities', 'TransportFacilities')->name('TransportFacilities');
+    Route::get('medical-facilities', 'MedicalFacilities')->name('MedicalFacilities');
+
+});
+
 Route::prefix('academics')->controller(frontendController::class)->group(function () {
 
     Route::get('value-added-courses', 'ValueAddedCourses')->name('ValueAddedCourses');

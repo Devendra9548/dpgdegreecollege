@@ -44,9 +44,9 @@
                 <a href="#" class="btn btn-search d-none d-sm-inline-block" aria-label="Search">
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </a>
-                <button class="navbar-toggler dpg-toggler border-0 shadow-none" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#dpgNav" aria-controls="dpgNav"
-                    aria-expanded="false" aria-label="Toggle navigation">
+                <button class="navbar-toggler dpg-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#dpgNav" aria-controls="dpgNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
                     <i class="fa-solid fa-bars icon-open" aria-hidden="true"></i>
                     <i class="fa-solid fa-xmark icon-close" aria-hidden="true"></i>
                 </button>
@@ -60,19 +60,27 @@
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="{{ route('about') }}">About DPG</a></li>
                             <li><a class="dropdown-item" href="{{ route('aboutvision') }}">Vision &amp; Mission</a></li>
-                            <li><a class="dropdown-item" href="{{ route('ourMembers') }}">Governing Body Members</a></li>
+                            <li><a class="dropdown-item" href="{{ route('ourMembers') }}">Governing Body Members</a>
+                            </li>
                             <li><a class="dropdown-item" href="{{ route('ChairmanMessage') }}">Chairman Message</a></li>
-                            <li><a class="dropdown-item" href="{{ route('PrincipalMessage') }}">Principal Message</a></li>
-                            <li><a class="dropdown-item" href="{{ route('RegistrarMessage') }}">Registrar Message</a></li>
+                            <li><a class="dropdown-item" href="{{ route('PrincipalMessage') }}">Principal Message</a>
+                            </li>
+                            <li><a class="dropdown-item" href="{{ route('RegistrarMessage') }}">Registrar Message</a>
+                            </li>
                             <li><a class="dropdown-item" href="{{ route('DeanMessage') }}">Dean’s Message</a></li>
                             <li><a class="dropdown-item" href="{{ route('AnnualReport') }}">Annual Report</a></li>
                             <li><a class="dropdown-item" href="{{ route('Organogram') }}">Organogram</a></li>
                             <li><a class="dropdown-item" href="{{ route('naac') }}">NAAC &amp; 2F</a></li>
-                            <li><a class="dropdown-item" href="{{ route('InstitutionaldevelopmentPlan') }}">Institutional development Plan</a></li>
-                            <li><a class="dropdown-item" href="{{ route('AffiliatedUniversity') }}">Affiliated University</a></li>
+                            <li><a class="dropdown-item"
+                                    href="{{ route('InstitutionaldevelopmentPlan') }}">Institutional development
+                                    Plan</a></li>
+                            <li><a class="dropdown-item" href="{{ route('AffiliatedUniversity') }}">Affiliated
+                                    University</a></li>
                             <li><a class="dropdown-item" href="{{ route('ProspectivePlan') }}">Prospective Plan</a></li>
-                            <li><a class="dropdown-item" href="{{ route('SponsoringbodyCPSMTrust') }}">Sponsoring body – CPSM Trust</a></li>
-                            <li><a class="dropdown-item" href="{{ route('UndertakingUGCGuidelines') }}">Undertaking – UGC Guidelines</a></li>
+                            <li><a class="dropdown-item" href="{{ route('SponsoringbodyCPSMTrust') }}">Sponsoring body –
+                                    CPSM Trust</a></li>
+                            <li><a class="dropdown-item" href="{{ route('UndertakingUGCGuidelines') }}">Undertaking –
+                                    UGC Guidelines</a></li>
                             <li><a class="dropdown-item" href="{{ route('AnnualAccounts') }}">Annual Accounts</a></li>
                         </ul>
                     </li>
@@ -82,114 +90,138 @@
                             aria-expanded="false">Admission</a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="{{ route('CoursesOffered') }}">Courses offered</a></li>
-                            <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ route('FeeStructureEligibilityCriteria') }}">Fee Structure &amp; Eligibility Criteria</a></li>
-                            <li><a class="dropdown-item" href="{{ route('SubjectCombinations') }}">Subject Combinations</a></li>
-                            <li><a class="dropdown-item" href="{{ route('OnlineAdmissionForm') }}">Online Admission Form</a></li>
-                            <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ route('Prospectus') }}">Prospectus</a></li>
-                            <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ route('PolicyOfReservationByGovt') }}">Policy of reservation by Govt</a></li>
-                            <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ route('FeeRefundPolicy') }}">Fee Refund Policy</a></li>
+                            <li><a class="dropdown-item" target="_blank" rel="noopener"
+                                    href="{{ route('FeeStructureEligibilityCriteria') }}">Fee Structure &amp;
+                                    Eligibility Criteria</a></li>
+                            <li><a class="dropdown-item" href="{{ route('SubjectCombinations') }}">Subject
+                                    Combinations</a></li>
+                            <li><a class="dropdown-item" href="{{ route('OnlineAdmissionForm') }}">Online Admission
+                                    Form</a></li>
+                            <li><a class="dropdown-item" target="_blank" rel="noopener"
+                                    href="{{ route('Prospectus') }}">Prospectus</a></li>
+                            <li><a class="dropdown-item" target="_blank" rel="noopener"
+                                    href="{{ route('PolicyOfReservationByGovt') }}">Policy of reservation by Govt</a>
+                            </li>
+                            <li><a class="dropdown-item" target="_blank" rel="noopener"
+                                    href="{{ route('FeeRefundPolicy') }}">Fee Refund Policy</a></li>
                         </ul>
                     </li>
+
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">Academics</a>
                         <ul class="dropdown-menu">
 
-                            <li><a class="dropdown-item" href="{{ route('ValueAddedCourses') }}">Value Added Courses</a></li>
+                            <li><a class="dropdown-item" href="{{ route('ValueAddedCourses') }}">Value Added Courses</a>
+                            </li>
                             <li class="dropdown-submenu">
-                                <a class="dropdown-item submenu-toggle" href="{{ route('Departments') }}">Departments</a>
+                                <a class="dropdown-item submenu-toggle"
+                                    href="{{ route('Departments') }}">Departments</a>
                                 <ul class="dropdown-menu">
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item" href="{{ route('ComputerScienceDepartment') }}">Computer Science Department</a>
+                                        <a class="dropdown-item"
+                                            href="{{ route('ComputerScienceDepartment') }}">Computer Science
+                                            Department</a>
                                     </li>
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item" href="{{ route('PhysicalScienceDepartment') }}">Physical Science Department</a>
+                                        <a class="dropdown-item"
+                                            href="{{ route('PhysicalScienceDepartment') }}">Physical Science
+                                            Department</a>
                                     </li>
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item" href="{{ route('LifeScienceDepartment') }}">Life Science Department</a>
+                                        <a class="dropdown-item" href="{{ route('LifeScienceDepartment') }}">Life
+                                            Science Department</a>
                                     </li>
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item" href="{{ route('ManagementDepartment') }}">Management Department</a>
+                                        <a class="dropdown-item" href="{{ route('ManagementDepartment') }}">Management
+                                            Department</a>
                                     </li>
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item" href="{{ route('ArtsDepartment') }}">Arts &amp; Humanities Department</a>
+                                        <a class="dropdown-item" href="{{ route('ArtsDepartment') }}">Arts &amp;
+                                            Humanities Department</a>
                                     </li>
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item" href="{{ route('CommerceDepartment') }}">Commerce Department</a>
+                                        <a class="dropdown-item" href="{{ route('CommerceDepartment') }}">Commerce
+                                            Department</a>
                                     </li>
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item" href="{{ route('JournalismDepartment') }}">Journalism and Mass Communication</a>
+                                        <a class="dropdown-item" href="{{ route('JournalismDepartment') }}">Journalism
+                                            and Mass Communication</a>
                                     </li>
                                 </ul>
                             </li>
 
-                            <li><a class="dropdown-item" href="{{ route('AcademicCalendar') }}">Academic Calendar</a></li>
+                            <li><a class="dropdown-item" href="{{ route('AcademicCalendar') }}">Academic Calendar</a>
+                            </li>
 
                             {{-- Programme and Course Outcomes --}}
                             <li class="dropdown-submenu">
-                                <a class="dropdown-item submenu-toggle" href="{{ route('ProgrammeCourseOutcomes') }}">Programme and Course Outcomes</a>
+                                <a class="dropdown-item submenu-toggle"
+                                    href="{{ route('ProgrammeCourseOutcomes') }}">Programme and Course Outcomes</a>
                                 <ul class="dropdown-menu">
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item" href="{{ route('OutcomesArtsDepartment') }}">Department of Arts and Humanities</a>
+                                        <a class="dropdown-item" href="{{ route('OutcomesArtsDepartment') }}">Department
+                                            of Arts and Humanities</a>
                                     </li>
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item" href="{{ route('OutcomesCommerceDepartment') }}">Department of Commerce</a>
+                                        <a class="dropdown-item"
+                                            href="{{ route('OutcomesCommerceDepartment') }}">Department of Commerce</a>
                                     </li>
 
-                                    <li><a class="dropdown-item" href="{{ route('OutcomesComputerScience') }}">Department of Computer Science</a></li>
-                                    <li><a class="dropdown-item" href="{{ route('OutcomesManagement') }}">Department of Management</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="{{ route('OutcomesComputerScience') }}">Department of Computer
+                                            Science</a></li>
+                                    <li><a class="dropdown-item" href="{{ route('OutcomesManagement') }}">Department of
+                                            Management</a></li>
 
                                     <li class="dropdown-submenu">
-                                        <a class="dropdown-item submenu-toggle" href="{{ route('OutcomesScienceDepartment') }}">Department of Science</a>
+                                        <a class="dropdown-item"
+                                            href="{{ route('OutcomesScienceDepartment') }}">Department of Science</a>
                                     </li>
 
-                                    <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ asset('uploads/pdf/Masters-of-Library-and-Information-Science.pdf') }}">Master of Library and Information Science</a></li>
+                                    <li><a class="dropdown-item" target="_blank" rel="noopener"
+                                            href="{{ asset('/assets/front/files/Masters-of-Library-and-Information-Science/Masters-of-Library-and-Information-Science.pdf') }}">Master
+                                            of Library and Information Science</a></li>
                                 </ul>
                             </li>
 
-                            {{-- Faculty --}}
-                            <li class="dropdown-submenu">
-                                <a class="dropdown-item submenu-toggle" href="{{ route('Faculty') }}">Faculty</a>
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="{{ route('FacultyAdministrative') }}">Administrative</a></li>
-                                    <li><a class="dropdown-item" href="{{ route('FacultyTeaching') }}">Teaching Staff</a></li>
-                                    <li><a class="dropdown-item" href="{{ route('FacultyNonTeaching') }}">Non-Teaching Staff</a></li>
-                                </ul>
-                            </li>
-
+                            <li><a class="dropdown-item" href="{{ route('Faculty') }}">Faculty</a></li>
                             <li><a class="dropdown-item" href="{{ route('LessonPlan') }}">Lesson Plan</a></li>
                             <li><a class="dropdown-item" href="{{ route('TimeTable') }}">Time Table</a></li>
-
-                            {{-- Committees --}}
-                            <li class="dropdown-submenu">
-                                <a class="dropdown-item submenu-toggle" href="{{ route('Committees') }}">Committees</a>
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ asset('uploads/pdf/Committee-2024-25.pdf') }}">Committee 2024-25</a></li>
-                                    <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ asset('uploads/pdf/Committee-2023-24.pdf') }}">Committee 2023-24</a></li>
-                                    <li class="dropdown-submenu">
-                                        <a class="dropdown-item submenu-toggle" href="{{ route('Committee202526') }}">Committee 2025-26</a>
-                                        <ul class="dropdown-menu">
-                                            <li><a class="dropdown-item" target="_blank" rel="noopener" href="{{ asset('uploads/pdf/functional_committees.pdf') }}">Functional Committees</a></li>
-                                            <li><a class="dropdown-item" href="{{ route('StatutoryCommittees') }}">Statutory Committees</a></li>
-                                        </ul>
-                                    </li>
-                                </ul>
-                            </li>
-
-                            <li><a class="dropdown-item" href="{{ route('ScholarshipSchemes') }}">Scholarship Schemes</a></li>
+                            <li><a class="dropdown-item" href="{{ route('Committees') }}">Committees</a></li>
+                            <li><a class="dropdown-item" href="{{ route('ScholarshipSchemes') }}">Scholarship
+                                    Schemes</a></li>
                         </ul>
                     </li>
 
-                    <li class="nav-item"><a class="nav-link" href="#">Infrastructure</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Infrastructure</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="{{ route('ClassRooms') }}">Class Rooms</a></li>
+                            <li><a class="dropdown-item" href="{{ route('ComputerLab') }}">Computer Lab</a></li>
+                            <li><a class="dropdown-item" href="{{ route('Library') }}">Library</a></li>
+                            <li><a class="dropdown-item" href="{{ route('ELibrary') }}">E-library</a></li>
+                            <li><a class="dropdown-item" href="{{ route('ScienceArtsLab') }}">Science &amp; Arts Lab</a>
+                            </li>
+                            <li><a class="dropdown-item" href="{{ route('Sports') }}">Sports</a></li>
+                            <li><a class="dropdown-item" href="{{ route('InnovativeLaboratories') }}">Innovative
+                                    Laboratories</a></li>
+                            <li><a class="dropdown-item" href="{{ route('TransportFacilities') }}">Transport
+                                    Facilities</a></li>
+                            <li><a class="dropdown-item" href="{{ route('MedicalFacilities') }}">Medical Facilities</a>
+                            </li>
+                        </ul>
+                    </li>
                     <li class="nav-item"><a class="nav-link" href="#">IQAC</a></li>
                     <li class="nav-item"><a class="nav-link" href="#">Alumni</a></li>
                     <li class="nav-item"><a class="nav-link" href="#">Research</a></li>
@@ -217,18 +249,18 @@
     </div>
 </header>
 <script>
-(function () {
+(function() {
     var desktop = window.matchMedia('(min-width: 1200px)');
     var nav = document.getElementById('dpgNav');
 
     // Mobile/tablet: pehle tap par submenu khulega, doosre tap par page.
     // Desktop: hover Sass se hota hai, click par seedha page khulta hai.
-    document.querySelectorAll('.dropdown-submenu').forEach(function (li) {
+    document.querySelectorAll('.dropdown-submenu').forEach(function(li) {
         var link = li.querySelector(':scope > .submenu-toggle');
         var menu = li.querySelector(':scope > .dropdown-menu');
         if (!link || !menu) return;
 
-        link.addEventListener('click', function (e) {
+        link.addEventListener('click', function(e) {
             e.stopPropagation();
             if (desktop.matches) return;
 
@@ -236,7 +268,9 @@
                 e.preventDefault();
                 li.parentElement
                     .querySelectorAll(':scope > .dropdown-submenu > .dropdown-menu.show')
-                    .forEach(function (m) { m.classList.remove('show'); });
+                    .forEach(function(m) {
+                        m.classList.remove('show');
+                    });
                 menu.classList.add('show');
             }
         });
@@ -244,8 +278,8 @@
 
     // Mobile menu band hone par saare khule submenu reset
     if (nav) {
-        nav.addEventListener('hidden.bs.collapse', function () {
-            nav.querySelectorAll('.dropdown-menu.show').forEach(function (m) {
+        nav.addEventListener('hidden.bs.collapse', function() {
+            nav.querySelectorAll('.dropdown-menu.show').forEach(function(m) {
                 m.classList.remove('show');
             });
         });
