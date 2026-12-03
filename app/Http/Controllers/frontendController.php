@@ -529,4 +529,26 @@ function InnovativeLaboratories(){ return view('front.infrastructure.innovative-
 function TransportFacilities(){ return view('front.infrastructure.transport-facilities'); }
 function MedicalFacilities(){ return view('front.infrastructure.medical-facilities'); }
 
+function PlacementDetails(){ return view('front.placement.placement-details'); }
+function PlacementOverview(){ return view('front.placement.overview'); }
+function PlacementMembers(){ return view('front.placement.members'); }
+function PlacementRegistration(){ return view('front.placement.registration'); }
+function SkillEnhancementActivities(){ return view('front.placement.skill-enhancement-activities'); }
+function OurRecruiters(){ return view('front.placement.our-recruiters'); }
+function WorkshopsAndTraining(){ return view('front.placement.workshops-and-training'); }
+function PlacementActivities(){ return view('front.placement.placement-activities'); }
+
+function IqacAbout(){ return view('front.iqac.about'); }
+function IqacVisionMission(){ return view('front.iqac.vision-and-mission'); }
+function IqacMembers(){ return view('front.iqac.iqac-members'); }
+function IqacQualityInitiatives(){ return view('front.iqac.quality-initiatives-activities'); }
+function IqacBestPractices(){ return view('front.iqac.best-practices'); }
+function IqacPolicy(){ return view('front.iqac.policy'); }
+function IqacCodeOfConduct(){ return view('front.iqac.code-of-conduct'); }
+function IqacCircular(){ return view('front.iqac.circular'); }
+function IqacMinutesOfMeeting(){ return view('front.iqac.minutes-of-meeting'); }
+function IqacActionTakenReport(){ return view('front.iqac.action-taken-report'); }
+function IqacAnnualReport(){ return view('front.iqac.annual-report'); }
+function IqacInstitutionalDistinctiveness(){ return view('front.iqac.institutional-distinctiveness'); }
+
 }

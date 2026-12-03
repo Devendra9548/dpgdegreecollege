@@ -222,9 +222,50 @@
                             </li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a class="nav-link" href="#">IQAC</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Alumni</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Research</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Placement</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="{{ route('PlacementDetails') }}">Placement Details</a>
+                            </li>
+                            <li><a class="dropdown-item" href="{{ route('PlacementOverview') }}">Overview</a></li>
+                            <li><a class="dropdown-item" href="{{ route('PlacementMembers') }}">Members</a></li>
+                            <li><a class="dropdown-item" href="{{ route('PlacementRegistration') }}">Registration</a>
+                            </li>
+                            <li><a class="dropdown-item" href="{{ route('SkillEnhancementActivities') }}">Skill
+                                    Enhancement Activities</a></li>
+                            <li><a class="dropdown-item" href="{{ route('OurRecruiters') }}">Our Recruiters</a></li>
+                            <li><a class="dropdown-item" href="{{ route('WorkshopsAndTraining') }}">Workshops and
+                                    Training</a></li>
+                            <li><a class="dropdown-item" href="{{ route('PlacementActivities') }}">Placement
+                                    Activities</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">IQAC</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="{{ route('IqacAbout') }}">About</a></li>
+                            <li><a class="dropdown-item" href="{{ route('IqacVisionMission') }}">Vision and Mission</a>
+                            </li>
+                            <li><a class="dropdown-item" href="{{ route('IqacMembers') }}">IQAC Members</a></li>
+                            <li><a class="dropdown-item" href="{{ route('IqacQualityInitiatives') }}">Quality
+                                    Initiatives/Activities</a></li>
+                            <li><a class="dropdown-item" href="{{ route('IqacBestPractices') }}">Best Practices</a></li>
+                            <li><a class="dropdown-item" href="{{ route('IqacPolicy') }}">Policy</a></li>
+                            <li><a class="dropdown-item" href="{{ route('IqacCodeOfConduct') }}">Code of Conduct</a>
+                            </li>
+                            <li><a class="dropdown-item" href="{{ route('IqacCircular') }}">Circular</a></li>
+                            <li><a class="dropdown-item" href="{{ route('IqacMinutesOfMeeting') }}">Minutes of
+                                    Meeting</a></li>
+                            <li><a class="dropdown-item" href="{{ route('IqacActionTakenReport') }}">Action Taken
+                                    Report</a></li>
+                            <li><a class="dropdown-item" href="{{ route('IqacAnnualReport') }}">Annual Report</a></li>
+                            <li><a class="dropdown-item"
+                                    href="{{ route('IqacInstitutionalDistinctiveness') }}">Institutional
+                                    Distinctiveness</a></li>
+                        </ul>
+                    </li>
                     <li class="nav-item"><a class="nav-link" href="#">NAAC</a></li>
                 </ul>
 

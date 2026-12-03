@@ -14,6 +14,23 @@ use App\Livewire\Back\Users;
 use App\Models\Blog;
 use Carbon\Carbon;
 
+use Illuminate\Http\Request;
+
+Route::get('unlock', fn () => view('site-unlock'))->name('site.unlock');
+
+Route::post('unlock', function (Request $request) {
+    $ok = hash_equals((string) config('app.site_lock_pass'), (string) $request->input('password'));
+
+    if (! $ok) {
+        return back()->withErrors(['password' => 'Galat password']);
+    }
+
+    $request->session()->regenerate();
+    $request->session()->put('site_unlocked', true);
+
+    return redirect()->intended('/');
+})->middleware('throttle:5,1')->name('site.unlock.check');
+
 Route::get('/', [frontendController::class, 'home'])->name('home');
 Route::get('about-us', [frontendController::class, 'about'])->name('about');
 Route::get('about-us/vision-and-mission', [frontendController::class, 'aboutvision'])->name('aboutvision');
@@ -53,6 +70,19 @@ Route::prefix('infrastructure')->controller(frontendController::class)->group(fu
     Route::get('innovative-laboratories', 'InnovativeLaboratories')->name('InnovativeLaboratories');
     Route::get('transport-facilities', 'TransportFacilities')->name('TransportFacilities');
     Route::get('medical-facilities', 'MedicalFacilities')->name('MedicalFacilities');
+
+});
+
+Route::prefix('placement')->controller(frontendController::class)->group(function () {
+
+    Route::get('placement-details', 'PlacementDetails')->name('PlacementDetails');
+    Route::get('overview', 'PlacementOverview')->name('PlacementOverview');
+    Route::get('members', 'PlacementMembers')->name('PlacementMembers');
+    Route::get('registration', 'PlacementRegistration')->name('PlacementRegistration');
+    Route::get('skill-enhancement-activities', 'SkillEnhancementActivities')->name('SkillEnhancementActivities');
+    Route::get('our-recruiters', 'OurRecruiters')->name('OurRecruiters');
+    Route::get('workshops-and-training', 'WorkshopsAndTraining')->name('WorkshopsAndTraining');
+    Route::get('placement-activities', 'PlacementActivities')->name('PlacementActivities');
 
 });
 
@@ -97,6 +127,23 @@ Route::prefix('academics')->controller(frontendController::class)->group(functio
     Route::get('committees/2025-26/statutory-committees', 'StatutoryCommittees')->name('StatutoryCommittees');
 
     Route::get('scholarship-schemes', 'ScholarshipSchemes')->name('ScholarshipSchemes');
+});
+
+Route::prefix('iqac')->controller(frontendController::class)->group(function () {
+
+    Route::get('about', 'IqacAbout')->name('IqacAbout');
+    Route::get('vision-and-mission', 'IqacVisionMission')->name('IqacVisionMission');
+    Route::get('iqac-members', 'IqacMembers')->name('IqacMembers');
+    Route::get('quality-initiatives-activities', 'IqacQualityInitiatives')->name('IqacQualityInitiatives');
+    Route::get('best-practices', 'IqacBestPractices')->name('IqacBestPractices');
+    Route::get('policy', 'IqacPolicy')->name('IqacPolicy');
+    Route::get('code-of-conduct', 'IqacCodeOfConduct')->name('IqacCodeOfConduct');
+    Route::get('circular', 'IqacCircular')->name('IqacCircular');
+    Route::get('minutes-of-meeting', 'IqacMinutesOfMeeting')->name('IqacMinutesOfMeeting');
+    Route::get('action-taken-report', 'IqacActionTakenReport')->name('IqacActionTakenReport');
+    Route::get('annual-report', 'IqacAnnualReport')->name('IqacAnnualReport');
+    Route::get('institutional-distinctiveness', 'IqacInstitutionalDistinctiveness')->name('IqacInstitutionalDistinctiveness');
+
 });
 
 Route::get('contact-us', [frontendController::class, 'contact'])->name('contact');

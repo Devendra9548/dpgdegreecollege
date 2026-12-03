@@ -122,5 +122,7 @@ return [
         'driver' => env('APP_MAINTENANCE_DRIVER', 'file'),
         'store' => env('APP_MAINTENANCE_STORE', 'database'),
     ],
+    'site_lock_enabled' => env('SITE_LOCK_ENABLED', false),
+    'site_lock_pass' => env('SITE_LOCK_PASS'),
 
 ];
