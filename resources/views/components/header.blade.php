@@ -5,15 +5,16 @@
                     style="color:var(--dpg-yellow)"></i>+91-70650-46229</a>
             <div class="d-flex align-items-center gap-3">
                 <ul class="top-links list-unstyled d-none d-xl-flex flex-wrap mb-0">
-                    <li><a href="/">Home</a></li>
                     <li><a href="#">Information Corner</a></li>
                     <li><a href="#">ERP Login</a></li>
                     <li><a href="#">E-Learning</a></li>
                     <li><a href="#">Gallery</a></li>
                     <li><a href="#">IGNOU Study Center</a></li>
                     <li><a href="#">ITEP</a></li>
-                    <li><a href="#">Examination</a></li>
-                    <li><a href="#">Placement</a></li>
+                    <li><a href="#">Feedback</a></li>
+                    <li><a href="#">Alumni</a></li>
+                    <li><a href="#">NAAC</a></li>
+                    <li><a href="#">Contact Us</a></li>
                 </ul>
                 <div class="social d-flex gap-2">
                     <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
@@ -224,6 +225,36 @@
                     </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Campus Life
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="{{ route('CampusAchievements') }}">Achievements</a></li>
+                            <li><a class="dropdown-item" href="{{ route('NssActivity') }}">NSS Activity</a></li>
+                            <li><a class="dropdown-item" href="{{ route('Hostels') }}">Hostels</a></li>
+                            <li><a class="dropdown-item" href="{{ route('CanteenCafetaria') }}">Canteen &amp;
+                                    Cafetaria</a></li>
+                            <li><a class="dropdown-item" href="{{ route('DifferentlyAbledFacilities') }}">Facilities for
+                                    the differently Abled Persons</a></li>
+                            <li><a class="dropdown-item" href="{{ route('CampusSports') }}">Sports</a></li>
+                            <li><a class="dropdown-item" href="{{ route('CampusMedicalFacility') }}">Medical
+                                    Facility</a></li>
+                            <li><a class="dropdown-item" href="{{ route('EqualOpportunityCell') }}">Equal Opportunity
+                                    Cell</a></li>
+                            <li><a class="dropdown-item" href="{{ route('TrainingPlacementCell') }}">Training and
+                                    Placement Cell</a></li>
+                            <li><a class="dropdown-item" href="{{ route('AntiRaggingCommittee') }}">Anti- Ragging
+                                    Committee</a></li>
+                            <li><a class="dropdown-item" href="{{ route('InternalComplaintCommittee') }}">Internal
+                                    Complaint Committee</a></li>
+                            <li><a class="dropdown-item" href="{{ route('StudentGrievanceRedressalCell') }}">Student
+                                    Grievance Redressal Cell</a></li>
+                            <li><a class="dropdown-item" href="{{ route('InstitutionInnovationCouncil') }}">Institution
+                                    Innovation Council (IIC)</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">Placement</a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="{{ route('PlacementDetails') }}">Placement Details</a>
@@ -266,7 +297,6 @@
                                     Distinctiveness</a></li>
                         </ul>
                     </li>
-                    <li class="nav-item"><a class="nav-link" href="#">NAAC</a></li>
                 </ul>
 
                 <div class="dpg-nav__quick d-xl-none">

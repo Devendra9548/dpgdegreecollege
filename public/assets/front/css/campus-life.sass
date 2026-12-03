@@ -1,0 +1,237 @@
+@import 'style.sass'
+
+.vm-page.cmp-page
+    .vac-block + .vac-block
+        margin-top: 2.5rem
+
+    .vac-years.cmp-list
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+        a
+            height: 100%
+            padding: 1.1rem 1.25rem
+            border-left: 5px solid $dpg-blue
+
+            &:hover
+                border-left-color: $dpg-yellow
+
+    .cmp-text
+        p
+            margin-bottom: 1rem
+            line-height: 1.8
+            text-align: justify
+            @media (max-width: 767px)
+                text-align: left
+
+    .cmp-sub
+        margin: 1.75rem 0 .85rem
+        color: $dpg-blue
+        font-size: 1.1rem
+        font-weight: 700
+
+    .cmp-split
+        display: grid
+        grid-template-columns: 1fr
+        gap: 1.5rem
+        @media (min-width: 768px)
+            grid-template-columns: 1fr 1fr
+            align-items: start
+
+    .cmp-figure
+        margin: 0
+        overflow: hidden
+        border-radius: 8px
+        border-bottom: 5px solid $dpg-blue
+
+        img
+            display: block
+            width: 100%
+            height: auto
+
+    .cmp-gallery
+        display: grid
+        grid-template-columns: 1fr
+        gap: 1.25rem
+        margin-top: 1.5rem
+
+        figure
+            margin: 0
+            overflow: hidden
+            border-radius: 8px
+            border-bottom: 5px solid $dpg-blue
+
+        img
+            display: block
+            width: 100%
+            height: auto
+
+    .cmp-gallery--2
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+    .cmp-points
+        margin: 0 0 1rem
+        padding: 0
+        list-style: none
+
+        li
+            display: flex
+            gap: .75rem
+            padding: .6rem 0
+            line-height: 1.7
+
+            & + li
+                border-top: 1px solid #e3e8ef
+
+        i
+            margin-top: .35rem
+            color: $dpg-blue
+
+    .cmp-points--in
+        margin: 0
+        padding: .5rem 1.1rem 1rem
+
+    .cmp-quote
+        margin: 0 0 1rem
+        padding: 1.1rem 1.4rem
+        border-left: 5px solid $dpg-blue
+        border-radius: 6px
+        background: #eaf1fa
+        line-height: 1.8
+
+    .cmp-cards
+        display: grid
+        grid-template-columns: 1fr
+        gap: 1rem
+        margin: 1.5rem 0
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+    .cmp-card
+        padding: 1.25rem
+        border: 1px solid #e3e8ef
+        border-left: 5px solid $dpg-blue
+        border-radius: 8px
+        background: #fff
+
+        &:hover
+            border-left-color: $dpg-yellow
+
+        h4
+            margin: .75rem 0 .35rem
+            color: $dpg-blue
+            font-size: 1.05rem
+
+        p
+            margin: 0
+            line-height: 1.7
+
+    .cmp-card__ico
+        display: inline-flex
+        align-items: center
+        justify-content: center
+        width: 44px
+        height: 44px
+        border-radius: 50%
+        background: #eaf1fa
+        color: $dpg-blue
+
+    .cmp-acc
+        margin-bottom: .75rem
+        overflow: hidden
+        border: 1px solid #e3e8ef
+        border-radius: 8px
+        background: #fff
+
+        summary
+            display: flex
+            align-items: center
+            gap: .75rem
+            padding: .9rem 1.1rem
+            color: $dpg-blue
+            font-weight: 600
+            cursor: pointer
+
+            em
+                margin-left: auto
+                padding: .1rem .6rem
+                border-radius: 20px
+                background: $dpg-yellow
+                color: #111
+                font-size: .8rem
+                font-style: normal
+
+        &[open] summary
+            background: $dpg-blue
+            color: #fff
+
+    .cmp-acc__sub
+        margin: 0
+        padding: .75rem 1.1rem 0
+        color: $dpg-blue
+        font-size: 1rem
+        font-weight: 700
+
+    .cmp-docs
+        margin: 0
+        padding: .75rem 1.1rem .75rem 3rem
+
+        li
+            padding: .15rem 0
+
+        a
+            display: flex
+            align-items: center
+            justify-content: space-between
+            gap: .75rem
+            padding: .55rem .9rem
+            border-left: 4px solid $dpg-blue
+            border-radius: 4px
+            background: #eaf1fa
+            color: #1f2937
+            font-size: .92rem
+            text-decoration: none
+            overflow-wrap: anywhere
+
+            &:hover
+                border-left-color: $dpg-yellow
+                color: $dpg-blue
+
+    .cmp-actions
+        display: flex
+        flex-wrap: wrap
+        gap: .75rem
+        margin: 1.5rem 0
+
+    .cmp-btn
+        display: inline-flex
+        align-items: center
+        gap: .6rem
+        padding: .8rem 1.6rem
+        border: 2px solid $dpg-blue
+        border-radius: 30px
+        background: $dpg-blue
+        color: #fff
+        font-weight: 600
+        text-decoration: none
+
+        &:hover
+            border-color: $dpg-yellow
+            background: $dpg-yellow
+            color: #111
+
+    .cmp-btn--ghost
+        background: #fff
+        color: $dpg-blue
+
+    .cmp-pdf
+        display: block
+        width: 100%
+        height: 75vh
+        min-height: 480px
+        border: 1px solid #e3e8ef
+        border-radius: 8px
+        @media (max-width: 767px)
+            display: none

@@ -597,4 +597,10 @@ a:hover {
   .dpg-nav * {
     transition: none !important;
   }
+}
+@media only screen and (max-width: 1400px) {
+  .navbar-expand-xl .navbar-nav .nav-link {
+    padding-right: 0.6rem !important;
+    padding-left: 0.6rem !important;
+  }
 }/*# sourceMappingURL=header.css.map */

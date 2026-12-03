@@ -18,6 +18,7 @@
             content: "|"
             opacity: .45
             margin: 0 .65rem
+    
 
     .social
         a
@@ -33,12 +34,10 @@
                 background: $dpg-yellow
                 color: $dpg-teal-dark
 
-
 .dpg-header
     background: $dpg-white
     box-shadow: 0 2px 10px rgba($dpg-teal-dark, .10)
     font-family: $fontHeading
-
 
 .dpg-brand
     img
@@ -63,7 +62,6 @@
 
         .l2
             text-transform: uppercase
-
 
 .navbar-expand-xl .navbar-nav .nav-link
     padding-right: 0.8rem !important
@@ -95,7 +93,6 @@
             height: 20px
             background: #b9c9cb
 
-    
     &__quick
         border-top: 1px solid #eef2f2
         margin-top: .5rem
@@ -123,7 +120,6 @@
                 background: $dpg-teal
                 color: $dpg-white
 
-
 .dpg-header
     .btn-dpg
         background: $dpg-orange
@@ -137,7 +133,6 @@
         font-size: 19px
         &:hover
             color: $dpg-teal
-
 
 @media (max-width: #{$bp-xxl - .02px})
     .dpg-nav .nav-link
@@ -164,7 +159,6 @@
     .dpg-header .btn-dpg
         padding: .45rem .9rem
         font-size: 13px
-
 
 =rise($bp)
     @media (min-width: $bp)
@@ -236,3 +230,10 @@
 @media (prefers-reduced-motion: reduce)
     .dpg-nav *
         transition: none !important
+
+@media only screen and (max-width:1400px)
+    .navbar-expand-xl
+        .navbar-nav
+            .nav-link
+                padding-right: 0.6rem !important
+                padding-left: 0.6rem !important

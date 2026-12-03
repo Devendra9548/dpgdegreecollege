@@ -551,4 +551,594 @@ function IqacActionTakenReport(){ return view('front.iqac.action-taken-report');
 function IqacAnnualReport(){ return view('front.iqac.annual-report'); }
 function IqacInstitutionalDistinctiveness(){ return view('front.iqac.institutional-distinctiveness'); }
 
+public function CampusAchievements()
+{
+    return view('front.campus-life.achievements');
+}
+
+public function NssActivity()
+{
+    return view('front.campus-life.nss-activity');
+}
+
+public function Hostels()
+{
+    return view('front.campus-life.hostels');
+}
+
+public function CanteenCafetaria()
+{
+    return view('front.campus-life.canteen-and-cafetaria');
+}
+
+public function DifferentlyAbledFacilities()
+{
+    return view('front.campus-life.differently-abled-facilities');
+}
+
+public function CampusSports()
+{
+    return view('front.campus-life.sports');
+}
+
+public function CampusMedicalFacility()
+{
+    return view('front.campus-life.medical-facility');
+}
+
+public function EqualOpportunityCell()
+{
+    return view('front.campus-life.equal-opportunity-cell');
+}
+
+public function TrainingPlacementCell()
+{
+    return view('front.campus-life.training-and-placement-cell');
+}
+
+public function AntiRaggingCommittee()
+{
+    return view('front.campus-life.anti-ragging-committee');
+}
+
+public function InternalComplaintCommittee()
+{
+    return view('front.campus-life.internal-complaint-committee');
+}
+
+public function StudentGrievanceRedressalCell()
+{
+    return view('front.campus-life.student-grievance-redressal-cell');
+}
+
+public function InstitutionInnovationCouncil()
+{
+    return view('front.campus-life.institution-innovation-council');
+}
+
+    public function InformationCorner()
+    {
+        return view('front.information-corner.index');
+    }
+
+    public function AlumniAssociation()
+    {
+        return view('front.alumni.alumni-association');
+    }
+
+    public function AlumniMemorandumOfAssociation()
+    {
+        return view('front.alumni.memorandum-of-association');
+    }
+
+    public function AlumniDissolutionOfSociety()
+    {
+        return view('front.alumni.dissolution-of-the-society');
+    }
+
+    public function AlumniAmalgamationOfSociety()
+    {
+        return view('front.alumni.amalgamation-of-the-society');
+    }
+
+    public function AlumniOfficeBearers()
+    {
+        return view('front.alumni.office-bearers');
+    }
+
+    public function ProudAlumni()
+    {
+        return view('front.alumni.proud-alumni');
+    }
+
+    public function AlumniGallery()
+    {
+        return view('front.alumni.gallery');
+    }
+
+    public function AlumniList()
+    {
+        return view('front.alumni.alumni-list');
+    }
+
+    public function AlumniFeedback()
+    {
+        return view('front.alumni.alumni-feedback');
+    }
+
+    public function ResearchActivities()
+    {
+        return view('front.research.activities');
+    }
+
+    public function ResearchAndDevelopmentCell()
+    {
+        return view('front.research.research-and-development-cell');
+    }
+
+    public function ResearchActivitiesWithCollaborationMou()
+    {
+        return view('front.research.activities-with-collaboration-mou');
+    }
+
+    public function InnovationEntrepreneurshipClub()
+    {
+        return view('front.research.innovation-and-entrepreneurship-club');
+    }
+
+    public function ResearchCollaborationMou()
+    {
+        return view('front.research.collaboration-mou');
+    }
+
+    public function NaacSsrWithDvv()
+    {
+        return view('front.naac.ssr-with-dvv');
+    }
+
+    public function NaacGradeACertificate()
+    {
+        return view('front.naac.grade-a-certificate-of-accreditation');
+    }
+
+    public function NaacAqar202223()
+    {
+        return view('front.naac.aqar-2022-23');
+    }
+
+    public function NaacAqar202324()
+    {
+        return view('front.naac.aqar-2023-24');
+    }
+
+    public function FeedbackStudent()
+    {
+        return view('front.feedback.student');
+    }
+
+    public function FeedbackTeacher()
+    {
+        return view('front.feedback.teacher');
+    }
+
+    public function FeedbackAlumni()
+    {
+        return view('front.feedback.alumni');
+    }
+
+    public function FeedbackEmployer()
+    {
+        return view('front.feedback.employer');
+    }
+
+    public function StudentSatisfactionSurvey()
+    {
+        return view('front.feedback.student-satisfaction-survey');
+    }
+
+    public function FeedbackActionTakenStudent()
+    {
+        return view('front.feedback.action-taken-report.student');
+    }
+
+    public function FeedbackActionTakenTeacher()
+    {
+        return view('front.feedback.action-taken-report.teacher');
+    }
+
+    public function FeedbackQuestionnaire()
+    {
+        return view('front.feedback.questionnaire');
+    }
+
+    public function ExaminationSyllabus()
+    {
+        return view('front.examination.syllabus');
+    }
+
+    public function ExaminationDatesheet()
+    {
+        return view('front.examination.datesheet');
+    }
+
+    public function ExaminationResult()
+    {
+        return view('front.examination.result');
+    }
+
+    public function InternalAssessment()
+    {
+        return view('front.examination.internal-assessment');
+    }
+
+    public function PhotoGallery()
+    {
+        return view('front.gallery.photo-gallery');
+    }
+
+    public function VideoGallery()
+    {
+        return view('front.gallery.video-gallery');
+    }
+
+    public function InfoEGovernanceReport()
+    {
+        return view('front.information-corner.e-governance-report');
+    }
+
+    public function InfoAntiRaggingCommittee()
+    {
+        return view('front.information-corner.anti-ragging-committee');
+    }
+
+    public function InfoErpLogin()
+    {
+        return view('front.information-corner.erp-login-links');
+    }
+
+    public function InfoVacancy2024()
+    {
+        return view('front.information-corner.vacancy-2024');
+    }
+
+    public function InfoItep()
+    {
+        return view('front.information-corner.itep');
+    }
+
+    public function InfoDvvClarification122()
+    {
+        return view('front.information-corner.dvv-clarification-1-2-2');
+    }
+
+    public function InfoAzadiKaAmritMahotsav()
+    {
+        return view('front.information-corner.azadi-ka-amrit-mahotsav');
+    }
+
+    public function InfoFacultyEmpowermentFinancialAssistance632()
+    {
+        return view('front.information-corner.faculty-empowerment-financial-assistance-6-3-2');
+    }
+
+    public function InfoFacultyEmpowermentParticipation633()
+    {
+        return view('front.information-corner.faculty-empowerment-participation-6-3-3');
+    }
+
+    public function InfoIqacQualityAssurance652()
+    {
+        return view('front.information-corner.iqac-quality-assurance-initiative-6-5-2');
+    }
+
+    public function InfoInternalComplaintCommittee()
+    {
+        return view('front.information-corner.internal-complaint-committee');
+    }
+
+    public function InfoErpTraining622()
+    {
+        return view('front.information-corner.erp-training-6-2-2');
+    }
+
+    public function InfoExtendedProfile()
+    {
+        return view('front.information-corner.extended-profile');
+    }
+
+    public function InfoKeyIndicator61()
+    {
+        return view('front.information-corner.key-indicator-6-1');
+    }
+
+    public function InfoHowToReachUs()
+    {
+        return view('front.information-corner.how-to-reach-us');
+    }
+
+    public function InfoBtechAiml()
+    {
+        return view('front.information-corner.btech-aiml');
+    }
+
+    public function InfoBtechCs()
+    {
+        return view('front.information-corner.btech-cs');
+    }
+
+    public function InfoBtechMe()
+    {
+        return view('front.information-corner.btech-me');
+    }
+
+    public function InfoBtechEce()
+    {
+        return view('front.information-corner.btech-ece');
+    }
+
+    public function InfoKeyIndicator11()
+    {
+        return view('front.information-corner.key-indicator-1-1');
+    }
+
+    public function InfoCampusTour()
+    {
+        return view('front.information-corner.campus-tour');
+    }
+
+    public function InfoIgnou()
+    {
+        return view('front.information-corner.ignou');
+    }
+
+    public function InfoKeyIndicator12()
+    {
+        return view('front.information-corner.key-indicator-1-2');
+    }
+
+    public function InfoKeyIndicator13()
+    {
+        return view('front.information-corner.key-indicator-1-3');
+    }
+
+    public function InfoKeyIndicator14()
+    {
+        return view('front.information-corner.key-indicator-1-4');
+    }
+
+    public function InfoSessional()
+    {
+        return view('front.information-corner.sessional');
+    }
+
+    public function InfoInstitutionalValues71()
+    {
+        return view('front.information-corner.institutional-values-7-1');
+    }
+
+    public function InfoFacilitiesInitiatives712()
+    {
+        return view('front.information-corner.facilities-and-initiatives-7-1-2');
+    }
+
+    public function InfoQualityAudits713()
+    {
+        return view('front.information-corner.quality-audits-7-1-3');
+    }
+
+    public function InfoInclusionHumanValues714()
+    {
+        return view('front.information-corner.inclusion-human-values-7-1-4');
+    }
+
+    public function InfoBestPractices72()
+    {
+        return view('front.information-corner.best-practices-7-2');
+    }
+
+    public function InfoInstitutionalDistinctiveness73()
+    {
+        return view('front.information-corner.institutional-distinctiveness-7-3');
+    }
+
+    public function InfoKeyIndicator31()
+    {
+        return view('front.information-corner.key-indicator-3-1');
+    }
+
+    public function InfoKeyIndicator32()
+    {
+        return view('front.information-corner.key-indicator-3-2');
+    }
+
+    public function InfoKeyIndicator33()
+    {
+        return view('front.information-corner.key-indicator-3-3');
+    }
+
+    public function InfoKeyIndicator34()
+    {
+        return view('front.information-corner.key-indicator-3-4');
+    }
+
+    public function InfoKeyIndicator35()
+    {
+        return view('front.information-corner.key-indicator-3-5');
+    }
+
+    public function InfoKeyIndicator41()
+    {
+        return view('front.information-corner.key-indicator-4-1');
+    }
+
+    public function InfoSupportingDocument()
+    {
+        return view('front.information-corner.supporting-document');
+    }
+
+    public function InfoStrategyDevelopment621()
+    {
+        return view('front.information-corner.strategy-development-deployment-6-2-1');
+    }
+
+    public function InfoLibraryLearningResource42()
+    {
+        return view('front.information-corner.library-as-learning-resource-4-2');
+    }
+
+    public function InfoFacultyWelfareMeasures631()
+    {
+        return view('front.information-corner.faculty-welfare-measures-6-3-1');
+    }
+
+    public function InfoSsrMasterLink()
+    {
+        return view('front.information-corner.ssr-master-link');
+    }
+
+    public function InfoEGovernanceImplementation622()
+    {
+        return view('front.information-corner.implementation-of-e-governance-6-2-2');
+    }
+
+    public function InfoItInfrastructure43()
+    {
+        return view('front.information-corner.it-infrastructure-4-3');
+    }
+
+    public function InfoCampusMaintenance44()
+    {
+        return view('front.information-corner.campus-infrastructure-maintenance-4-4');
+    }
+
+    public function InfoKeyIndicator21()
+    {
+        return view('front.information-corner.key-indicator-2-1');
+    }
+
+    public function InfoKeyIndicator22()
+    {
+        return view('front.information-corner.key-indicator-2-2');
+    }
+
+    public function InfoKeyIndicator23()
+    {
+        return view('front.information-corner.key-indicator-2-3');
+    }
+
+    public function InfoKeyIndicator24()
+    {
+        return view('front.information-corner.key-indicator-2-4');
+    }
+
+    public function InfoKeyIndicator25()
+    {
+        return view('front.information-corner.key-indicator-2-5');
+    }
+
+    public function InfoKeyIndicator26()
+    {
+        return view('front.information-corner.key-indicator-2-6');
+    }
+
+    public function InfoKeyIndicator27()
+    {
+        return view('front.information-corner.key-indicator-2-7');
+    }
+
+    public function InfoGrievanceRedressalCell()
+    {
+        return view('front.information-corner.grievance-redressal-cell');
+    }
+
+    public function InfoBlog()
+    {
+        return view('front.information-corner.blog');
+    }
+
+    public function InfoMathematicsDepartment()
+    {
+        return view('front.information-corner.mathematics-department');
+    }
+
+    public function InfoPhysicsDepartment()
+    {
+        return view('front.information-corner.physics-department');
+    }
+
+    public function InfoChemistryDepartment()
+    {
+        return view('front.information-corner.chemistry-department');
+    }
+
+    public function InfoZoologyDepartment()
+    {
+        return view('front.information-corner.zoology-department');
+    }
+
+    public function InfoBotanyDepartment()
+    {
+        return view('front.information-corner.botany-department');
+    }
+
+    public function InfoBioChemistryDepartment()
+    {
+        return view('front.information-corner.bio-chemistry-department');
+    }
+
+    public function InfoAlumniRegistration()
+    {
+        return view('front.information-corner.alumni-registration');
+    }
+
+    public function InfoCriteria3()
+    {
+        return view('front.information-corner.criteria-3');
+    }
+
+    public function InfoAicteLoaEoa()
+    {
+        return view('front.information-corner.aicte-loa-eoa');
+    }
+
+    public function InfoAicteWorkshop2025()
+    {
+        return view('front.information-corner.aicte-workshop-july-2025');
+    }
+
+    public function InfoAnnualReport()
+    {
+        return view('front.information-corner.annual-report');
+    }
+
+    public function InfoIreed()
+    {
+        return view('front.information-corner.ireed');
+    }
+
+    public function InfoPhdAdmission202627()
+    {
+        return view('front.information-corner.phd-admission-2026-27');
+    }
+
+    public function InfoPrivacyPolicy()
+    {
+        return view('front.information-corner.privacy-policy');
+    }
+
+    public function ELearning()
+    {
+        return view('front.other-pages.e-learning');
+    }
+
+    public function IgnouStudyCenter()
+    {
+        return view('front.other-pages.ignou-study-center');
+    }
+
+    public function ContactUs()
+    {
+        return view('front.other-pages.contact-us');
+    }
+
 }

@@ -146,6 +146,22 @@ Route::prefix('iqac')->controller(frontendController::class)->group(function () 
 
 });
 
+Route::prefix('campus-life')->controller(frontendController::class)->group(function () {
+    Route::get('achievements', 'CampusAchievements')->name('CampusAchievements');
+    Route::get('nss-activity', 'NssActivity')->name('NssActivity');
+    Route::get('hostels', 'Hostels')->name('Hostels');
+    Route::get('canteen-and-cafetaria', 'CanteenCafetaria')->name('CanteenCafetaria');
+    Route::get('facilities-for-differently-abled-persons', 'DifferentlyAbledFacilities')->name('DifferentlyAbledFacilities');
+    Route::get('sports', 'CampusSports')->name('CampusSports');
+    Route::get('medical-facility', 'CampusMedicalFacility')->name('CampusMedicalFacility');
+    Route::get('equal-opportunity-cell', 'EqualOpportunityCell')->name('EqualOpportunityCell');
+    Route::get('training-and-placement-cell', 'TrainingPlacementCell')->name('TrainingPlacementCell');
+    Route::get('anti-ragging-committee', 'AntiRaggingCommittee')->name('AntiRaggingCommittee');
+    Route::get('internal-complaint-committee', 'InternalComplaintCommittee')->name('InternalComplaintCommittee');
+    Route::get('student-grievance-redressal-cell', 'StudentGrievanceRedressalCell')->name('StudentGrievanceRedressalCell');
+    Route::get('institution-innovation-council', 'InstitutionInnovationCouncil')->name('InstitutionInnovationCouncil');
+});
+
 Route::get('contact-us', [frontendController::class, 'contact'])->name('contact');
 Route::get('career', [frontendController::class, 'career'])->name('career');
 Route::post('career', [frontendController::class, 'submitcareer']);
@@ -233,4 +249,131 @@ Route::prefix('ds-admin')->group(function(){
 });
 
 
+Route::get('information-corner', [frontendController::class, 'InformationCorner'])->name('InformationCorner');
 
+Route::prefix('alumni')->controller(frontendController::class)->group(function () {
+    Route::get('alumni-association', 'AlumniAssociation')->name('AlumniAssociation');
+    Route::get('memorandum-of-association', 'AlumniMemorandumOfAssociation')->name('AlumniMemorandumOfAssociation');
+    Route::get('dissolution-of-the-society', 'AlumniDissolutionOfSociety')->name('AlumniDissolutionOfSociety');
+    Route::get('amalgamation-of-the-society', 'AlumniAmalgamationOfSociety')->name('AlumniAmalgamationOfSociety');
+    Route::get('office-bearers', 'AlumniOfficeBearers')->name('AlumniOfficeBearers');
+    Route::get('proud-alumni', 'ProudAlumni')->name('ProudAlumni');
+    Route::get('gallery', 'AlumniGallery')->name('AlumniGallery');
+    Route::get('alumni-list', 'AlumniList')->name('AlumniList');
+    Route::get('alumni-feedback', 'AlumniFeedback')->name('AlumniFeedback');
+});
+
+Route::prefix('research')->controller(frontendController::class)->group(function () {
+    Route::get('activities', 'ResearchActivities')->name('ResearchActivities');
+    Route::get('research-and-development-cell', 'ResearchAndDevelopmentCell')->name('ResearchAndDevelopmentCell');
+    Route::get('activities-with-collaboration-mou', 'ResearchActivitiesWithCollaborationMou')->name('ResearchActivitiesWithCollaborationMou');
+    Route::get('innovation-and-entrepreneurship-club', 'InnovationEntrepreneurshipClub')->name('InnovationEntrepreneurshipClub');
+    Route::get('collaboration-mou', 'ResearchCollaborationMou')->name('ResearchCollaborationMou');
+});
+
+Route::prefix('naac')->controller(frontendController::class)->group(function () {
+    Route::get('ssr-with-dvv', 'NaacSsrWithDvv')->name('NaacSsrWithDvv');
+    Route::get('grade-a-certificate-of-accreditation', 'NaacGradeACertificate')->name('NaacGradeACertificate');
+    Route::get('aqar-2022-23', 'NaacAqar202223')->name('NaacAqar202223');
+    Route::get('aqar-2023-24', 'NaacAqar202324')->name('NaacAqar202324');
+});
+
+Route::prefix('feedback')->controller(frontendController::class)->group(function () {
+    Route::get('student', 'FeedbackStudent')->name('FeedbackStudent');
+    Route::get('teacher', 'FeedbackTeacher')->name('FeedbackTeacher');
+    Route::get('alumni', 'FeedbackAlumni')->name('FeedbackAlumni');
+    Route::get('employer', 'FeedbackEmployer')->name('FeedbackEmployer');
+    Route::get('student-satisfaction-survey', 'StudentSatisfactionSurvey')->name('StudentSatisfactionSurvey');
+    Route::get('action-taken-report/student', 'FeedbackActionTakenStudent')->name('FeedbackActionTakenStudent');
+    Route::get('action-taken-report/teacher', 'FeedbackActionTakenTeacher')->name('FeedbackActionTakenTeacher');
+    Route::get('questionnaire', 'FeedbackQuestionnaire')->name('FeedbackQuestionnaire');
+});
+
+Route::prefix('examination')->controller(frontendController::class)->group(function () {
+    Route::get('syllabus', 'ExaminationSyllabus')->name('ExaminationSyllabus');
+    Route::get('datesheet', 'ExaminationDatesheet')->name('ExaminationDatesheet');
+    Route::get('result', 'ExaminationResult')->name('ExaminationResult');
+    Route::get('internal-assessment', 'InternalAssessment')->name('InternalAssessment');
+});
+
+Route::prefix('gallery')->controller(frontendController::class)->group(function () {
+    Route::get('photo-gallery', 'PhotoGallery')->name('PhotoGallery');
+    Route::get('video-gallery', 'VideoGallery')->name('VideoGallery');
+});
+
+Route::prefix('information-corner')->controller(frontendController::class)->group(function () {
+    Route::get('e-governance-report', 'InfoEGovernanceReport')->name('InfoEGovernanceReport');
+    Route::get('anti-ragging-committee', 'InfoAntiRaggingCommittee')->name('InfoAntiRaggingCommittee');
+    Route::get('erp-login-links', 'InfoErpLogin')->name('InfoErpLogin');
+    Route::get('vacancy-2024', 'InfoVacancy2024')->name('InfoVacancy2024');
+    Route::get('itep', 'InfoItep')->name('InfoItep');
+    Route::get('dvv-clarification-1-2-2', 'InfoDvvClarification122')->name('InfoDvvClarification122');
+    Route::get('azadi-ka-amrit-mahotsav', 'InfoAzadiKaAmritMahotsav')->name('InfoAzadiKaAmritMahotsav');
+    Route::get('faculty-empowerment-financial-assistance-6-3-2', 'InfoFacultyEmpowermentFinancialAssistance632')->name('InfoFacultyEmpowermentFinancialAssistance632');
+    Route::get('faculty-empowerment-participation-6-3-3', 'InfoFacultyEmpowermentParticipation633')->name('InfoFacultyEmpowermentParticipation633');
+    Route::get('iqac-quality-assurance-initiative-6-5-2', 'InfoIqacQualityAssurance652')->name('InfoIqacQualityAssurance652');
+    Route::get('internal-complaint-committee', 'InfoInternalComplaintCommittee')->name('InfoInternalComplaintCommittee');
+    Route::get('erp-training-6-2-2', 'InfoErpTraining622')->name('InfoErpTraining622');
+    Route::get('extended-profile', 'InfoExtendedProfile')->name('InfoExtendedProfile');
+    Route::get('key-indicator-6-1', 'InfoKeyIndicator61')->name('InfoKeyIndicator61');
+    Route::get('how-to-reach-us', 'InfoHowToReachUs')->name('InfoHowToReachUs');
+    Route::get('btech-aiml', 'InfoBtechAiml')->name('InfoBtechAiml');
+    Route::get('btech-cs', 'InfoBtechCs')->name('InfoBtechCs');
+    Route::get('btech-me', 'InfoBtechMe')->name('InfoBtechMe');
+    Route::get('btech-ece', 'InfoBtechEce')->name('InfoBtechEce');
+    Route::get('key-indicator-1-1', 'InfoKeyIndicator11')->name('InfoKeyIndicator11');
+    Route::get('campus-tour', 'InfoCampusTour')->name('InfoCampusTour');
+    Route::get('ignou', 'InfoIgnou')->name('InfoIgnou');
+    Route::get('key-indicator-1-2', 'InfoKeyIndicator12')->name('InfoKeyIndicator12');
+    Route::get('key-indicator-1-3', 'InfoKeyIndicator13')->name('InfoKeyIndicator13');
+    Route::get('key-indicator-1-4', 'InfoKeyIndicator14')->name('InfoKeyIndicator14');
+    Route::get('sessional', 'InfoSessional')->name('InfoSessional');
+    Route::get('institutional-values-7-1', 'InfoInstitutionalValues71')->name('InfoInstitutionalValues71');
+    Route::get('facilities-and-initiatives-7-1-2', 'InfoFacilitiesInitiatives712')->name('InfoFacilitiesInitiatives712');
+    Route::get('quality-audits-7-1-3', 'InfoQualityAudits713')->name('InfoQualityAudits713');
+    Route::get('inclusion-human-values-7-1-4', 'InfoInclusionHumanValues714')->name('InfoInclusionHumanValues714');
+    Route::get('best-practices-7-2', 'InfoBestPractices72')->name('InfoBestPractices72');
+    Route::get('institutional-distinctiveness-7-3', 'InfoInstitutionalDistinctiveness73')->name('InfoInstitutionalDistinctiveness73');
+    Route::get('key-indicator-3-1', 'InfoKeyIndicator31')->name('InfoKeyIndicator31');
+    Route::get('key-indicator-3-2', 'InfoKeyIndicator32')->name('InfoKeyIndicator32');
+    Route::get('key-indicator-3-3', 'InfoKeyIndicator33')->name('InfoKeyIndicator33');
+    Route::get('key-indicator-3-4', 'InfoKeyIndicator34')->name('InfoKeyIndicator34');
+    Route::get('key-indicator-3-5', 'InfoKeyIndicator35')->name('InfoKeyIndicator35');
+    Route::get('key-indicator-4-1', 'InfoKeyIndicator41')->name('InfoKeyIndicator41');
+    Route::get('supporting-document', 'InfoSupportingDocument')->name('InfoSupportingDocument');
+    Route::get('strategy-development-deployment-6-2-1', 'InfoStrategyDevelopment621')->name('InfoStrategyDevelopment621');
+    Route::get('library-as-learning-resource-4-2', 'InfoLibraryLearningResource42')->name('InfoLibraryLearningResource42');
+    Route::get('faculty-welfare-measures-6-3-1', 'InfoFacultyWelfareMeasures631')->name('InfoFacultyWelfareMeasures631');
+    Route::get('ssr-master-link', 'InfoSsrMasterLink')->name('InfoSsrMasterLink');
+    Route::get('implementation-of-e-governance-6-2-2', 'InfoEGovernanceImplementation622')->name('InfoEGovernanceImplementation622');
+    Route::get('it-infrastructure-4-3', 'InfoItInfrastructure43')->name('InfoItInfrastructure43');
+    Route::get('campus-infrastructure-maintenance-4-4', 'InfoCampusMaintenance44')->name('InfoCampusMaintenance44');
+    Route::get('key-indicator-2-1', 'InfoKeyIndicator21')->name('InfoKeyIndicator21');
+    Route::get('key-indicator-2-2', 'InfoKeyIndicator22')->name('InfoKeyIndicator22');
+    Route::get('key-indicator-2-3', 'InfoKeyIndicator23')->name('InfoKeyIndicator23');
+    Route::get('key-indicator-2-4', 'InfoKeyIndicator24')->name('InfoKeyIndicator24');
+    Route::get('key-indicator-2-5', 'InfoKeyIndicator25')->name('InfoKeyIndicator25');
+    Route::get('key-indicator-2-6', 'InfoKeyIndicator26')->name('InfoKeyIndicator26');
+    Route::get('key-indicator-2-7', 'InfoKeyIndicator27')->name('InfoKeyIndicator27');
+    Route::get('grievance-redressal-cell', 'InfoGrievanceRedressalCell')->name('InfoGrievanceRedressalCell');
+    Route::get('blog', 'InfoBlog')->name('InfoBlog');
+    Route::get('mathematics-department', 'InfoMathematicsDepartment')->name('InfoMathematicsDepartment');
+    Route::get('physics-department', 'InfoPhysicsDepartment')->name('InfoPhysicsDepartment');
+    Route::get('chemistry-department', 'InfoChemistryDepartment')->name('InfoChemistryDepartment');
+    Route::get('zoology-department', 'InfoZoologyDepartment')->name('InfoZoologyDepartment');
+    Route::get('botany-department', 'InfoBotanyDepartment')->name('InfoBotanyDepartment');
+    Route::get('bio-chemistry-department', 'InfoBioChemistryDepartment')->name('InfoBioChemistryDepartment');
+    Route::get('alumni-registration', 'InfoAlumniRegistration')->name('InfoAlumniRegistration');
+    Route::get('criteria-3', 'InfoCriteria3')->name('InfoCriteria3');
+    Route::get('aicte-loa-eoa', 'InfoAicteLoaEoa')->name('InfoAicteLoaEoa');
+    Route::get('aicte-workshop-july-2025', 'InfoAicteWorkshop2025')->name('InfoAicteWorkshop2025');
+    Route::get('annual-report', 'InfoAnnualReport')->name('InfoAnnualReport');
+    Route::get('ireed', 'InfoIreed')->name('InfoIreed');
+    Route::get('phd-admission-2026-27', 'InfoPhdAdmission202627')->name('InfoPhdAdmission202627');
+    Route::get('privacy-policy', 'InfoPrivacyPolicy')->name('InfoPrivacyPolicy');
+});
+
+// Other pages (direct URL)
+Route::get('e-learning', [frontendController::class, 'ELearning'])->name('ELearning');
+Route::get('ignou-study-center', [frontendController::class, 'IgnouStudyCenter'])->name('IgnouStudyCenter');
+Route::get('contact-us', [frontendController::class, 'ContactUs'])->name('ContactUs');
