@@ -1,0 +1,18 @@
+@import 'style.sass'
+
+.vm-page.exm-page
+    .vac-block + .vac-block
+        margin-top: 2.5rem
+
+    .vac-years.exm-list
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+        a
+            height: 100%
+            padding: 1.1rem 1.25rem
+            border-left: 5px solid $dpg-blue
+
+            &:hover
+                border-left-color: $dpg-yellow

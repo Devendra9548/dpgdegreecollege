@@ -284,8 +284,7 @@ Route::prefix('feedback')->controller(frontendController::class)->group(function
     Route::get('alumni', 'FeedbackAlumni')->name('FeedbackAlumni');
     Route::get('employer', 'FeedbackEmployer')->name('FeedbackEmployer');
     Route::get('student-satisfaction-survey', 'StudentSatisfactionSurvey')->name('StudentSatisfactionSurvey');
-    Route::get('action-taken-report/student', 'FeedbackActionTakenStudent')->name('FeedbackActionTakenStudent');
-    Route::get('action-taken-report/teacher', 'FeedbackActionTakenTeacher')->name('FeedbackActionTakenTeacher');
+    Route::get('action-taken-report', 'FeedbackActionTakenReport')->name('FeedbackActionTakenReport');
     Route::get('questionnaire', 'FeedbackQuestionnaire')->name('FeedbackQuestionnaire');
 });
 

@@ -1,0 +1,52 @@
+@import 'style.sass'
+
+.vm-page.nac-page
+    .nac-actions
+        display: flex
+        flex-wrap: wrap
+        gap: .75rem
+        margin-bottom: 1.5rem
+
+    .nac-btn
+        display: inline-flex
+        align-items: center
+        gap: .6rem
+        padding: .8rem 1.6rem
+        border: 2px solid $dpg-blue
+        border-radius: 30px
+        background: $dpg-blue
+        color: #fff
+        font-weight: 600
+        text-decoration: none
+
+        &:hover
+            border-color: $dpg-yellow
+            background: $dpg-yellow
+            color: #111
+
+    .nac-btn--ghost
+        background: #fff
+        color: $dpg-blue
+
+    .nac-pdf
+        display: block
+        width: 100%
+        height: 80vh
+        min-height: 500px
+        border: 1px solid #e3e8ef
+        border-radius: 8px
+        @media (max-width: 767px)
+            display: none
+
+    .nac-cert
+        max-width: 760px
+        margin: 0 auto
+        overflow: hidden
+        border: 1px solid #e3e8ef
+        border-bottom: 5px solid $dpg-blue
+        border-radius: 8px
+
+        img
+            display: block
+            width: 100%
+            height: auto

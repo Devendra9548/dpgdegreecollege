@@ -736,14 +736,9 @@ public function InstitutionInnovationCouncil()
         return view('front.feedback.student-satisfaction-survey');
     }
 
-    public function FeedbackActionTakenStudent()
+    public function FeedbackActionTakenReport()
     {
-        return view('front.feedback.action-taken-report.student');
-    }
-
-    public function FeedbackActionTakenTeacher()
-    {
-        return view('front.feedback.action-taken-report.teacher');
+        return view('front.feedback.action-taken-report');
     }
 
     public function FeedbackQuestionnaire()

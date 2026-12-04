@@ -1,0 +1,238 @@
+@import 'style.sass'
+
+.vm-page.alm-page
+    .vac-block + .vac-block
+        margin-top: 2.5rem
+
+    .vac-years.alm-list
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+        a
+            height: 100%
+            padding: 1.1rem 1.25rem
+            border-left: 5px solid $dpg-blue
+
+            &:hover
+                border-left-color: $dpg-yellow
+
+    .alm-text
+        p
+            margin-bottom: 1rem
+            line-height: 1.8
+            text-align: justify
+            @media (max-width: 767px)
+                text-align: left
+
+    .alm-sub
+        margin: 1.75rem 0 .85rem
+        color: $dpg-blue
+        font-size: 1.1rem
+        font-weight: 700
+        text-transform: uppercase
+        letter-spacing: .03em
+
+    .alm-note
+        margin: 1rem 0 0
+        line-height: 1.7
+
+    .alm-logo
+        max-width: 300px
+        margin: 0 auto 1.5rem
+        padding: .5rem
+        border: 1px solid #e3e8ef
+        border-bottom: 5px solid $dpg-blue
+        border-radius: 8px
+        background: #fff
+
+        img
+            display: block
+            width: 100%
+            height: auto
+
+    .alm-points
+        margin: 0 0 1rem
+        padding: 0
+        list-style: none
+
+        li
+            display: flex
+            gap: .75rem
+            padding: .6rem 0
+            line-height: 1.7
+
+            & + li
+                border-top: 1px solid #e3e8ef
+
+        i
+            margin-top: .35rem
+            color: $dpg-blue
+
+    .alm-points--in
+        margin: 0
+
+    .alm-details
+        margin: 0 0 1rem
+
+        div
+            display: flex
+            flex-wrap: wrap
+            gap: .25rem .75rem
+            padding: .7rem 0
+            border-bottom: 1px solid #e3e8ef
+
+        dt
+            flex: 0 0 170px
+            color: $dpg-blue
+            font-weight: 700
+
+        dd
+            flex: 1
+            margin: 0
+            line-height: 1.7
+
+    .alm-acc
+        margin-bottom: .75rem
+        overflow: hidden
+        border: 1px solid #e3e8ef
+        border-radius: 8px
+        background: #fff
+
+        summary
+            display: flex
+            align-items: center
+            gap: .75rem
+            padding: .9rem 1.1rem
+            color: $dpg-blue
+            font-weight: 600
+            cursor: pointer
+
+        &[open] summary
+            background: $dpg-blue
+            color: #fff
+
+    .alm-acc__body
+        padding: 1rem 1.1rem
+
+        p
+            margin-bottom: 1rem
+            line-height: 1.8
+            text-align: justify
+            @media (max-width: 767px)
+                text-align: left
+
+    .alm-table
+        overflow: hidden
+        border: 1px solid #e3e8ef
+        border-radius: 8px
+
+        table
+            width: 100%
+            border-collapse: collapse
+
+        th
+            padding: .85rem 1rem
+            background: $dpg-blue
+            color: #fff
+            font-size: .9rem
+            text-align: left
+
+        td
+            padding: .8rem 1rem
+            border-top: 1px solid #e3e8ef
+            font-size: .95rem
+
+        tbody tr:nth-child(even)
+            background: #f6f9fd
+
+        @media (max-width: 767px)
+            thead
+                position: absolute
+                width: 1px
+                height: 1px
+                overflow: hidden
+                clip: rect(0 0 0 0)
+
+            table,
+            tbody,
+            tr,
+            td
+                display: block
+                width: 100%
+
+            tr
+                padding: .5rem 0
+                border-top: 4px solid $dpg-blue
+
+                &:first-child
+                    border-top: 0
+
+            td
+                display: flex
+                justify-content: space-between
+                gap: 1rem
+                border-top: 0
+                padding: .45rem 1rem
+                text-align: right
+
+                &::before
+                    content: attr(data-label)
+                    flex: 0 0 40%
+                    color: $dpg-blue
+                    font-weight: 600
+                    text-align: left
+
+    .alm-albums
+        display: grid
+        grid-template-columns: 1fr
+        gap: 1.25rem
+        @media (min-width: 576px)
+            grid-template-columns: repeat(2, 1fr)
+
+    .alm-album
+        display: block
+        overflow: hidden
+        border: 1px solid #e3e8ef
+        border-bottom: 5px solid $dpg-blue
+        border-radius: 8px
+        background: #fff
+        color: inherit
+        text-decoration: none
+
+        &:hover
+            border-bottom-color: $dpg-yellow
+
+    .alm-album__img
+        display: flex
+        align-items: center
+        justify-content: center
+        aspect-ratio: 3 / 2
+        background: #eaf1fa
+        color: $dpg-blue
+        font-size: 2.5rem
+
+        img
+            display: block
+            width: 100%
+            height: 100%
+            object-fit: cover
+
+    .alm-album__info
+        display: flex
+        align-items: center
+        justify-content: space-between
+        gap: .75rem
+        padding: .9rem 1rem
+
+        strong
+            color: $dpg-blue
+
+        em
+            padding: .1rem .6rem
+            border-radius: 20px
+            background: $dpg-yellow
+            color: #111
+            font-size: .8rem
+            font-style: normal
+            white-space: nowrap

@@ -5,15 +5,15 @@
                     style="color:var(--dpg-yellow)"></i>+91-70650-46229</a>
             <div class="d-flex align-items-center gap-3">
                 <ul class="top-links list-unstyled d-none d-xl-flex flex-wrap mb-0">
-                    <li><a href="#">Information Corner</a></li>
-                    <li><a href="#">ERP Login</a></li>
-                    <li><a href="#">E-Learning</a></li>
-                    <li><a href="#">Gallery</a></li>
-                    <li><a href="#">IGNOU Study Center</a></li>
-                    <li><a href="#">ITEP</a></li>
-                    <li><a href="#">Feedback</a></li>
-                    <li><a href="#">Alumni</a></li>
-                    <li><a href="#">NAAC</a></li>
+                    <li><a href="{{ route('InformationCorner') }}">Information Corner</a></li>
+                    <li><a href="{{ route('InfoErpLogin') }}">ERP Login</a></li>
+                    <li><a href="{{ route('ELearning') }}">E-Learning</a></li>
+                    <li><a href="{{ route('PhotoGallery') }}">Gallery</a></li>
+                    <li><a href="{{ route('IgnouStudyCenter') }}">IGNOU Study Center</a></li>
+                    <li><a href="{{ route('InfoItep') }}">ITEP</a></li>
+                    <li><a href="{{ route('InternalAssessment') }}">Examination</a></li>
+                    <li><a href="{{ route('AlumniAssociation') }}">Alumni</a></li>
+                    <li><a href="{{ route('NaacSsrWithDvv') }}">NAAC</a></li>
                     <li><a href="#">Contact Us</a></li>
                 </ul>
                 <div class="social d-flex gap-2">
