@@ -786,4 +786,98 @@ a:hover {
     flex-direction: column;
     align-items: flex-end;
   }
+}
+
+.vm-page.inf-page .inf-photos--stack {
+  grid-template-columns: 1fr;
+  max-width: 760px;
+  margin: 1.5rem auto 0;
+}
+@media (min-width: 768px) {
+  .vm-page.inf-page .inf-photos--stack {
+    grid-template-columns: 1fr;
+  }
+}
+.vm-page.inf-page .inf-status {
+  display: inline-block;
+  padding: 0.2rem 0.8rem;
+  border-radius: 30px;
+  background: #e6f4ea;
+  color: #1e7a3c;
+  font-weight: 700;
+}
+.vm-page.inf-page .inf-pdf {
+  overflow: hidden;
+  border: 1px solid #e3e8ef;
+  border-bottom: 5px solid #00346d;
+  border-radius: 8px;
+}
+.vm-page.inf-page .inf-pdf iframe {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  min-height: 520px;
+  border: 0;
+}
+@media (max-width: 767px) {
+  .vm-page.inf-page .inf-pdf iframe {
+    height: 65vh;
+    min-height: 400px;
+  }
+}
+.vm-page.inf-page .inf-empty {
+  padding: 1.25rem 1.5rem;
+  border: 1px dashed #c9d3e0;
+  border-radius: 8px;
+  background: #f7f9fc;
+  color: #5a6678;
+  text-align: center;
+}
+.vm-page.inf-page .inf-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+@media (min-width: 768px) {
+  .vm-page.inf-page .inf-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.vm-page.inf-page .inf-card {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #e3e8ef;
+  border-left: 4px solid #00346d;
+  border-radius: 8px;
+  background: #fff;
+  color: #222;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.vm-page.inf-page .inf-card:hover {
+  border-left-color: #FAC90D;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+.vm-page.inf-page .inf-card .fa-arrow-up-right-from-square {
+  margin-left: auto;
+  color: #00346d;
+  font-size: 0.8rem;
+}
+.vm-page.inf-page .inf-card__ico {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(0, 52, 109, 0.1);
+  color: #00346d;
+}
+.vm-page.inf-page .inf-card__title {
+  font-weight: 600;
+  line-height: 1.4;
 }/*# sourceMappingURL=Information-corner.css.map */
