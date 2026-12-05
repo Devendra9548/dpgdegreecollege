@@ -6,11 +6,9 @@
 @endsection
 @section('customcss')
     <link rel="stylesheet" href="/assets/front/css/vision-mission.css">
-    {{-- Sidebar styles are shared with the Courses Offered page --}}
     <link rel="stylesheet" href="/assets/front/css/courses-offered.css">
-    {{-- Intro, stats, highlights and cards are shared with the Value Added Courses page --}}
     <link rel="stylesheet" href="/assets/front/css/value-added-courses.css">
-    <link rel="stylesheet" href="/assets/front/css/department-profile.css">
+    <link rel="stylesheet" href="/assets/front/css/department.css">
 @endsection
 
 @section('body')

@@ -1,0 +1,408 @@
+@import 'style.sass'
+
+.vm-page.inf-page
+    .inf-note
+        margin-bottom: 1.25rem
+        color: #333
+        font-weight: 600
+
+    .inf-text
+        p
+            margin-bottom: 1rem
+            line-height: 1.8
+            text-align: justify
+            @media (max-width: 767px)
+                text-align: left
+
+        ul
+            margin: 0 0 1rem
+            padding-left: 1.25rem
+
+            li
+                margin-bottom: .45rem
+                line-height: 1.7
+
+    .inf-sub
+        margin: 1.75rem 0 .85rem
+        color: $dpg-blue
+        font-size: 1.1rem
+        font-weight: 700
+
+        &:first-child
+            margin-top: 0
+
+    .vac-years.inf-list
+        grid-template-columns: 1fr
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+        a
+            height: 100%
+            padding: 1.1rem 1.25rem
+            border-left: 5px solid $dpg-blue
+
+            &:hover
+                border-left-color: $dpg-yellow
+
+    .inf-text + .vac-years.inf-list
+        margin-top: 1rem
+
+    .inf-table
+        overflow-x: auto
+        border: 1px solid #e3e8ef
+        border-radius: 8px
+
+        table
+            width: 100%
+            border-collapse: collapse
+
+        th
+            padding: .85rem 1rem
+            background: $dpg-blue
+            color: #fff
+            font-size: .88rem
+            text-align: left
+
+        td
+            padding: .8rem 1rem
+            border-top: 1px solid #e3e8ef
+            font-size: .95rem
+            line-height: 1.6
+
+        tbody tr:nth-child(even)
+            background: #f6f9fd
+
+        th:first-child,
+        td:first-child
+            width: 80px
+
+        th:last-child,
+        td:last-child
+            width: 140px
+
+        a
+            color: $dpg-blue
+            font-weight: 600
+            text-decoration: none
+
+            &:hover
+                color: darken($dpg-blue, 12%)
+                text-decoration: underline
+
+        @media (max-width: 767px)
+            overflow: visible
+
+            thead
+                position: absolute
+                width: 1px
+                height: 1px
+                overflow: hidden
+                clip: rect(0 0 0 0)
+
+            table,
+            tbody,
+            tr,
+            td
+                display: block
+                width: 100%
+
+            tr
+                padding: .5rem 0
+                border-top: 4px solid $dpg-blue
+
+                &:first-child
+                    border-top: 0
+
+            td
+                display: flex
+                justify-content: space-between
+                gap: 1rem
+                border-top: 0
+                padding: .45rem 1rem
+                text-align: right
+
+                &:first-child,
+                &:last-child
+                    width: 100%
+
+                &::before
+                    content: attr(data-label)
+                    flex: 0 0 35%
+                    color: $dpg-blue
+                    font-weight: 600
+                    text-align: left
+
+    .inf-actions
+        display: flex
+        flex-wrap: wrap
+        gap: .75rem
+        margin-top: 1.5rem
+
+    .inf-btn
+        display: inline-flex
+        align-items: center
+        gap: .6rem
+        padding: .8rem 1.6rem
+        border: 2px solid $dpg-blue
+        border-radius: 30px
+        background: $dpg-blue
+        color: #fff
+        font-weight: 600
+        text-decoration: none
+
+        &:hover
+            border-color: $dpg-yellow
+            background: $dpg-yellow
+            color: #111
+
+    .inf-btn--ghost
+        background: #fff
+        color: $dpg-blue
+
+    .inf-poster
+        margin: 0
+        overflow: hidden
+        border: 1px solid #e3e8ef
+        border-bottom: 5px solid $dpg-blue
+        border-radius: 8px
+
+        img
+            display: block
+            width: 100%
+            height: auto
+
+    .co-side__list
+        max-height: 85vh
+        overflow-y: auto
+
+.vm-page.inf-page
+    .inf-text
+        ol
+            margin: 0 0 1rem
+            padding-left: 1.25rem
+
+            li
+                margin-bottom: .45rem
+                line-height: 1.7
+
+    .inf-table--idx
+        td:nth-child(3)
+            a
+                display: block
+
+                & + a
+                    margin-top: .35rem
+
+        th:last-child,
+        td:last-child
+            width: 190px
+
+        @media (max-width: 767px)
+            td:nth-child(3)
+                flex-direction: column
+                align-items: flex-end
+
+    .inf-facts
+        display: grid
+        grid-template-columns: 1fr
+        gap: 1rem
+        margin: 0
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+        div
+            padding: 1.1rem 1.25rem
+            border: 1px solid #e3e8ef
+            border-left: 5px solid $dpg-blue
+            border-radius: 8px
+            background: #fff
+
+        dt
+            margin-bottom: .25rem
+            color: $dpg-blue
+            font-size: .85rem
+            font-weight: 700
+            text-transform: uppercase
+            letter-spacing: .04em
+
+        dd
+            margin: 0
+            font-size: 1.05rem
+            font-weight: 600
+
+    .inf-photos
+        display: grid
+        grid-template-columns: 1fr
+        gap: 1rem
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+        img
+            display: block
+            width: 100%
+            height: auto
+            border: 1px solid #e3e8ef
+            border-bottom: 5px solid $dpg-blue
+            border-radius: 8px
+
+    .inf-map
+        overflow: hidden
+        border: 1px solid #e3e8ef
+        border-bottom: 5px solid $dpg-blue
+        border-radius: 8px
+
+        iframe
+            display: block
+            width: 100%
+            height: 450px
+            border: 0
+            @media (max-width: 767px)
+                height: 320px
+
+    .inf-figure
+        margin: 1.5rem auto
+        text-align: center
+
+        img
+            max-width: 100%
+            height: auto
+            border: 1px solid #e3e8ef
+            border-radius: 8px
+
+.vm-page.inf-page
+    .inf-center
+        text-align: center
+
+        p
+            text-align: center
+
+    .inf-table--group
+        .inf-group td
+            background: #eaf1fa
+            color: $dpg-blue
+            font-weight: 700
+
+        .inf-blank
+            @media (max-width: 767px)
+                display: none
+
+        @media (max-width: 767px)
+            .inf-group td[colspan]
+                width: 100%
+
+    .inf-table--metric
+        th:first-child,
+        td:first-child
+            width: auto
+
+        th:last-child,
+        td:last-child
+            width: 160px
+
+    .inf-tour
+        display: grid
+        grid-template-columns: 1fr
+        gap: 2rem
+        margin-top: 1.5rem
+        @media (min-width: 992px)
+            grid-template-columns: 1.6fr 1fr
+
+    .inf-tour__view
+        display: flex
+        align-items: flex-end
+        justify-content: center
+        min-height: 360px
+        padding: 1.5rem
+        border-radius: 8px
+        background: linear-gradient(rgba(0, 0, 0, .15), rgba(0, 0, 0, .55)), url('/assets/front/imgs/information-corner/campus-tour.jpg') center / cover no-repeat, $dpg-blue
+
+    .inf-btn--light
+        border-color: #fff
+        background: rgba(0, 0, 0, .55)
+        color: #fff
+
+        &:hover
+            border-color: $dpg-yellow
+            background: $dpg-yellow
+            color: #111
+
+    .inf-stats
+        display: grid
+        gap: .75rem
+        margin: 0 0 1.5rem
+        padding: 0
+        list-style: none
+
+        li
+            display: flex
+            align-items: baseline
+            gap: .75rem
+
+        strong
+            color: $dpg-blue
+            font-size: 2rem
+            line-height: 1
+
+    .inf-facilities
+        display: grid
+        gap: .75rem
+        margin: 0
+        padding: 0
+        list-style: none
+
+        li
+            display: flex
+            align-items: center
+            gap: .85rem
+
+        i
+            width: 1.5rem
+            color: $dpg-blue
+            font-size: 1.15rem
+            text-align: center
+
+.vm-page.inf-page
+    .inf-section + .inf-section
+        margin-top: 1.75rem
+
+    .inf-lead
+        margin-bottom: .85rem
+        color: #444
+        font-style: italic
+        line-height: 1.7
+
+    .inf-subs
+        margin: .5rem 0 0
+        padding-left: 1.25rem
+
+        li
+            margin-bottom: .25rem
+
+    .inf-dash
+        color: #9aa5b5
+
+    .inf-table--two
+        th:first-child,
+        td:first-child
+            width: 220px
+            white-space: nowrap
+
+        th:last-child,
+        td:last-child
+            width: auto
+
+        td:last-child
+            a
+                display: block
+
+            .inf-extra
+                margin-top: .4rem
+                font-weight: 700
+
+        @media (max-width: 767px)
+            td:first-child
+                white-space: normal
+
+            td:last-child
+                flex-direction: column
+                align-items: flex-end

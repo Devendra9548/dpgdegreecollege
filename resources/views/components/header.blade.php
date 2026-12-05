@@ -190,7 +190,7 @@
                                     </li>
 
                                     <li><a class="dropdown-item" target="_blank" rel="noopener"
-                                            href="{{ asset('/assets/front/files/Masters-of-Library-and-Information-Science/Masters-of-Library-and-Information-Science.pdf') }}">Master
+                                            href="{{ asset('/assets/front/files/programme-course-outcomes/Masters-of-Library-and-Information-Science.pdf') }}">Master
                                             of Library and Information Science</a></li>
                                 </ul>
                             </li>
