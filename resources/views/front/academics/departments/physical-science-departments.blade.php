@@ -17,7 +17,7 @@
             'mathematics' => [
                 'name' => 'Mathematics',
                 'icon' => 'fa-square-root-variable',
-                'photo' => 'mathematics.jpg',
+                'photo' => 'math.jpg',
                 'lead' => 'The mission of the Mathematics Department is to build a foundation for academic and research excellence through in-depth, interdisciplinary mathematics education.',
                 'paragraphs' => [
                     'The department emphasizes ethical values and aims to develop well-rounded, multi-skilled and socially responsible graduates.',
@@ -83,7 +83,7 @@
             'chemistry' => [
                 'name' => 'Chemistry',
                 'icon' => 'fa-flask',
-                'photo' => 'chemistry.jpg',
+                'photo' => 'Chemistry.jpg',
                 'lead' => 'The Chemistry Department prepares students for a changing world and aims to build a chemically literate society.',
                 'paragraphs' => [
                     'Its work covers teaching in classrooms and laboratories, research, scholarship and service addressing environmental issues, in traditional chemistry as well as interdisciplinary fields.',
@@ -261,7 +261,7 @@
                                                     <div class="vac-card__top">
                                                         <span class="dept-photo">
                                                             <span aria-hidden="true">{{ substr(preg_replace('/^(Dr|Mr|Ms)\.\s*/', '', $f['name']), 0, 1) }}</span>
-                                                            <img src="{{ asset('assets/front/imgs/departments/Mathematics-Department-Faculty/' . $f['photo']) }}"
+                                                            <img src="{{ asset('assets/front/imgs/faculty/' . $f['photo']) }}"
                                                                 alt="{{ $f['name'] }}" loading="lazy" onerror="this.remove()">
                                                         </span>
                                                         <span class="vac-card__no">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>

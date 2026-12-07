@@ -163,17 +163,10 @@ Route::prefix('campus-life')->controller(frontendController::class)->group(funct
 });
 
 Route::get('contact-us', [frontendController::class, 'contact'])->name('contact');
-Route::get('career', [frontendController::class, 'career'])->name('career');
-Route::post('career', [frontendController::class, 'submitcareer']);
 Route::post('booking', [frontendController::class, 'SubmitBooking']);
 Route::post('submit-form', [frontendController::class, 'SubmitContact']);
-Route::get('gallery', [frontendController::class, 'gallery'])->name('gallery');
-Route::get('case-studies', [frontendController::class, 'casestudies'])->name('casestudies');
-Route::get('privacy-policy', [frontendController::class, 'privacypolicy'])->name('privacypolicy');
-Route::get('doctors', [frontendController::class, 'doctors'])->name('doctors');
-Route::get('/doctors/{slug}', [frontendController::class, 'doctor'])->name('doctor.single');
+
 Route::get('thank-you', [frontendController::class, 'thankyou'])->name('thankyou');
-Route::get('terms-and-conditions', [frontendController::class, 'termsConditions'])->name('termsConditions');
 Route::get('blog', [frontendController::class, 'blogs'])->name('blogs');
 Route::get('blog/{slug}', [frontendController::class, 'singleblog'])->name('singleblog');
 Route::get('/sitemap.xml', function () {

@@ -132,6 +132,9 @@
                                 <p class="vac-lead">{{ $lead }}</p>
                             </div>
 
+                            <img class="arts-cover" src="{{ asset('assets/front/imgs/departments/computer-science.jpg') }}"
+                                alt="Computer Science Department" loading="lazy" onerror="this.remove()" width="100%">
+
                             <ul class="vac-stats">
                                 @foreach ($stats as $s)
                                     <li class="vac-stat">

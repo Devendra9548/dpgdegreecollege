@@ -1,0 +1,180 @@
+@import 'style.sass'
+
+.vm-page.top-page
+    .tp-text
+        p
+            margin-bottom: 1rem
+            line-height: 1.8
+            text-align: justify
+            @media (max-width: 767px)
+                text-align: left
+
+        ul
+            margin: 0 0 1rem
+            padding-left: 1.25rem
+
+            li
+                margin-bottom: .45rem
+                line-height: 1.7
+
+    .tp-sub
+        margin: 1.75rem 0 .85rem
+        color: $dpg-blue
+        font-size: 1.1rem
+        font-weight: 700
+
+        &:first-child
+            margin-top: 0
+
+    .tp-cards
+        display: grid
+        grid-template-columns: 1fr
+        gap: .85rem
+
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+    .tp-card
+        display: flex
+        align-items: center
+        gap: .85rem
+        padding: .9rem 1rem
+        border: 1px solid #e3e8ef
+        border-left: 4px solid $dpg-blue
+        border-radius: 8px
+        background: #fff
+        color: #222
+        text-decoration: none
+        transition: all .2s ease
+
+        &:hover
+            border-left-color: $dpg-yellow
+            box-shadow: 0 6px 18px rgba(0, 0, 0, .08)
+            transform: translateY(-2px)
+
+        .fa-arrow-up-right-from-square
+            margin-left: auto
+            color: $dpg-blue
+            font-size: .8rem
+
+    .tp-card__ico
+        display: inline-flex
+        flex: 0 0 auto
+        align-items: center
+        justify-content: center
+        width: 38px
+        height: 38px
+        border-radius: 50%
+        background: rgba($dpg-blue, .1)
+        color: $dpg-blue
+
+    .tp-card__title
+        font-weight: 600
+        line-height: 1.4
+
+    .tp-albums
+        display: grid
+        grid-template-columns: repeat(2, 1fr)
+        gap: 1rem
+
+        @media (min-width: 768px)
+            grid-template-columns: repeat(3, 1fr)
+
+    .tp-album
+        display: flex
+        flex-direction: column
+        border: 1px solid #e3e8ef
+        border-radius: 8px
+        background: #fff
+        overflow: hidden
+        text-decoration: none
+        transition: all .2s ease
+
+        &:hover
+            border-color: $dpg-yellow
+            box-shadow: 0 6px 18px rgba(0, 0, 0, .1)
+            transform: translateY(-2px)
+
+    .tp-album__img
+        display: block
+        aspect-ratio: 3 / 2
+        background: #eef2f7
+        overflow: hidden
+
+        img
+            width: 100%
+            height: 100%
+            object-fit: cover
+            display: block
+
+    .tp-album__title
+        padding: .75rem .8rem
+        color: $dpg-blue
+        font-weight: 600
+        font-size: .9rem
+        line-height: 1.4
+        text-align: center
+
+    .tp-videos
+        display: grid
+        gap: 1.25rem
+
+    .tp-video
+        position: relative
+        aspect-ratio: 16 / 9
+        border-radius: 8px
+        overflow: hidden
+        background: #000
+
+        iframe
+            position: absolute
+            inset: 0
+            width: 100%
+            height: 100%
+            border: 0
+
+    .tp-contact
+        display: grid
+        grid-template-columns: 1fr
+        gap: 1rem
+
+        @media (min-width: 768px)
+            grid-template-columns: repeat(2, 1fr)
+
+    .tp-contact__item
+        display: flex
+        align-items: flex-start
+        gap: .9rem
+        padding: 1rem 1.1rem
+        border: 1px solid #e3e8ef
+        border-left: 4px solid $dpg-blue
+        border-radius: 8px
+        background: #fff
+
+        h4
+            margin: 0 0 .25rem
+            font-size: 1rem
+            font-weight: 700
+            color: #222
+
+        p
+            margin: 0
+            line-height: 1.6
+
+        a
+            color: $dpg-blue
+            text-decoration: none
+
+            &:hover
+                text-decoration: underline
+
+    .tp-contact__ico
+        display: inline-flex
+        flex: 0 0 auto
+        align-items: center
+        justify-content: center
+        width: 40px
+        height: 40px
+        border-radius: 50%
+        background: rgba($dpg-blue, .1)
+        color: $dpg-blue

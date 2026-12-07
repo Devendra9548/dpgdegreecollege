@@ -5,7 +5,7 @@ $f_adm = [
     'List of Courses'   => route('CoursesOffered'),
     'Scholarship'       => route('ScholarshipSchemes'),
     'Brochure'          => route('Prospectus'),
-    'FAQ'               => "#",
+    'IREED'             => route('InfoIreed'),
 ];
 $f_imp = [
     'Anti-Ragging Committee'     => route('AntiRaggingCommittee'),
@@ -13,8 +13,7 @@ $f_imp = [
     'UGC'                        => 'https://www.ugc.gov.in',
     'AICTE Link for LOA and EOA' => route('InfoAicteLoaEoa'),
     'IGNOU'                      => route('InfoIgnou'),
-    'IREED'                      => route('InfoIreed'),
-    'Privacy Policy'             => route('privacypolicy'),
+    'Privacy Policy'             => route('InfoPrivacyPolicy'),
 ];
 $f_use = [
     'Subject Combinations'         => route('SubjectCombinations'),

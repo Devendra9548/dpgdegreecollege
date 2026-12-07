@@ -195,7 +195,7 @@
                                             <div class="vac-card__top">
                                                 <span class="arts-photo">
                                                     <span aria-hidden="true">{{ substr(preg_replace('/^(Dr|Mr|Ms)\.\s*/', '', $f['name']), 0, 1) }}</span>
-                                                    <img src="{{ asset('assets/front/imgs/faculty/arts-humanities/' . $f['photo']) }}"
+                                                    <img src="{{ asset('assets/front/imgs/faculty/' . $f['photo']) }}"
                                                         alt="{{ $f['name'] }}" loading="lazy" onerror="this.remove()">
                                                 </span>
                                                 <span class="vac-card__no">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
@@ -220,7 +220,7 @@
                                 <ul class="vac-years arts-activities">
                                     @foreach ($activities as $a)
                                         <li>
-                                            <a href="{{ asset('assets/front/files/Arts-Humanities-Activities/' . $a['file']) }}"
+                                            <a href="{{ asset('assets/front/files/Arts-Humanities-Department-Activities/' . $a['file']) }}"
                                                 target="_blank" rel="noopener">
                                                 <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
                                                 <span>{{ $a['title'] }}</span>

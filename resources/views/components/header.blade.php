@@ -14,7 +14,7 @@
                     <li><a href="{{ route('InternalAssessment') }}">Examination</a></li>
                     <li><a href="{{ route('AlumniAssociation') }}">Alumni</a></li>
                     <li><a href="{{ route('NaacSsrWithDvv') }}">NAAC</a></li>
-                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="{{route('ContactUs')}}">Contact Us</a></li>
                 </ul>
                 <div class="social d-flex gap-2">
                     <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
@@ -303,16 +303,16 @@
                     <p class="dpg-nav__quick-title">Quick Links</p>
                     <ul class="list-unstyled row row-cols-2 g-2 mb-0">
                         <li class="col"><a href="/">Home</a></li>
-                        <li class="col"><a href="#">Information Corner</a></li>
-                        <li class="col"><a href="#">ERP Login</a></li>
-                        <li class="col"><a href="#">E-Learning</a></li>
-                        <li class="col"><a href="#">Gallery</a></li>
-                        <li class="col"><a href="#">IGNOU Study Center</a></li>
-                        <li class="col"><a href="#">ITEP</a></li>
-                        <li class="col"><a href="#">Examination</a></li>
-                        <li class="col"><a href="#">Placement</a></li>
-                        <li class="col"><a href="#">Feedback</a></li>
-                        <li class="col"><a href="#">Contact Us</a></li>
+                        <li class="col"><a href="{{ route('InformationCorner') }}">Information Corner</a></li>
+                        <li class="col"><a href="{{ route('InfoErpLogin') }}">ERP Login</a></li>
+                        <li class="col"><a href="{{ route('ELearning') }}">E-Learning</a></li>
+                        <li class="col"><a href="{{ route('PhotoGallery') }}">Gallery</a></li>
+                        <li class="col"><a href="{{ route('IgnouStudyCenter') }}">IGNOU Study Center</a></li>
+                        <li class="col"><a href="{{ route('InfoItep') }}">ITEP</a></li>
+                        <li class="col"><a href="{{ route('InternalAssessment') }}">Examination</a></li>
+                        <li class="col"><a href="{{ route('PlacementDetails') }}">Placement</a></li>
+                        <li class="col"><a href="{{ route('FeedbackStudent') }}">Feedback</a></li>
+                        <li class="col"><a href="{{route('ContactUs')}}">Contact Us</a></li>
                     </ul>
                 </div>
             </div>

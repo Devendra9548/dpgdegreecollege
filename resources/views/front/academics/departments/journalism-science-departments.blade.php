@@ -105,7 +105,7 @@
                                             <div class="vac-card__top">
                                                 <span class="jmc-photo">
                                                     <span aria-hidden="true">{{ substr(preg_replace('/^(Dr|Mr|Ms)\.\s*/', '', $f['name']), 0, 1) }}</span>
-                                                    <img src="{{ asset('assets/front/imgs/faculty/journalism/' . $f['photo']) }}"
+                                                    <img src="{{ asset('assets/front/imgs/faculty/' . $f['photo']) }}"
                                                         alt="{{ $f['name'] }}" loading="lazy" onerror="this.remove()">
                                                 </span>
                                                 <span class="vac-card__no">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>

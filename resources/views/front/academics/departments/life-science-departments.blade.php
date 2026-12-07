@@ -69,7 +69,7 @@
             'botany' => [
                 'name' => 'Botany',
                 'icon' => 'fa-seedling',
-                'photo' => 'botany.jpg',
+                'photo' => 'Botany.jpg',
                 'tabs' => [
                     'profile' => 'Department Profile',
                     'faculty' => 'Faculty',
@@ -176,7 +176,7 @@
             ],
         ];
 
-        $pdfPath = 'assets/front/files/Life-Science-Activities/';
+        $pdfPath = 'assets/front/files/Life-Science-Department-Activities/';
 
         $sidebar = [
             ['route' => 'ValueAddedCourses', 'label' => 'Value Added Courses'],
@@ -272,7 +272,7 @@
                                                     <div class="vac-card__top">
                                                         <span class="life-photo">
                                                             <span aria-hidden="true">{{ substr(preg_replace('/^(Dr|Mr|Ms)\.\s*/', '', $f['name']), 0, 1) }}</span>
-                                                            <img src="{{ asset('assets/front/imgs/faculty/' . $key . '/' . $f['photo']) }}"
+                                                            <img src="{{ asset('assets/front/imgs/faculty/' . $f['photo']) }}"
                                                                 alt="{{ $f['name'] }}" loading="lazy" onerror="this.remove()">
                                                         </span>
                                                         <span class="vac-card__no">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
