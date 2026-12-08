@@ -13,21 +13,17 @@
 
 @section('body')
     @php
-        $pdf = 'https://www.dpgdegreecollege.com/wp-content/uploads/2023/06/conduct_rule_ploicy.pdf';
+        $pdf = '/assets/front/files/IQAC-Code-Of-Conduct/conduct_rule_ploicy.pdf';
 
         $sidebar = [
             ['route' => 'IqacAbout', 'label' => 'About'],
             ['route' => 'IqacVisionMission', 'label' => 'Vision and Mission'],
             ['route' => 'IqacMembers', 'label' => 'IQAC Members'],
             ['route' => 'IqacQualityInitiatives', 'label' => 'Quality Initiatives/Activities'],
-            ['route' => 'IqacBestPractices', 'label' => 'Best Practices'],
             ['route' => 'IqacPolicy', 'label' => 'Policy'],
             ['route' => 'IqacCodeOfConduct', 'label' => 'Code of Conduct'],
-            ['route' => 'IqacCircular', 'label' => 'Circular'],
             ['route' => 'IqacMinutesOfMeeting', 'label' => 'Minutes of Meeting'],
-            ['route' => 'IqacActionTakenReport', 'label' => 'Action Taken Report'],
             ['route' => 'IqacAnnualReport', 'label' => 'Annual Report'],
-            ['route' => 'IqacInstitutionalDistinctiveness', 'label' => 'Institutional Distinctiveness'],
         ];
     @endphp
 

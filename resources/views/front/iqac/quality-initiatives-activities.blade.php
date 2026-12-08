@@ -14,8 +14,8 @@
 @section('body')
     @php
         $docs = [
-            ['name' => 'ATR- Strategic Plan Deployment', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/01/ATR-Strategy-deployment-documents.pdf'],
-            ['name' => 'IQAC Quality Initiatives 2023-24', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/01/IQAC-Quality-Initiatives-2023-24-1.pdf'],
+            ['name' => 'ATR- Strategic Plan Deployment', 'url' => '/assets/front/files/Quality-Initiatives-Activities/ATR-Strategy-deployment-documents.pdf'],
+            ['name' => 'IQAC Quality Initiatives 2023-24', 'url' => '/assets/front/files/Quality-Initiatives-Activities/IQAC-Quality-Initiatives-2023-24-1.pdf'],
         ];
 
         $sidebar = [
@@ -23,14 +23,10 @@
             ['route' => 'IqacVisionMission', 'label' => 'Vision and Mission'],
             ['route' => 'IqacMembers', 'label' => 'IQAC Members'],
             ['route' => 'IqacQualityInitiatives', 'label' => 'Quality Initiatives/Activities'],
-            ['route' => 'IqacBestPractices', 'label' => 'Best Practices'],
             ['route' => 'IqacPolicy', 'label' => 'Policy'],
             ['route' => 'IqacCodeOfConduct', 'label' => 'Code of Conduct'],
-            ['route' => 'IqacCircular', 'label' => 'Circular'],
             ['route' => 'IqacMinutesOfMeeting', 'label' => 'Minutes of Meeting'],
-            ['route' => 'IqacActionTakenReport', 'label' => 'Action Taken Report'],
             ['route' => 'IqacAnnualReport', 'label' => 'Annual Report'],
-            ['route' => 'IqacInstitutionalDistinctiveness', 'label' => 'Institutional Distinctiveness'],
         ];
     @endphp
 

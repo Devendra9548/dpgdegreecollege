@@ -14,8 +14,8 @@
 @section('body')
     @php
         $docs = [
-            ['name' => 'Annual Report 2022-23', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/04/DPG-DEGREE-COLLEGE.pdf'],
-            ['name' => 'Annual Report 2023-24', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/01/Annual-Report-23-24.pdf'],
+            ['name' => 'Annual Report 2022-23', 'url' => '/assets/front/files/IQAC-Annual-Report/DPG-DEGREE-COLLEGE.pdf'],
+            ['name' => 'Annual Report 2023-24', 'url' => '/assets/front/files/IQAC-Annual-Report/Annual-Report-23-24.pdf'],
         ];
 
         $sidebar = [
@@ -23,14 +23,10 @@
             ['route' => 'IqacVisionMission', 'label' => 'Vision and Mission'],
             ['route' => 'IqacMembers', 'label' => 'IQAC Members'],
             ['route' => 'IqacQualityInitiatives', 'label' => 'Quality Initiatives/Activities'],
-            ['route' => 'IqacBestPractices', 'label' => 'Best Practices'],
             ['route' => 'IqacPolicy', 'label' => 'Policy'],
             ['route' => 'IqacCodeOfConduct', 'label' => 'Code of Conduct'],
-            ['route' => 'IqacCircular', 'label' => 'Circular'],
             ['route' => 'IqacMinutesOfMeeting', 'label' => 'Minutes of Meeting'],
-            ['route' => 'IqacActionTakenReport', 'label' => 'Action Taken Report'],
             ['route' => 'IqacAnnualReport', 'label' => 'Annual Report'],
-            ['route' => 'IqacInstitutionalDistinctiveness', 'label' => 'Institutional Distinctiveness'],
         ];
     @endphp
 

@@ -85,10 +85,24 @@ class frontendController extends Controller
     function Organogram(){
         return view('front.about.organogram');
     }
-    function blogs(){
-        $blog = Blog::latest()->paginate(9);
-        return view('front.blogs', ['blog'=>$blog]);
-    }
+    function blogs(Request $request)
+{
+    $search = trim($request->input('search', ''));
+
+    $blog = Blog::where('status', 1)
+        ->when($search !== '', function ($query) use ($search) {
+            $query->where(function ($q) use ($search) {
+                $q->where('title', 'like', "%{$search}%")
+                  ->orWhere('shortdesc', 'like', "%{$search}%");
+            });
+        })
+        ->latest()
+        ->paginate(9)
+        ->withQueryString();
+
+    return view('front.blogs', ['blog' => $blog]);
+}
+    
 
     function CoursesOffered(){
         return view('front.admission.courses-offered');

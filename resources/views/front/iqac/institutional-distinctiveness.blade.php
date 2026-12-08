@@ -13,7 +13,7 @@
 
 @section('body')
     @php
-        $pdf = 'https://www.dpgdegreecollege.com/downloads/7-3-1-DISTINCTIVENESS.pdf';
+        $pdf = '/assets/front/files/Institutional-Distinctiveness/7-3-1-DISTINCTIVENESS.pdf';
 
         $sidebar = [
             ['route' => 'IqacAbout', 'label' => 'About'],

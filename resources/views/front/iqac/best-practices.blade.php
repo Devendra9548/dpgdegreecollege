@@ -14,10 +14,10 @@
 @section('body')
     @php
         $docs = [
-            ['name' => 'Best practices (2023-24)', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/01/best-practices-2023-24-pdf.pdf'],
-            ['name' => 'Distintiveness (2023-24)', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/01/Distintiveness-2023-24-pdf.pdf'],
-            ['name' => '7.2.1 Best practices (2022-23)', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/02/best-practices-pdf.pdf'],
-            ['name' => '7.2.1 Best Practices', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2023/06/7.2.1_best_practices.pdf'],
+            ['name' => 'Best practices (2023-24)', 'url' => '/assets/front/files/Best-Practices/best-practices-2023-24-pdf.pdf'],
+            ['name' => 'Distintiveness (2023-24)', 'url' => '/assets/front/files/Best-Practices/Distintiveness-2023-24-pdf.pdf'],
+            ['name' => '7.2.1 Best practices (2022-23)', 'url' => '/assets/front/files/Best-Practices/best-practices-pdf.pdf'],
+            ['name' => '7.2.1 Best Practices', 'url' => '/assets/front/files/Best-Practices/7.2.1_best_practices.pdf'],
         ];
 
         $sidebar = [

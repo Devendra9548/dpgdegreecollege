@@ -14,23 +14,23 @@
 @section('body')
     @php
         $docs = [
-            ['name' => 'IQAC 1st meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-1.pdf'],
-            ['name' => 'IQAC 2nd meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-2.pdf'],
-            ['name' => 'IQAC 3rd meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-3.pdf'],
-            ['name' => 'IQAC 4th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-4.pdf'],
-            ['name' => 'IQAC 5th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-5.pdf'],
-            ['name' => 'IQAC 6th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-6.pdf'],
-            ['name' => 'IQAC 7th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-7.pdf'],
-            ['name' => 'IQAC 8th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-8.pdf'],
-            ['name' => 'IQAC 9th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-9.pdf'],
-            ['name' => 'IQAC 10th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-mom-10.pdf'],
-            ['name' => 'IQAC 11th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/02/IQAC-MOM-11th-meeting.pdf'],
-            ['name' => 'IQAC 12th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/02/IQAC-MOM-12-th-Meeting.pdf'],
-            ['name' => 'IQAC 13th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/02/IQAC-MOM-13-th-Meeting.pdf'],
-            ['name' => 'IQAC 14th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/02/14-mom.pdf'],
-            ['name' => 'IQAC 15th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/02/15-mom-1.pdf'],
-            ['name' => 'IQAC 16th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/02/16-mom-1.pdf'],
-            ['name' => 'IQAC 17th meeting minutes', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/02/17-mom.pdf'],
+            ['name' => 'IQAC 1st meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-1.pdf'],
+            ['name' => 'IQAC 2nd meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-2.pdf'],
+            ['name' => 'IQAC 3rd meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-3.pdf'],
+            ['name' => 'IQAC 4th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-4.pdf'],
+            ['name' => 'IQAC 5th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-5.pdf'],
+            ['name' => 'IQAC 6th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-6.pdf'],
+            ['name' => 'IQAC 7th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-7.pdf'],
+            ['name' => 'IQAC 8th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-8.pdf'],
+            ['name' => 'IQAC 9th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-9.pdf'],
+            ['name' => 'IQAC 10th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/iqac-mom-10.pdf'],
+            ['name' => 'IQAC 11th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/IQAC-MOM-11th-meeting.pdf'],
+            ['name' => 'IQAC 12th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/IQAC-MOM-12-th-Meeting.pdf'],
+            ['name' => 'IQAC 13th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/IQAC-MOM-13-th-Meeting.pdf'],
+            ['name' => 'IQAC 14th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/14-mom.pdf'],
+            ['name' => 'IQAC 15th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/15-mom-1.pdf'],
+            ['name' => 'IQAC 16th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/16-mom-1.pdf'],
+            ['name' => 'IQAC 17th meeting minutes', 'url' => '/assets/front/files/IQAC-Minutes-of-Meeting/17-mom.pdf'],
         ];
 
         $sidebar = [
@@ -38,14 +38,10 @@
             ['route' => 'IqacVisionMission', 'label' => 'Vision and Mission'],
             ['route' => 'IqacMembers', 'label' => 'IQAC Members'],
             ['route' => 'IqacQualityInitiatives', 'label' => 'Quality Initiatives/Activities'],
-            ['route' => 'IqacBestPractices', 'label' => 'Best Practices'],
             ['route' => 'IqacPolicy', 'label' => 'Policy'],
             ['route' => 'IqacCodeOfConduct', 'label' => 'Code of Conduct'],
-            ['route' => 'IqacCircular', 'label' => 'Circular'],
             ['route' => 'IqacMinutesOfMeeting', 'label' => 'Minutes of Meeting'],
-            ['route' => 'IqacActionTakenReport', 'label' => 'Action Taken Report'],
             ['route' => 'IqacAnnualReport', 'label' => 'Annual Report'],
-            ['route' => 'IqacInstitutionalDistinctiveness', 'label' => 'Institutional Distinctiveness'],
         ];
     @endphp
 

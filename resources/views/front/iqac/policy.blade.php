@@ -14,7 +14,7 @@
 @section('body')
     @php
         $docs = [
-            ['name' => 'IQAC Internal Quality Assurance Cell', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac_internal_quality_assurance_cell.pdf'],
+            ['name' => 'IQAC Internal Quality Assurance Cell', 'url' => '/assets/front/files/IQAC-Policy/iqac_internal_quality_assurance_cell.pdf'],
         ];
 
         $sidebar = [
@@ -22,14 +22,10 @@
             ['route' => 'IqacVisionMission', 'label' => 'Vision and Mission'],
             ['route' => 'IqacMembers', 'label' => 'IQAC Members'],
             ['route' => 'IqacQualityInitiatives', 'label' => 'Quality Initiatives/Activities'],
-            ['route' => 'IqacBestPractices', 'label' => 'Best Practices'],
             ['route' => 'IqacPolicy', 'label' => 'Policy'],
             ['route' => 'IqacCodeOfConduct', 'label' => 'Code of Conduct'],
-            ['route' => 'IqacCircular', 'label' => 'Circular'],
             ['route' => 'IqacMinutesOfMeeting', 'label' => 'Minutes of Meeting'],
-            ['route' => 'IqacActionTakenReport', 'label' => 'Action Taken Report'],
             ['route' => 'IqacAnnualReport', 'label' => 'Annual Report'],
-            ['route' => 'IqacInstitutionalDistinctiveness', 'label' => 'Institutional Distinctiveness'],
         ];
     @endphp
 

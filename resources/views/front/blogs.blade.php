@@ -1,196 +1,191 @@
 @extends('templates.front.main')
 @section('metainfo')
-
+    <title>Blogs | DPG Degree College</title>
+    <meta name="description"
+        content="Read the latest blogs, articles and updates from DPG Degree College, Gurugram.">
 @endsection
+@section('customcss')
+    <link rel="stylesheet" href="/assets/front/css/vision-mission.css">
+    <link rel="stylesheet" href="/assets/front/css/blog-listing.css">
+@endsection
+
 @section('body')
-<!DOCTYPE html>
-<html lang="en">
+    @php
+        $search = trim(request('search', ''));
+    @endphp
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog Listing</title>
+    <main class="banner-page vm-page blog-page">
+        <x-mainbanner
+            pagename="Blogs"
+            pagedesc="Latest articles, updates and insights from DPG Degree College, Gurugram."
+            pointOneText="Approved by"
+            pointOneHighlightText="UGC"
+            pointTwoText="Affiliated to"
+            pointTwoHighlightText="MDU (Rohtak)"
+            pointThreeText="Accredited with"
+            pointThreeHighlightText="Grade 'A' by NAAC"
+            imgurl="/assets/front/imgs/about-us/about-us.jpg"
+            imgpoints="15000+"
+            imgheading="Alumni building careers across India"
+        />
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <section class="co-section py-5">
+            <div class="container">
 
-    <style>
-    .blog-desc {
-        display: -webkit-box;
-        -webkit-line-clamp: 3;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-        text-overflow: ellipsis;
-    }
-    .blog-title{
-        display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-        text-overflow: ellipsis;
-    }
-    .active, .active span{
-        color: #000 !important;
-    }
+                {{-- Search (bina page refresh) --}}
+                <div class="bl-search">
+                    <form id="blogSearchForm" action="{{ url()->current() }}" method="GET" role="search">
+                        <i class="fa-solid fa-magnifying-glass bl-search__ico" aria-hidden="true"></i>
+                        <input id="blogSearchInput" type="search" name="search" value="{{ $search }}"
+                            placeholder="Search blogs by title or keyword..." aria-label="Search blogs"
+                            autocomplete="off">
+                        <a id="blogSearchClear" href="{{ url()->current() }}" class="bl-search__clear"
+                            aria-label="Clear search" @if ($search === '') hidden @endif>
+                            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                        </a>
+                        <button type="submit">Search</button>
+                    </form>
 
-    body {
-        background: #f5f7fb;
-    }
+                    <p id="blogSearchResult" class="bl-search__result" @if ($search === '') hidden @endif>
+                        Showing results for <strong id="blogSearchTerm">{{ $search }}</strong>
+                    </p>
+                </div>
 
-    .section-title {
-        font-size: 38px;
-        font-weight: 700;
-    }
+                {{-- Cards + Pagination (search pe yahi hissa badalta hai) --}}
+                <div id="blogList" class="bl-list">
 
-    .section-subtitle {
-        color: #777;
-        max-width: 700px;
-        margin: auto;
-    }
+                    {{-- Blog cards: 3 per row on desktop --}}
+                    <div class="row g-4">
+                        @forelse ($blog as $item)
+                            @if ($item->status == 1)
+                                <div class="col-12 col-md-6 col-lg-4">
+                                    <article class="bl-card">
+                                        <a href="/blog/{{ $item->slug }}" class="bl-card__img" tabindex="-1"
+                                            aria-hidden="true">
+                                            <img src="/blogs/{{ $item->file }}" alt="{{ $item->title }}" loading="lazy">
+                                            <span class="bl-card__date">
+                                                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                                                {{ \Carbon\Carbon::parse($item->created_at)->format('d M Y') }}
+                                            </span>
+                                        </a>
 
-    .blog-card {
-        border: none;
-        border-radius: 18px;
-        overflow: hidden;
-        transition: .35s;
-        background: #fff;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
-    }
+                                        <div class="bl-card__body">
+                                            <h2 class="bl-card__title">
+                                                <a href="/blog/{{ $item->slug }}">{{ $item->title }}</a>
+                                            </h2>
 
-    .blog-card:hover {
-        transform: translateY(-8px);
-        box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
-    }
+                                            <p class="bl-card__desc">{{ substr($item->shortdesc, 0, 550) }}</p>
 
-    .blog-img {
-        height: 250px;
-        object-fit: cover;
-        width: 100%;
-    }
-
-    .category {
-        display: inline-block;
-        background: #0d6efd;
-        color: #fff;
-        font-size: 13px;
-        padding: 5px 12px;
-        border-radius: 30px;
-    }
-
-    .blog-date {
-        color: #888;
-        font-size: 14px;
-    }
-
-    .blog-title {
-        font-size: 23px;
-        font-weight: 700;
-        margin-top: 15px;
-        margin-bottom: 12px;
-    }
-
-    .blog-desc {
-        color: #666;
-        line-height: 1.8;
-        margin-bottom: 20px;
-    }
-
-    .read-btn {
-        border-radius: 12px;
-        padding: 6px 15px;
-        background: #24748c;
-        color: #fff;
-        display: inline-block;
-        margin-top: 10px;
-        opacity: 0.8;
-    }
-    .read-btn:hover {
-        background: #24748c;
-        color: #fff;
-        opacity: 1;
-    }
-
-    
-    @media(max-width:767px) {
-
-        .section-title {
-            font-size: 30px;
-        }
-
-        .blog-img {
-            height: 210px;
-        }
-
-    }
-    </style>
-
-</head>
-
-<body>
-
-    <section class="py-5">
-
-        <div class="container-fluid">
-
-            <div class="text-center mb-5">
-
-                <h1 class="section-title">Latest Blogs</h1>
-
-                <p class="section-subtitle">
-                    Discover useful articles, web development tips, technology updates and much more.
-                </p>
-
-            </div>
-
-            <div class="row g-4">
-
-                <!-- Blog -->
-                @foreach($blog as $item)
-                @if($item->status == 1)
-                <div class="col-12 col-md-4">
-                    <div class="blog-card h-100">
-                        <img src="/blogs/{{ $item->file }}" class="blog-img" width="100%" alt="{{ $item->title }}">
-
-                        <div class="p-4">
-                        <div class="blog-date">{{ \Carbon\Carbon::parse($item->created_at)->format('d F Y') }}</div>
-                            <h2 class="blog-title">{{ $item->title }}</h2>
-                            <p class="blog-desc">
-                                {{ substr($item->shortdesc, 0, 550) }}
-                            </p>
-                            <a href="/blog/{{ $item->slug }}" class="btn globalbtn read-btn">Read More →</a>
-                        </div>
+                                            <a href="/blog/{{ $item->slug }}" class="bl-card__more">
+                                                Read More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                            </a>
+                                        </div>
+                                    </article>
+                                </div>
+                            @endif
+                        @empty
+                            <div class="col-12">
+                                <div class="bl-empty">
+                                    <i class="fa-regular fa-newspaper" aria-hidden="true"></i>
+                                    <h3>No blogs found</h3>
+                                    <p>Try a different keyword or clear the search to view all blogs.</p>
+                                </div>
+                            </div>
+                        @endforelse
                     </div>
+
+                    {{-- Pagination --}}
+                    @if ($blog->hasPages())
+                        <div class="bl-pagination">
+                            {{ $blog->links() }}
+                        </div>
+                    @endif
+
                 </div>
-                @endif
-                @endforeach
 
             </div>
+        </section>
+    </main>
 
-            <!-- Pagination -->
+    <script>
+        (function () {
+            var form   = document.getElementById('blogSearchForm');
+            var input  = document.getElementById('blogSearchInput');
+            var clear  = document.getElementById('blogSearchClear');
+            var list   = document.getElementById('blogList');
+            var result = document.getElementById('blogSearchResult');
+            var term   = document.getElementById('blogSearchTerm');
+            var base   = new URL(form.action, window.location.origin).pathname;
+            var timer, controller;
 
-            <div class="mt-5">
-                <div class="mt-4">
-                    {{ $blog->links() }}
-                </div>
-            </div>
+            function setUI(q) {
+                clear.hidden = result.hidden = (q === '');
+                term.textContent = q;
+            }
 
-        </div>
+            // Page ko background me fetch karke sirf #blogList nikalta hai
+            function load(url, push) {
+                if (controller) controller.abort();
+                controller = new AbortController();
+                list.classList.add('is-loading');
 
-    </section>
+                fetch(url, { signal: controller.signal })
+                    .then(function (r) { return r.text(); })
+                    .then(function (html) {
+                        var doc   = new DOMParser().parseFromString(html, 'text/html');
+                        var fresh = doc.getElementById('blogList');
+                        if (fresh) list.innerHTML = fresh.innerHTML;
+                        list.classList.remove('is-loading');
+                        if (push) history.pushState({}, '', url);
+                    })
+                    .catch(function (e) {
+                        if (e.name !== 'AbortError') list.classList.remove('is-loading');
+                    });
+            }
 
-</body>
+            function doSearch() {
+                var q = input.value.trim();
+                setUI(q);
+                load(q ? base + '?search=' + encodeURIComponent(q) : base, true);
+            }
 
-</html>
+            // type karte hi search (350ms ruk kar)
+            input.addEventListener('input', function () {
+                clearTimeout(timer);
+                timer = setTimeout(doSearch, 350);
+            });
 
+            // Enter / Search button
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                clearTimeout(timer);
+                doSearch();
+            });
 
-<section class="hero-section py-5">
-    <div class="container-fluid">
-        <div class="row">
+            // Clear (X) button
+            clear.addEventListener('click', function (e) {
+                e.preventDefault();
+                input.value = '';
+                doSearch();
+                input.focus();
+            });
 
-        </div>
-    </div>
-</section>
+            // Pagination bhi bina refresh
+            list.addEventListener('click', function (e) {
+                var a = e.target.closest('.pagination a');
+                if (!a) return;
+                e.preventDefault();
+                load(a.href, true);
+                form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            });
 
+            // Browser back / forward
+            window.addEventListener('popstate', function () {
+                var q = new URLSearchParams(window.location.search).get('search') || '';
+                input.value = q;
+                setUI(q);
+                load(window.location.href, false);
+            });
+        })();
+    </script>
 @endsection
-
-
-

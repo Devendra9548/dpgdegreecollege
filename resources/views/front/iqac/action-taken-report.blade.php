@@ -14,20 +14,20 @@
 @section('body')
     @php
         $docs = [
-            ['name' => 'IQAC Action taken report 1', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_1.pdf'],
-            ['name' => 'IQAC Action taken report 2', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_2.pdf'],
-            ['name' => 'IQAC Action taken report 3', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_3.pdf'],
-            ['name' => 'IQAC Action taken report 4', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_4.pdf'],
-            ['name' => 'IQAC Action taken report 5', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_5.pdf'],
-            ['name' => 'IQAC Action taken report 6', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_6.pdf'],
-            ['name' => 'IQAC Action taken report 7', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_7.pdf'],
-            ['name' => 'IQAC Action taken report 8', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_8.pdf'],
-            ['name' => 'IQAC Action taken report 9', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_9.pdf'],
-            ['name' => 'IQAC Action taken report 10', 'url' => 'https://www.dpgdegreecollege.com/downloads/IQAC_ATR_10.pdf'],
-            ['name' => 'IQAC Action taken report 11', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/02/IQAC-ATR-11th.pdf'],
-            ['name' => 'IQAC Action taken report 12', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/02/IQAC-ATR-12th.pdf'],
-            ['name' => 'IQAC Action taken report 13', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/02/IQAC-ATR-13th.pdf'],
-            ['name' => 'IQAC Action taken report 14', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/02/IQAC-ATR-14th.pdf'],
+            ['name' => 'IQAC Action taken report 1', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_1.pdf'],
+            ['name' => 'IQAC Action taken report 2', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_2.pdf'],
+            ['name' => 'IQAC Action taken report 3', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_3.pdf'],
+            ['name' => 'IQAC Action taken report 4', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_4.pdf'],
+            ['name' => 'IQAC Action taken report 5', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_5.pdf'],
+            ['name' => 'IQAC Action taken report 6', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_6.pdf'],
+            ['name' => 'IQAC Action taken report 7', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_7.pdf'],
+            ['name' => 'IQAC Action taken report 8', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_8.pdf'],
+            ['name' => 'IQAC Action taken report 9', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_9.pdf'],
+            ['name' => 'IQAC Action taken report 10', 'url' => '/assets/front/files/Action-Taken-Report/IQAC_ATR_10.pdf'],
+            ['name' => 'IQAC Action taken report 11', 'url' => '/assets/front/files/Action-Taken-Report/IQAC-ATR-11th.pdf'],
+            ['name' => 'IQAC Action taken report 12', 'url' => '/assets/front/files/Action-Taken-Report/IQAC-ATR-12th.pdf'],
+            ['name' => 'IQAC Action taken report 13', 'url' => '/assets/front/files/Action-Taken-Report/IQAC-ATR-13th.pdf'],
+            ['name' => 'IQAC Action taken report 14', 'url' => '/assets/front/files/Action-Taken-Report/IQAC-ATR-14th.pdf'],
         ];
 
         $sidebar = [

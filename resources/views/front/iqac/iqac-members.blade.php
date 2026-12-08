@@ -14,10 +14,10 @@
 @section('body')
     @php
         $docs = [
-            ['name' => 'IQAC Quality Initiatives 2023-24', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/01/IQAC-Quality-Initiatives-2023-24.pdf'],
-            ['name' => 'IQAC Members 2023-24', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/01/IQAC-Members-2023-24.pdf'],
-            ['name' => 'IQAC Member 2022-2023', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-2022-23.pdf'],
-            ['name' => 'IQAC Member 2021-2022', 'url' => 'https://www.dpgdegreecollege.com/downloads/iqac-2021-22.pdf'],
+            ['name' => 'IQAC Quality Initiatives 2023-24', 'url' => '/assets/front/files/IQAC-Members/IQAC-Quality-Initiatives-2023-24.pdf'],
+            ['name' => 'IQAC Members 2023-24', 'url' => '/assets/front/files/IQAC-Members/IQAC-Members-2023-24.pdf'],
+            ['name' => 'IQAC Member 2022-2023', 'url' => '/assets/front/files/IQAC-Members/iqac-2022-23.pdf'],
+            ['name' => 'IQAC Member 2021-2022', 'url' => '/assets/front/files/IQAC-Members/iqac-2021-22.pdf'],
         ];
 
         $sidebar = [

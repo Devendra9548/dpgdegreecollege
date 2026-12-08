@@ -310,11 +310,11 @@ $banners=[
     ];
 
     $career = [ // icon, prefix, number, suffix, label   (SAMPLE numbers)
-        ['i-award', '₹', 12,  ' LPA', 'Highest Package'],
-        ['i-file',  '₹', 4,   ' LPA', 'Average Package'],
-        ['i-users', '',  500, '+',    'Students Placed'],
-        ['i-globe', '',  100, '+',    'Recruiting Partners'],
-        ['i-check', '',  85,  '%',    'Placement Rate'],
+        ['fa-trophy',            '₹', 12,  ' LPA', 'Highest Package'],
+        ['fa-indian-rupee-sign', '₹', 4,   ' LPA', 'Average Package'],
+        ['fa-user-graduate',     '',  500, '+',    'Students Placed'],
+        ['fa-handshake',         '',  100, '+',    'Recruiting Partners'],
+        ['fa-circle-check',      '',  85,  '%',    'Placement Rate'],
     ];
 
     $recruiters = [ // naam, logo file (/assets/front/imgs/recruiters/<file>)
@@ -350,10 +350,10 @@ $banners=[
     ];
 
     $research = [ // icon, number, suffix, label  (SAMPLE)
-        ['i-file',  100,   '+', 'Research & Publications'],
-        ['i-users', 20,    '+', 'Ph.D Scholars'],
-        ['i-book',  10000, '+', 'Books in Library'],
-        ['i-award', 50,    '+', 'Seminars & Conferences'],
+        ['fa-file-lines',    100,   '+', 'Research & Publications'],
+        ['fa-user-graduate', 20,    '+', 'Ph.D Scholars'],
+        ['fa-book',          10000, '+', 'Books in Library'],
+        ['fa-award',         50,    '+', 'Seminars & Conferences'],
     ];
 
     $star = [
@@ -405,7 +405,7 @@ $banners=[
                 <span class="dpg-head__eyebrow dpg-head__eyebrow--left">Welcome</span>
                 <h2 class="dpg-about__title">About DPG Degree College</h2>
                 <p class="dpg-about__text">DPG Degree College is a leading institution for higher education imparting a comprehensive professional learning established in the year 2015. The institute offers robust learning atmosphere to its pupils to acquire and showcase finesse to achieve their professional goals and hence is considered to be one of the premier private degree colleges in Gurgaon.</p>
-                <a href="#" class="btn-dpg d-inline-flex align-items-center gap-2 mt-4">Read More <svg class="dpg-i"><use href="#i-arrow"/></svg></a>
+                <a href="#" class="btn-dpg d-inline-flex align-items-center gap-2 mt-4">Read More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
             </div>
         </div>
     </div>
@@ -452,7 +452,7 @@ $deparmentswithname=[
             <p class="dpg-head__sub">With {{ count($deparmentswithname) }} dynamic schools and departments, DPG empowers students with endless opportunities.</p>
         </div>
         <div class="dpg-flow__wrap">
-            <button type="button" class="dpg-flow__arrow dpg-flow__arrow--prev" data-flow="prev" aria-label="Previous"><svg class="dpg-i"><use href="#i-left"/></svg></button>
+            <button type="button" class="dpg-flow__arrow dpg-flow__arrow--prev" data-flow="prev" aria-label="Previous"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
             <div class="dpg-flow__stage">
                 @foreach($deparmentswithname as $deparmentswithname)
                 <div class="dpg-flow__item">
@@ -461,7 +461,7 @@ $deparmentswithname=[
                 </div>
                 @endforeach
             </div>
-            <button type="button" class="dpg-flow__arrow dpg-flow__arrow--next" data-flow="next" aria-label="Next"><svg class="dpg-i"><use href="#i-right"/></svg></button>
+            <button type="button" class="dpg-flow__arrow dpg-flow__arrow--next" data-flow="next" aria-label="Next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
         </div>
         <div class="text-center mt-4"><a href="#" class="btn-dpg">View all Courses</a></div>
     </div>
@@ -551,7 +551,7 @@ $recruiters=[
         <div class="dpg-career">
             @foreach($career as $c)
             <div class="dpg-career__card">
-                <span class="dpg-career__icon"><svg class="dpg-i"><use href="#{{ $c[0] }}"/></svg></span>
+                <span class="dpg-career__icon"><i class="fa-solid {{ $c[0] }}" aria-hidden="true"></i></span>
                 <div class="dpg-career__num">{{ $c[1] }}<span class="dpg-count" data-count="{{ $c[2] }}">{{ $c[2] }}</span>{{ $c[3] }}</div>
                 <p class="dpg-career__label">{{ $c[4] }}</p>
             </div>
@@ -561,7 +561,7 @@ $recruiters=[
         <div class="dpg-place__top">
             <a href="#" class="dpg-place__tile" style="--bg: url('{{ $b(16) }}')">
                 <h3>Centre for Career Advancement</h3>
-                <span class="dpg-place__know"><i><svg class="dpg-i"><use href="#i-arrow"/></svg></i> Know more</span>
+                <span class="dpg-place__know"><i><span class="fa-solid fa-arrow-right" aria-hidden="true"></span></i> Know more</span>
             </a>
             <div class="dpg-fade dpg-place__photos" data-auto="3500">
                 <div class="dpg-fade__slides">
@@ -648,8 +648,8 @@ $reviews=[
                 @endforeach
             </div>
             <div class="dpg-slider__nav">
-                <button type="button" class="dpg-slider__btn" data-dir="prev" aria-label="Previous"><svg class="dpg-i"><use href="#i-left"/></svg></button>
-                <button type="button" class="dpg-slider__btn" data-dir="next" aria-label="Next"><svg class="dpg-i"><use href="#i-right"/></svg></button>
+                <button type="button" class="dpg-slider__btn" data-dir="prev" aria-label="Previous"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+                <button type="button" class="dpg-slider__btn" data-dir="next" aria-label="Next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
             </div>
         </div>
         @endforeach
@@ -699,8 +699,8 @@ $newsltters=[
                         @endforeach
                     </div>
                     <div class="dpg-fade__nav">
-                        <button type="button" class="dpg-round" data-dir="prev" aria-label="Previous"><svg class="dpg-i"><use href="#i-left"/></svg></button>
-                        <button type="button" class="dpg-round" data-dir="next" aria-label="Next"><svg class="dpg-i"><use href="#i-right"/></svg></button>
+                        <button type="button" class="dpg-round" data-dir="prev" aria-label="Previous"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+                        <button type="button" class="dpg-round" data-dir="next" aria-label="Next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
                     </div>
                 </div>
             </div>
@@ -727,7 +727,7 @@ $newsltters=[
             <a href="#" class="dpg-buzz__a" style="--bg: url('{{ $b(18) }}')"></a>
             <div class="dpg-buzz__card">
                 <h2>Campus Buzz</h2>
-                <a href="#" class="dpg-place__know"><i><svg class="dpg-i"><use href="#i-arrow"/></svg></i> Life in Pictures</a>
+                <a href="#" class="dpg-place__know"><i><span class="fa-solid fa-arrow-right" aria-hidden="true"></span></i> Life in Pictures</a>
             </div>
             <a href="#" class="dpg-buzz__c" style="--bg: url('{{ $b(20) }}')"></a>
             <a href="#" class="dpg-buzz__d" style="--bg: url('{{ $b(22) }}')"></a>
@@ -755,7 +755,7 @@ $newsltters=[
                 <img src="{{ $b(12) }}" alt="360 degree campus tour of DPG Degree College" loading="lazy">
                 <div class="dpg-vid__shade"></div>
                 <span class="dpg-vid__badge">360° VIEW</span>
-                <button type="button" class="dpg-vid__play" aria-label="Play 360 degree campus tour"><svg class="dpg-i"><use href="#i-play"/></svg></button>
+                <button type="button" class="dpg-vid__play" aria-label="Play 360 degree campus tour"><i class="fa-solid fa-play" aria-hidden="true"></i></button>
             </div>
         </div>
     </div>
@@ -857,7 +857,7 @@ $ourteam=[
                 <div class="dpg-vid" data-video="{{ $v[3] }}">
                     <img src="{{ $v[2] }}" alt="{{ $v[0] }}" loading="lazy">
                     <div class="dpg-vid__shade"></div>
-                    <button type="button" class="dpg-vid__play dpg-vid__play--sm" aria-label="Play video"><svg class="dpg-i"><use href="#i-play"/></svg></button>
+                    <button type="button" class="dpg-vid__play dpg-vid__play--sm" aria-label="Play video"><i class="fa-solid fa-play" aria-hidden="true"></i></button>
                 </div>
                 <h4>{{ $v[0] }}</h4><p>{{ $v[1] }}</p>
             </div>
@@ -883,8 +883,8 @@ $ourteam=[
                 @endforeach
             </div>
             <div class="dpg-slider__nav">
-                <button type="button" class="dpg-slider__btn" data-dir="prev" aria-label="Previous"><svg class="dpg-i"><use href="#i-left"/></svg></button>
-                <button type="button" class="dpg-slider__btn" data-dir="next" aria-label="Next"><svg class="dpg-i"><use href="#i-right"/></svg></button>
+                <button type="button" class="dpg-slider__btn" data-dir="prev" aria-label="Previous"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+                <button type="button" class="dpg-slider__btn" data-dir="next" aria-label="Next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
             </div>
         </div>
     </div>
