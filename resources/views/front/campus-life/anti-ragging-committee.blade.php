@@ -51,7 +51,7 @@
             'Fine from ₹25,000 to ₹1,00,000',
         ];
 
-        $membersPdf = 'assets/front/files/CampusLife/Anti-Ragging-Committee-Members.pdf';
+        $membersPdf = '/assets/front/files/Campus-Life/Anti-Ragging-Committee-Members/Anti-Ragging-Committee.pdf';
 
         $sidebar = [
             ['route' => 'CampusAchievements', 'label' => 'Achievements'],

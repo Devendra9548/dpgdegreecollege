@@ -18,16 +18,16 @@
         ];
 
         $docs = [
-            ['name' => 'Debate Competition on World Creativity and Innovation Day', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/Debate-competition-on-_World-creativity-and-Innovation-day_.pdf'],
-            ['name' => 'Expert talk on Raising capital and Managing Finance for Startups', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/Expert-talk-on-_Raising-capital-and-Managing-Finance-for-Startups_.pdf'],
-            ['name' => 'Exposure Visit NSIC Incubation Unit, Okhla, New Delhi', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/Exposure-Visit-NSIC-Incubation-Unit-Okhla-New-Delhi.pdf'],
-            ['name' => 'Industrial Visit Organized for students by Department of Computer Science', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/Industrial-Visit-Organized-for-students-by-Department-of-Computer-Science.pdf'],
-            ['name' => 'Industrial Visit Organized for students by Department of Management', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/Industrial-Visit-Organized-for-students-by-Department-of-Management.pdf'],
-            ['name' => 'MIC Driven Activities', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/MIC-DRIVEN-ACTIVITIES.pdf'],
-            ['name' => 'National Technology Day celebration. Students showcasing their technical Ideas & projects', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/National-Technology-Day-celebration.-Students-showcasing-their-technical-ideas-projects.pdf'],
-            ['name' => 'Session on How to Plan for Start-up and Legal and Ethical Steps', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/Session-on-_How-to-Plan-for-Start-up-and-Legal-and-Ethical-Steps_.pdf'],
-            ['name' => 'Session on Business Model Canvas', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/Session-on-Business-Model-Canvas.pdf'],
-            ['name' => 'Technical Fest TECHFEST 2025 Sustechnovation', 'url' => 'https://www.dpgdegreecollege.com/wp-content/uploads/2025/06/Technical-Fest-_TECHFEST-2025-SUSTECHNOVATION.pdf'],
+            ['name' => 'Debate Competition on World Creativity and Innovation Day', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/Debate-competition-on-_World-creativity-and-Innovation-day_.pdf'],
+            ['name' => 'Expert talk on Raising capital and Managing Finance for Startups', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/Expert-talk-on-_Raising-capital-and-Managing-Finance-for-Startups_.pdf'],
+            ['name' => 'Exposure Visit NSIC Incubation Unit, Okhla, New Delhi', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/Exposure-Visit-NSIC-Incubation-Unit-Okhla-New-Delhi.pdf'],
+            ['name' => 'Industrial Visit Organized for students by Department of Computer Science', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/Industrial-Visit-Organized-for-students-by-Department-of-Computer-Science.pdf'],
+            ['name' => 'Industrial Visit Organized for students by Department of Management', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/Industrial-Visit-Organized-for-students-by-Department-of-Management.pdf'],
+            ['name' => 'MIC Driven Activities', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/MIC-DRIVEN-ACTIVITIES.pdf'],
+            ['name' => 'National Technology Day celebration. Students showcasing their technical Ideas & projects', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/National-Technology-Day-celebration.-Students-showcasing-their-technical-ideas-projects.pdf'],
+            ['name' => 'Session on How to Plan for Start-up and Legal and Ethical Steps', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/Session-on-_How-to-Plan-for-Start-up-and-Legal-and-Ethical-Steps_.pdf'],
+            ['name' => 'Session on Business Model Canvas', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/Session-on-Business-Model-Canvas.pdf'],
+            ['name' => 'Technical Fest TECHFEST 2025 Sustechnovation', 'url' => '/assets/front/files/Campus-Life/Institution-Innovation-Council/Technical-Fest-_TECHFEST-2025-SUSTECHNOVATION.pdf'],
         ];
 
         $sidebar = [

@@ -17,7 +17,7 @@
             'The Cafeteria not only provides a vibrant atmosphere and unleaded fuel for the day but also puts forth a new method of knowledge sharing called the “Cafeteria approach”. It is an innovative and informal method of learning where one can debate, discuss and deliberate over a cup of coffee and thereby actively nurture one’s interpersonal skills.',
         ];
 
-        $image = 'https://www.dpgdegreecollege.com/wp-content/uploads/2024/07/canteen.jpg';
+        $image = '/assets/front/imgs/campus-life/canteen.jpg';
 
         $sidebar = [
             ['route' => 'CampusAchievements', 'label' => 'Achievements'],

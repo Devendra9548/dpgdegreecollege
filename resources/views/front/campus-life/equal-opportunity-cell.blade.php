@@ -13,7 +13,7 @@
 
 @section('body')
     @php
-        $pdf = 'assets/front/files/CampusLife/Equal-Opportunity-Cell.pdf';
+        $pdf = '/assets/front/files/Campus-Life/Equal-Opportunity-Cell/Equal-Opportunity-cell.pdf';
 
         $sidebar = [
             ['route' => 'CampusAchievements', 'label' => 'Achievements'],

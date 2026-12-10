@@ -18,8 +18,7 @@
         ];
 
         $images = [
-            '/assets/front/imgs/campus-life/hostel-1.jpg',
-            '/assets/front/imgs/campus-life/hostel-2.jpg',
+            '/assets/front/imgs/campus-life/Hostels/hostel-1.jpg',
         ];
 
         $sidebar = [
@@ -72,10 +71,10 @@
                                 @endforeach
                             </div>
 
-                            <div class="cmp-gallery cmp-gallery--2">
+                            <div class="">
                                 @foreach ($images as $image)
                                     <figure>
-                                        <img src="{{ $image }}" alt="Hostel at DPG Degree College - photo {{ $loop->iteration }}" loading="lazy">
+                                        <img width="100%" style="border: 1px solid #0004; border-radius: 10px; box-shadow: 0px 0px 3px 3px #0001;" src="{{ $image }}" alt="Hostel at DPG Degree College - photo {{ $loop->iteration }}" loading="lazy">
                                     </figure>
                                 @endforeach
                             </div>

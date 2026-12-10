@@ -18,8 +18,8 @@
         ];
 
         $images = [
-            'https://www.dpgdegreecollege.com/wp-content/uploads/2025/05/medical1.jpg',
-            'https://www.dpgdegreecollege.com/wp-content/uploads/2025/05/medical2.jpg',
+            '/assets/front/imgs/campus-life/Medical-Facility/medical1.jpg',
+            '/assets/front/imgs/campus-life/Medical-Facility/medical2.jpg',
         ];
 
         $sidebar = [

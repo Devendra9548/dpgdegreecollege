@@ -27,8 +27,8 @@
         $closing = 'We strive to ensure that all members of our community experience a welcoming and accessible campus.';
 
         $images = [
-            'https://www.dpgdegreecollege.com/wp-content/uploads/2025/05/Abled-Persons.jpg',
-            'https://www.dpgdegreecollege.com/wp-content/uploads/2025/05/Abled-Persons1.jpg',
+            '/assets/front/imgs/campus-life/Abled-Persons.jpg',
+            '/assets/front/imgs/campus-life/Abled-Persons1.jpg',
         ];
 
         $sidebar = [

@@ -18,10 +18,10 @@
         ];
 
         $images = [
-            'https://www.dpgdegreecollege.com/wp-content/uploads/2024/07/sports04.jpg',
-            'https://www.dpgdegreecollege.com/wp-content/uploads/2024/07/sports03.jpg',
-            'https://www.dpgdegreecollege.com/wp-content/uploads/2024/07/sports02.jpg',
-            'https://www.dpgdegreecollege.com/wp-content/uploads/2024/07/sports01.jpg',
+            '/assets/front/imgs/campus-life/Sports/sports04.jpg',
+            '/assets/front/imgs/campus-life/Sports/sports03.jpg',
+            '/assets/front/imgs/campus-life/Sports/sports02.jpg',
+            '/assets/front/imgs/campus-life/Sports/sports01.jpg',
         ];
 
         $sidebar = [

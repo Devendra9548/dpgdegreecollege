@@ -275,26 +275,19 @@
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">IQAC</a>
-                        <ul class="dropdown-menu">
+                            <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="{{ route('IqacAbout') }}">About</a></li>
                             <li><a class="dropdown-item" href="{{ route('IqacVisionMission') }}">Vision and Mission</a>
                             </li>
                             <li><a class="dropdown-item" href="{{ route('IqacMembers') }}">IQAC Members</a></li>
                             <li><a class="dropdown-item" href="{{ route('IqacQualityInitiatives') }}">Quality
                                     Initiatives/Activities</a></li>
-                            <li><a class="dropdown-item" href="{{ route('IqacBestPractices') }}">Best Practices</a></li>
                             <li><a class="dropdown-item" href="{{ route('IqacPolicy') }}">Policy</a></li>
                             <li><a class="dropdown-item" href="{{ route('IqacCodeOfConduct') }}">Code of Conduct</a>
                             </li>
-                            <li><a class="dropdown-item" href="{{ route('IqacCircular') }}">Circular</a></li>
                             <li><a class="dropdown-item" href="{{ route('IqacMinutesOfMeeting') }}">Minutes of
                                     Meeting</a></li>
-                            <li><a class="dropdown-item" href="{{ route('IqacActionTakenReport') }}">Action Taken
-                                    Report</a></li>
                             <li><a class="dropdown-item" href="{{ route('IqacAnnualReport') }}">Annual Report</a></li>
-                            <li><a class="dropdown-item"
-                                    href="{{ route('IqacInstitutionalDistinctiveness') }}">Institutional
-                                    Distinctiveness</a></li>
                         </ul>
                     </li>
                 </ul>
